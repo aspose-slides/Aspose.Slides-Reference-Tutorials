@@ -137,7 +137,7 @@ R : Oui, il prend en charge plusieurs formats de présentation tels que PPTX, OD
 R : Vous devrez les déverrouiller avant le traitement ou gérer le processus de déverrouillage par programmation.
 
 **Q : Comment puis-je étendre ce script pour des modèles plus complexes ?**
-: Ajouter des propriétés supplémentaires dans `create_template_properties` et ajustez votre logique de mise à jour selon vos besoins.
+Ajouter des propriétés supplémentaires dans `create_template_properties` et ajustez votre logique de mise à jour selon vos besoins.
 
 **Q : Existe-t-il un support pour le traitement simultané de fichiers ?**
 R : Bien que cela ne soit pas abordé ici, les modules de threading ou de multitraitement de Python pourraient être explorés pour gérer les fichiers simultanément.

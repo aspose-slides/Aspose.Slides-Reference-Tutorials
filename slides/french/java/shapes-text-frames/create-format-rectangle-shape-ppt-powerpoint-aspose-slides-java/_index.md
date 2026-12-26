@@ -184,7 +184,7 @@ Vous savez désormais comment améliorer vos présentations PowerPoint avec Aspo
 
 ## Section FAQ
 **Q : Quel est l’objectif principal d’Aspose.Slides pour Java ?**
-: Il vous permet de créer et de manipuler par programmation des présentations PowerPoint.
+Il vous permet de créer et de manipuler par programmation des présentations PowerPoint.
 
 **Q : Comment appliquer une licence pour Aspose.Slides ?**
 A : Utilisez le `License` classe et indiquez le chemin d'accès à votre fichier de licence, comme démontré précédemment.

@@ -141,7 +141,7 @@ R : La méthode renverra false, indiquant que la protection n’a pas pu être 
 A : Utilisez des blocs try-catch pour gérer les erreurs d’accès aux fichiers et d’autres problèmes potentiels.
 
 **Q : Est-il possible de supprimer la protection en écriture d’une présentation ?**
-: Oui, Aspose.Slides fournit des méthodes pour déverrouiller les présentations si vous avez le bon mot de passe.
+Oui, Aspose.Slides fournit des méthodes pour déverrouiller les présentations si vous avez le bon mot de passe.
 
 **Q : Comment puis-je intégrer ces contrôles dans une application existante ?**
 R : Encapsulez les extraits de code fournis dans ce guide dans le flux de travail de votre application si nécessaire.

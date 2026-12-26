@@ -198,7 +198,7 @@ R : Oui, mais avec certaines limitations. Vous pouvez commencer par un essai gra
 A : Utiliser `PortionFormat` pour définir des couleurs spécifiques qui remplacent les paramètres du thème.
 
 **Q : Aspose.Slides pour Java est-il compatible avec toutes les versions de PowerPoint ?**
-: Il est conçu pour être compatible avec la plupart des versions modernes, mais vérifiez toujours la documentation pour plus de détails.
+Il est conçu pour être compatible avec la plupart des versions modernes, mais vérifiez toujours la documentation pour plus de détails.
 
 **Q : Quels sont les problèmes courants lors de l’ajout d’hyperliens dans des présentations ?**
 R : Les problèmes courants incluent un formatage d’URL incorrect et des paramètres de couleur qui ne s’appliquent pas en raison de remplacements de thème.

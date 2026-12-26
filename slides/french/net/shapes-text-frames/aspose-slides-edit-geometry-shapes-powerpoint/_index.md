@@ -199,7 +199,7 @@ R : Oui, il prend en charge les deux frameworks.
 A : Vous pouvez appeler `RemoveAt` dans une boucle ou une séquence pour supprimer plusieurs indices, en s'assurant qu'ils sont valides pour la longueur du chemin actuel.
 
 **Q : Existe-t-il des limitations sur les types de formes avec Aspose.Slides ?**
-: Bien qu'Aspose.Slides prenne en charge une large gamme de formes, certaines formes personnalisées ou très complexes peuvent nécessiter une manipulation supplémentaire.
+Bien qu'Aspose.Slides prenne en charge une large gamme de formes, certaines formes personnalisées ou très complexes peuvent nécessiter une manipulation supplémentaire.
 
 ## Ressources
 - **Documentation**: [Documentation Aspose Slides .NET](https://reference.aspose.com/slides/net/)

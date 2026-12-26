@@ -148,7 +148,7 @@ Les prochaines étapes pourraient inclure l'exploration de fonctionnalités plus
 A : Téléchargez un essai gratuit à partir de leur [page des communiqués](https://releases.aspose.com/slides/java/), vous permettant d'explorer les capacités de la bibliothèque.
 
 **Q : Cette approche peut-elle gérer efficacement de grandes présentations ?**
-: Oui, en diffusant directement et en gérant correctement les ressources, même les présentations les plus volumineuses peuvent être traitées efficacement.
+Oui, en diffusant directement et en gérant correctement les ressources, même les présentations les plus volumineuses peuvent être traitées efficacement.
 
 **Q : Quels sont les problèmes courants lors de l’enregistrement de présentations sous forme de flux ?**
 R : Les problèmes courants incluent des chemins de fichiers incorrects ou des versions de bibliothèque Aspose.Slides incompatibles. Assurez-vous que votre environnement est correctement configuré pour éviter ces problèmes.

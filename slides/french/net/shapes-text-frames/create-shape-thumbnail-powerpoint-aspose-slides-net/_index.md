@@ -125,7 +125,7 @@ R : Oui, vous pouvez commencer par un essai gratuit qui vous permet de bénéfic
 A : Assurez-vous que les indices sont corrects et vérifiez que la diapositive contient le nombre attendu de formes avant l'accès.
 
 **Q : Dans quels formats puis-je enregistrer les miniatures de formes ?**
-: Bien que le format PNG soit affiché ici, vous pouvez également utiliser BMP, JPEG, GIF, etc., en modifiant `ImageFormat`.
+Bien que le format PNG soit affiché ici, vous pouvez également utiliser BMP, JPEG, GIF, etc., en modifiant `ImageFormat`.
 
 **Q : Aspose.Slides pour .NET est-il compatible avec toutes les versions de PowerPoint ?**
 R : Oui, il prend en charge une large gamme de formats de fichiers PowerPoint.

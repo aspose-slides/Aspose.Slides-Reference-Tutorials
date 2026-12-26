@@ -180,7 +180,7 @@ Dans ce tutoriel, vous avez appris à exploiter Aspose.Slides pour Java pour ajo
 ## Section FAQ
 
 **Q1: Puis-je utiliser Aspose.Slides sans licence ?**  
-: Oui, mais il fonctionne en mode évaluation avec certaines limitations. Obtenez une licence temporaire ou complète pour un accès illimité.
+Oui, mais il fonctionne en mode évaluation avec certaines limitations. Obtenez une licence temporaire ou complète pour un accès illimité.
 
 **Q2: Comment personnaliser davantage les mises en page SmartArt ?**  
 Explorez des types de mise en page et des propriétés de nœud supplémentaires pour personnaliser vos graphiques SmartArt.

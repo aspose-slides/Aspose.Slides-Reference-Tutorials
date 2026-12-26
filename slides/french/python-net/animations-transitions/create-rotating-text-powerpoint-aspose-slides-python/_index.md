@@ -147,7 +147,7 @@ A : Assurez-vous que vous disposez des autorisations d’écriture dans votre r
 A : Créez des paragraphes supplémentaires en utilisant `text_frame.paragraphs.add_empty_paragraph()`.
 
 **Q : Existe-t-il des limites à la taille de la zone de texte ?**
-: Les grandes formes peuvent avoir un impact sur les performances, optimisez donc la taille selon vos besoins.
+Les grandes formes peuvent avoir un impact sur les performances, optimisez donc la taille selon vos besoins.
 
 ## Ressources
 - **Documentation:** [Documentation Aspose.Slides pour Python](https://reference.aspose.com/slides/python-net/)

@@ -163,7 +163,7 @@ Pour explorer davantage les capacités d'Aspose.Slides, plongez dans des fonctio
 ## Section FAQ
 
 **Q1: Quelle est la version minimale requise pour Aspose.Slides ?**  
-: Assurez-vous d’avoir au moins une version stable récente compatible avec votre framework .NET.
+Assurez-vous d’avoir au moins une version stable récente compatible avec votre framework .NET.
 
 **Q2: Puis-je cloner des formes entre différentes présentations ?**  
 Oui, vous pouvez ouvrir une autre présentation et transférer des formes de la même manière.

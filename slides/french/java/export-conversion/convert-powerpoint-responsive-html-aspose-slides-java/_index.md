@@ -134,7 +134,7 @@ Pour explorer davantage ce qu'Aspose.Slides peut offrir, envisagez de plonger pl
 ## Section FAQ
 
 **Q : Qu'est-ce qu'Aspose.Slides pour Java ?**
-: C'est une bibliothèque puissante qui vous permet de travailler avec des fichiers PowerPoint par programmation à l'aide de Java.
+C'est une bibliothèque puissante qui vous permet de travailler avec des fichiers PowerPoint par programmation à l'aide de Java.
 
 **Q : Puis-je convertir des présentations dans d’autres formats que HTML ?**
 R : Oui, Aspose.Slides prend en charge divers formats, notamment les formats PDF et image.

@@ -108,7 +108,7 @@ Expérimentez différentes mises en page SmartArt et découvrez comment elles pe
 A : Itérer sur le `smart.nodes` répertoriez et mettez à jour chaque nœud selon les besoins.
 
 **Q : Puis-je modifier le texte de toutes les formes SmartArt d’une présentation ?**
-: Oui, parcourez toutes les diapositives et leurs formes pour rechercher et modifier les graphiques SmartArt.
+Oui, parcourez toutes les diapositives et leurs formes pour rechercher et modifier les graphiques SmartArt.
 
 **Q : Quels sont les problèmes courants lors de la modification du texte SmartArt ?**
 R : Assurez-vous que les indices de diapositive et de forme sont corrects. Vérifiez également l'existence du nœud avant de tenter de modifier son texte.

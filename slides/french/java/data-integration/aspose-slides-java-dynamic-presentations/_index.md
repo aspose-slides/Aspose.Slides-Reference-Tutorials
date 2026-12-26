@@ -208,7 +208,7 @@ N'hésitez pas à essayer d'implémenter ces solutions dans vos projets et voyez
 ## Section FAQ
 
 **Q : Puis-je utiliser Aspose.Slides pour Java sans Microsoft Office ?**
-: Oui, Aspose.Slides est une bibliothèque autonome qui ne nécessite pas d’installation de Microsoft Office.
+Oui, Aspose.Slides est une bibliothèque autonome qui ne nécessite pas d’installation de Microsoft Office.
 
 **Q : Comment gérer efficacement les grandes présentations ?**
 A : Utilisez des techniques de gestion de la mémoire et optimisez le contenu des diapositives pour améliorer les performances.

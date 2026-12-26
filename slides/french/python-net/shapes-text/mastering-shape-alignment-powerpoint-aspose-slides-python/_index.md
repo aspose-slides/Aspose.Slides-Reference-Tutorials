@@ -227,7 +227,7 @@ Les prochaines étapes incluent l'exploration d'autres fonctionnalités, comme l
 R : C'est une bibliothèque qui vous permet d'automatiser la création, l'édition et la manipulation de présentations PowerPoint à l'aide de Python.
 
 **Q2 : Puis-je aligner des formes de différentes manières avec cet outil ?**
-: Oui, vous pouvez aligner les formes verticalement ou horizontalement, individuellement ou au sein de groupes.
+Oui, vous pouvez aligner les formes verticalement ou horizontalement, individuellement ou au sein de groupes.
 
 **Q3 : Existe-t-il une version gratuite disponible ?**
 R : Aspose.Slides propose une licence d'essai gratuite pour explorer ses fonctionnalités. Pour une utilisation à long terme, l'achat d'une licence est recommandé.

@@ -144,7 +144,7 @@ N'hésitez pas à participer à la discussion sur notre [Forum d'assistance](htt
 ## Section FAQ
 
 **Q : Puis-je trouver des formes par d’autres propriétés que le texte alternatif ?**
-: Oui, Aspose.Slides permet d'effectuer des recherches par différentes propriétés de forme telles que l'ID, le nom et le type.
+Oui, Aspose.Slides permet d'effectuer des recherches par différentes propriétés de forme telles que l'ID, le nom et le type.
 
 **Q : Comment gérer efficacement les grandes présentations ?**
 A : Utilisez des techniques de gestion de la mémoire et envisagez de diviser la présentation en parties plus petites si nécessaire.

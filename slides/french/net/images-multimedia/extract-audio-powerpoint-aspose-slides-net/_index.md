@@ -113,7 +113,7 @@ Testez les fichiers audio extraits sur différentes versions de PowerPoint pour 
 Bien que puissantes, certaines fonctionnalités avancées de PowerPoint peuvent ne pas être entièrement prises en charge. Vérifiez [documentation](https://reference.aspose.com/slides/net/) pour plus de détails.
 
 **Q: Puis-je extraire l’audio de toutes les diapositives d’une présentation ?**  
-: Oui, parcourez chaque diapositive et appliquez le processus d’extraction de manière similaire à ce qui a été démontré ci-dessus.
+Oui, parcourez chaque diapositive et appliquez le processus d’extraction de manière similaire à ce qui a été démontré ci-dessus.
 
 **Q: Comment gérer efficacement les fichiers PowerPoint volumineux ?**  
 Traitez les fichiers en segments plus petits ou optimisez votre code pour gérer efficacement l’utilisation de la mémoire.

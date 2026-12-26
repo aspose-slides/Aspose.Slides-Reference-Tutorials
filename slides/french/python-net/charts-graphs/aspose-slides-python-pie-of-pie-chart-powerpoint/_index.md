@@ -133,7 +133,7 @@ Vous avez appris à créer une présentation PowerPoint avec un graphique à sec
 ### Section FAQ
 
 **Q : Puis-je personnaliser les couleurs du graphique à secteurs ?**
-: Oui, vous pouvez personnaliser les couleurs du graphique à l’aide du `fill_format` propriété pour chaque segment.
+Oui, vous pouvez personnaliser les couleurs du graphique à l’aide du `fill_format` propriété pour chaque segment.
 
 **Q : Comment gérer de grands ensembles de données avec Aspose.Slides ?**
 A : Optimisez votre saisie de données et envisagez de les diviser en morceaux plus petits pour maintenir les performances.

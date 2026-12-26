@@ -131,7 +131,7 @@ R : Oui, Aspose.Slides est indépendant de la plate-forme avec le JDK approprié
 R : Vérifiez le format de votre UUID et assurez-vous que les dépendances sont correctement configurées. Consultez [Forum d'assistance d'Aspose](https://forum.aspose.com/c/slides/11) pour obtenir de l'aide.
 
 **Q : Existe-t-il des limitations lors de l’utilisation d’Aspose.Slides pour Java ?**
-: Certaines fonctionnalités avancées nécessitent une version sous licence. Vérifiez la [accord de licence](https://purchase.aspose.com/temporary-license/) pour plus de détails.
+Certaines fonctionnalités avancées nécessitent une version sous licence. Vérifiez la [accord de licence](https://purchase.aspose.com/temporary-license/) pour plus de détails.
 
 **Q : Comment puis-je m’assurer que mes présentations sont correctement enregistrées avec le nouveau CLSID ?**
 R : Vérifiez le chemin d’accès et les autorisations de votre fichier lors de l’enregistrement des fichiers et utilisez le format d’enregistrement correct pour garantir la compatibilité.

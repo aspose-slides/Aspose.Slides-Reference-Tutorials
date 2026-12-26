@@ -113,7 +113,7 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet !
 
 ## Section FAQ
 **Q : Puis-je surligner plusieurs mots ou phrases à la fois ?**
-: Oui, vous pouvez appeler le `HighlightText` méthode plusieurs fois pour différents termes dans le même cadre de texte.
+Oui, vous pouvez appeler le `HighlightText` méthode plusieurs fois pour différents termes dans le même cadre de texte.
 
 **Q : Quelles couleurs sont disponibles pour la mise en évidence ?**
 R : Vous pouvez utiliser n’importe quelle valeur de couleur RVB pour personnaliser vos reflets selon vos besoins.

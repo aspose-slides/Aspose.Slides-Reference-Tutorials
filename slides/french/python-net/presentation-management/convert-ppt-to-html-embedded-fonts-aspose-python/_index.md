@@ -166,7 +166,7 @@ R : Oui, ajoutez ces polices à `font_name_exclude_list`.
 A : Envisagez de les diviser ou d’optimiser les actifs avant la conversion.
 
 **Q : Existe-t-il un moyen d’automatiser ce processus pour plusieurs fichiers ?**
-: Oui, vous pouvez écrire le processus de conversion à l’aide de boucles Python et de techniques de traitement par lots.
+Oui, vous pouvez écrire le processus de conversion à l’aide de boucles Python et de techniques de traitement par lots.
 
 **Q : Quelles sont les erreurs courantes lors de la conversion ?**
 R : Les problèmes courants incluent des polices manquantes et des chemins de fichiers incorrects. Vérifiez toujours votre configuration avant de procéder aux conversions.

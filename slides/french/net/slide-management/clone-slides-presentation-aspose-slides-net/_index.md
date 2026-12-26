@@ -146,7 +146,7 @@ R : Oui, mais cela nécessite de charger les deux présentations et de gérer le
 R : Assurez-vous que vous disposez des licences appropriées et que vos chemins de fichiers sont correctement configurés pour éviter les erreurs lors de l'enregistrement ou de l'accès aux fichiers.
 
 **Q : Est-il possible de cloner uniquement des éléments spécifiques d’une diapositive ?**
-: Bien qu'Aspose.Slides permette de cloner des diapositives entières, vous pouvez également manipuler des formes individuelles après le clonage si nécessaire.
+Bien qu'Aspose.Slides permette de cloner des diapositives entières, vous pouvez également manipuler des formes individuelles après le clonage si nécessaire.
 
 **Q : Comment gérer efficacement les grandes présentations ?**
 A : Optimisez l’utilisation de la mémoire en gérant les ressources et en utilisant des structures de données efficaces dans votre application .NET.
