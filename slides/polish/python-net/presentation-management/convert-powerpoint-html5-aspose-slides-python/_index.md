@@ -115,16 +115,22 @@ Opanowałeś już konwersję prezentacji PowerPoint do HTML5 z notatkami i komen
 - Eksperymentuj z różnymi konfiguracjami układu dla różnych stylów prezentacji.
 Dlaczego nie spróbować wdrożyć tego rozwiązania w swoim kolejnym projekcie? Podziel się swoimi doświadczeniami i dołącz do dyskusji na naszym [forum wsparcia](https://forum.aspose.com/c/slides/11).
 ## Sekcja FAQ
-**1. Czy mogę konwertować prezentacje bez notatek za pomocą Aspose.Slides?**
+
+**1. Czy mogę konwertować prezentacje bez notatek za pomocą Aspose.Slides?**  
 Tak, po prostu pomiń `notes_comments_layouting` konfiguracja.
-**2. Czy można dostosować pozycje notatek poza „BOTTOM_TRUNCATED”?**
+
+**2. Czy można dostosować pozycje notatek poza „BOTTOM_TRUNCATED”?**  
 Obecnie dostępnych opcji jest niewiele; aby mieć większą kontrolę, warto rozważyć ręczne zmiany w kodzie HTML po konwersji.
-**3. Jak skutecznie prowadzić długie prezentacje?**
+
+**3. Jak skutecznie prowadzić długie prezentacje?**  
 Wykorzystaj funkcje zarządzania pamięcią programu Aspose.Slides i optymalizuj pliki wejściowe.
-**4. Czy mogę zintegrować tę funkcję z istniejącymi aplikacjami Python?**
+
+**4. Czy mogę zintegrować tę funkcję z istniejącymi aplikacjami Python?**  
 Oczywiście! Biblioteka jest zaprojektowana do pracy w dowolnym frameworku aplikacji Python.
-**5. Jakie są wymagania systemowe do uruchomienia Aspose.Slides?**
+
+**5. Jakie są wymagania systemowe do uruchomienia Aspose.Slides?**  
 Python 3.6+ ze standardowymi bibliotekami; upewnij się, że masz wystarczającą ilość pamięci na duże pliki.
+
 ## Zasoby
 - **Dokumentacja**: [Odniesienie do slajdów Aspose](https://reference.aspose.com/slides/python-net/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/python-net/)

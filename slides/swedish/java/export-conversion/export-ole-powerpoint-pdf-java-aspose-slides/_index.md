@@ -139,16 +139,21 @@ Du har lärt dig hur man exporterar OLE-objekt från PPTX-presentationer till PD
 Nästa steg kan innebära att integrera den här funktionen i en större applikation eller utforska andra exportformat som stöds av Aspose.Slides.
 
 ## FAQ-sektion
-**1. Kan jag använda Aspose.Slides för Java utan licens?**
-   - Ja, men resultatet kommer att ha utvärderingsvattenstämplar. Skaffa en tillfällig eller köpt licens för att ta bort dem.
-**2. Stöder den här metoden alla OLE-objekttyper?**
-   - Den stöder de flesta vanliga typerna som Excel-ark och Word-dokument inbäddade i PowerPoint-filer.
-**3. Hur kan jag hantera stora presentationer effektivt?**
-   - Överväg att dela upp presentationen i mindre delar för bearbetning eller optimera minnesanvändningen enligt beskrivningen ovan.
-**4. Finns det en gräns för antalet OLE-objekt som kan exporteras?**
-   - Aspose.Slides har ingen specifik gräns, men prestandan kan försämras med ett mycket stort antal komplexa objekt.
-**5. Kan den här funktionen hantera krypterade PPTX-filer?**
-   - Ja, så länge du har tillgång till dekrypteringsnyckeln eller lösenordet för att öppna filen från början.
+
+**1. Kan jag använda Aspose.Slides för Java utan licens?**  
+Ja, men resultatet kommer att ha utvärderingsvattenstämplar. Skaffa en tillfällig eller köpt licens för att ta bort dem.
+
+**2. Stöder den här metoden alla OLE-objekttyper?**  
+Den stöder de flesta vanliga typerna som Excel-ark och Word-dokument inbäddade i PowerPoint-filer.
+
+**3. Hur kan jag hantera stora presentationer effektivt?**  
+Överväg att dela upp presentationen i mindre delar för bearbetning eller optimera minnesanvändningen enligt beskrivningen ovan.
+
+**4. Finns det en gräns för antalet OLE-objekt som kan exporteras?**  
+Aspose.Slides har ingen specifik gräns, men prestandan kan försämras med ett mycket stort antal komplexa objekt.
+
+**5. Kan den här funktionen hantera krypterade PPTX-filer?**  
+Ja, så länge du har tillgång till dekrypteringsnyckeln eller lösenordet för att öppna filen från början.
 
 ## Resurser
 - **Dokumentation**För omfattande vägledning, besök [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/).

@@ -139,16 +139,21 @@ Artık Aspose.Slides for .NET kullanarak PowerPoint slaytlarından şekilleri SV
 Grafiksel içerikleri nasıl işlediğinizi geliştirmek için bu çözümü bugün projelerinize uygulayın!
 
 ## SSS Bölümü
-**1. Birden fazla şekli aynı anda dışa aktarabilir miyim?**
-   - Evet, üzerinde yineleme yapın `slide.Shapes` Her şekli ayrı ayrı dışa aktarmak için koleksiyon.
-**2. SVG dosyam düzgün görüntülenmiyorsa ne yapmalıyım?**
-   - Dışa aktarılan SVG kodunun geçerli olduğunu ve görüntüleme uygulamanızla uyumlu olduğunu doğrulayın.
-**3. Aspose.Slides ticari kullanıma uygun mudur?**
-   - Kesinlikle! Satın alınan bir lisans tam ticari dağıtıma izin verir.
-**4. Büyük sunumlarla uğraşırken performansı nasıl optimize edebilirim?**
-   - Verimli bellek yönetimi ve kaynak bertarafı önemlidir; `using` ifadesini etkili bir şekilde ifade eder.
-**5. SVG dışında başka formatlara da aktarabilir miyim?**
-   - Evet, Aspose.Slides içerikleri dışa aktarmak için çeşitli resim ve belge formatlarını destekler.
+
+**1. Birden fazla şekli aynı anda dışa aktarabilir miyim?**  
+Evet, üzerinde yineleme yapın `slide.Shapes` Her şekli ayrı ayrı dışa aktarmak için koleksiyon.
+
+**2. SVG dosyam düzgün görüntülenmiyorsa ne yapmalıyım?**  
+Dışa aktarılan SVG kodunun geçerli olduğunu ve görüntüleme uygulamanızla uyumlu olduğunu doğrulayın.
+
+**3. Aspose.Slides ticari kullanıma uygun mudur?**  
+Kesinlikle! Satın alınan bir lisans tam ticari dağıtıma izin verir.
+
+**4. Büyük sunumlarla uğraşırken performansı nasıl optimize edebilirim?**  
+Verimli bellek yönetimi ve kaynak bertarafı önemlidir; `using` ifadesini etkili bir şekilde ifade eder.
+
+**5. SVG dışında başka formatlara da aktarabilir miyim?**  
+Evet, Aspose.Slides içerikleri dışa aktarmak için çeşitli resim ve belge formatlarını destekler.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/net/).

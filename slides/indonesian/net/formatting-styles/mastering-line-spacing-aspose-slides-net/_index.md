@@ -119,16 +119,22 @@ Tutorial ini membahas cara menyesuaikan spasi baris dalam slide PowerPoint mengg
 ### Langkah Berikutnya
 Jelajahi fitur-fitur tambahan Aspose.Slides seperti pemformatan teks, transisi slide, dan penyematan multimedia untuk lebih menyempurnakan presentasi Anda. Cobalah solusinya dalam proyek Anda dan jelajahi kemampuan lengkap Aspose.Slides .NET!
 ## Bagian FAQ
-**Q1: Dapatkah saya menyesuaikan spasi baris untuk semua slide sekaligus?**
+
+**Q1: Dapatkah saya menyesuaikan spasi baris untuk semua slide sekaligus?**  
 Ya, ulangi setiap slide dan terapkan format serupa seperti yang ditunjukkan di atas.
-**Q2: Bagaimana jika teks saya tidak muncul setelah disimpan?**
+
+**Q2: Bagaimana jika teks saya tidak muncul setelah disimpan?**  
 Pastikan bentuk direferensikan dengan benar dan berisi teks. Periksa juga variabel jalur dalam kode Anda.
-**Q3: Bagaimana cara menangani beberapa paragraf dengan persyaratan spasi yang berbeda?**
+
+**Q3: Bagaimana cara menangani beberapa paragraf dengan persyaratan spasi yang berbeda?**  
 Ulangi setiap paragraf dalam `TextFrame` untuk menerapkan aturan pemformatan tertentu secara individual.
-**Q4: Apakah Aspose.Slides untuk .NET kompatibel dengan semua versi PowerPoint?**
+
+**Q4: Apakah Aspose.Slides untuk .NET kompatibel dengan semua versi PowerPoint?**  
 Aspose.Slides mendukung berbagai format PowerPoint, termasuk PPT dan PPTX. Periksa [dokumentasi](https://reference.aspose.com/slides/net/) untuk detail kompatibilitas.
-**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides .NET?**
+
+**Q5: Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Slides .NET?**  
 Kunjungi situs resminya [Dokumentasi Aspose](https://reference.aspose.com/slides/net/) Dan [Forum Dukungan](https://forum.aspose.com/c/slides/11) untuk panduan tambahan, contoh, dan dukungan komunitas.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi dokumentasi API terperinci di [Referensi Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Unduh**:Akses versi terbaru Aspose.Slides untuk .NET dari NuGet atau [Rilis Aspose](https://releases.aspose.com/slides/net/).

@@ -144,16 +144,21 @@ You've learned how to export OLE objects from PPTX presentations into PDFs using
 Next steps could involve integrating this functionality into a larger application or exploring other export formats supported by Aspose.Slides.
 
 ## FAQ Section
-**1. Can I use Aspose.Slides for Java without a license?**
-   - Yes, but the output will have evaluation watermarks. Acquire a temporary or purchased license to remove them.
-**2. Does this method support all OLE object types?**
-   - It supports most common types like Excel sheets and Word documents embedded in PowerPoint files.
-**3. How can I handle large presentations efficiently?**
-   - Consider splitting the presentation into smaller parts for processing or optimizing memory usage as described above.
-**4. Is there a limit to the number of OLE objects that can be exported?**
-   - No specific limit is imposed by Aspose.Slides, but performance may degrade with very large numbers of complex objects.
-**5. Can this feature handle encrypted PPTX files?**
-   - Yes, as long as you have access to the decryption key or password for opening the file initially.
+
+**1. Can I use Aspose.Slides for Java without a license?**  
+Yes, but the output will have evaluation watermarks. Acquire a temporary or purchased license to remove them.
+
+**2. Does this method support all OLE object types?**  
+It supports most common types like Excel sheets and Word documents embedded in PowerPoint files.
+
+**3. How can I handle large presentations efficiently?**  
+Consider splitting the presentation into smaller parts for processing or optimizing memory usage as described above.
+
+**4. Is there a limit to the number of OLE objects that can be exported?**  
+No specific limit is imposed by Aspose.Slides, but performance may degrade with very large numbers of complex objects.
+
+**5. Can this feature handle encrypted PPTX files?**  
+Yes, as long as you have access to the decryption key or password for opening the file initially.
 
 ## Resources
 - **Documentation**: For comprehensive guidance, visit [Aspose.Slides Documentation](https://reference.aspose.com/slides/java/).

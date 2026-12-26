@@ -98,16 +98,22 @@ Aspose.Slides 성능을 최적화하려면:
 ### 다음 단계
 Aspose.Slides를 더 자세히 살펴보고 애니메이션 효과나 슬라이드 전환과 같은 고급 기능을 알아보세요.
 ## FAQ 섹션
-**Q1: 무엇입니까? `KeepTextFlat`그리고 왜 사용해야 할까요?**
+
+**무엇입니까? `KeepTextFlat`그리고 왜 사용해야 할까요?**  
 *`KeepTextFlat` 프레젠테이션을 내보낼 때 텍스트 서식의 일관성을 유지하는 데 도움이 되므로 다양한 플랫폼에서 균일성이 요구되는 시나리오에 이상적입니다.*
-**질문 2: Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리할 수 있나요?**
+
+**Aspose.Slides는 대규모 프레젠테이션을 효율적으로 처리할 수 있나요?**  
 *네, 슬라이드를 개별적으로 처리하고 적절한 리소스 관리를 보장하면 대용량 파일에서도 성능을 최적화할 수 있습니다.*
-**질문 3: Aspose.Slides를 다른 시스템과 통합하려면 어떻게 해야 하나요?**
+
+**Aspose.Slides를 다른 시스템과 통합하려면 어떻게 해야 하나요?**  
 *Aspose.Slides는 데이터베이스나 웹 서비스와 같은 다양한 시스템과 통합하여 프레젠테이션 워크플로를 자동화할 수 있는 강력한 API를 제공합니다.*
-**질문 4: 기존 PowerPoint 조작 방법보다 Aspose.Slides를 사용하면 어떤 이점이 있나요?**
+
+**기존 PowerPoint 조작 방법보다 Aspose.Slides를 사용하면 어떤 이점이 있나요?**  
 *프로그래밍 방식의 제어와 자동화가 가능해져 수동 작업이 줄어들고 프레젠테이션 전반의 일관성이 향상됩니다.*
-**질문 5: Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
+
+**Aspose.Slides에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
 *참조하다 [Aspose 문서](https://reference.aspose.com/slides/net/) 지원과 팁을 얻기 위해 커뮤니티 포럼을 탐색해 보세요.*
+
 ## 자원
 - **선적 서류 비치**: [Aspose Slides .NET 참조](https://reference.aspose.com/slides/net/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/slides/net/)

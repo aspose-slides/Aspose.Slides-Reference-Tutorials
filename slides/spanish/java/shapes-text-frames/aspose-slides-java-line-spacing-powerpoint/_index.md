@@ -122,16 +122,22 @@ Explore funciones adicionales de Aspose.Slides, como agregar animaciones o fusio
 ### Llamada a la acción
 ¡Pruebe implementar estas técnicas en su próximo proyecto y experimente la diferencia que genera!
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es Aspose.Slides para Java?**
-A1: Es una biblioteca integral que permite a los desarrolladores de Java crear, manipular y convertir presentaciones de PowerPoint mediante programación.
-**P2: ¿Cómo puedo manejar diferentes formas de marcos de texto en mi presentación?**
-A2: Verifique el tipo de forma antes de acceder a ella. `TextFrame` Para evitar errores. Utilizar `if (shape instanceof AutoShape)` para validación.
-**P3: ¿Puedo ajustar el interlineado de varios párrafos a la vez?**
-A3: Sí, recorra todos los párrafos de un marco de texto y aplique los mismos ajustes de formato según sea necesario.
-**P4: ¿Cuáles son algunos problemas comunes al ajustar el espaciado entre líneas?**
-A4: Algunos problemas comunes incluyen tipos de forma incorrectos o rutas de archivo mal configuradas. Asegúrese de que las importaciones y las configuraciones de ruta sean correctas para evitar estos errores.
-**Q5: ¿Cómo puedo solucionar problemas de rendimiento al utilizar Aspose.Slides para Java?**
-A5: Supervise el uso de la memoria, optimice la cantidad de diapositivas cargadas a la vez y asegúrese de estar ejecutando una versión JDK compatible.
+
+**¿Qué es Aspose.Slides para Java?**  
+A: Es una biblioteca integral que permite a los desarrolladores de Java crear, manipular y convertir presentaciones de PowerPoint mediante programación.
+
+**¿Cómo puedo manejar diferentes formas de marcos de texto en mi presentación?**  
+A: Verifique el tipo de forma antes de acceder a ella. `TextFrame` Para evitar errores. Utilizar `if (shape instanceof AutoShape)` para validación.
+
+**¿Puedo ajustar el interlineado de varios párrafos a la vez?**  
+A: Sí, recorra todos los párrafos de un marco de texto y aplique los mismos ajustes de formato según sea necesario.
+
+**¿Cuáles son algunos problemas comunes al ajustar el espaciado entre líneas?**  
+A: Algunos problemas comunes incluyen tipos de forma incorrectos o rutas de archivo mal configuradas. Asegúrese de que las importaciones y las configuraciones de ruta sean correctas para evitar estos errores.
+
+**¿Cómo puedo solucionar problemas de rendimiento al utilizar Aspose.Slides para Java?**  
+A: Supervise el uso de la memoria, optimice la cantidad de diapositivas cargadas a la vez y asegúrese de estar ejecutando una versión JDK compatible.
+
 ## Recursos
 - **Documentación**:Explore guías detalladas y referencias API en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Descargar**: Obtenga las últimas versiones de la biblioteca de [Lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/java/).

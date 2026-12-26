@@ -107,16 +107,22 @@ Az útmutató követésével megtanultad, hogyan állíthatod be a diák méret�
 ### Következő lépések
 Fedezd fel az Aspose.Slides további funkcióit, például animációk hozzáadását vagy prezentációk konvertálását különböző formátumokba. Alkalmazd ezeket a megoldásokat a következő projektedben!
 ## GYIK szekció
-**1. kérdés: Mi a teendő, ha a dia mérete a Méretezés alkalmazása után is torzulva jelenik meg?**
-V1: Győződjön meg róla, hogy a megfelelő méretarányt és méreteket használja. Ellenőrizze a kódot az esetleges elgépelések szempontjából.
-**2. kérdés: Beállíthatok minden diákhoz külön-külön különböző méreteket?**
-A2: Igen, minden diákon végighaladva, és a méretüket egy cikluson belül külön-külön beállítva.
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat az Aspose.Slides segítségével?**
-A3: A diák kötegelt feldolgozása és a már nem szükséges objektumok eltávolítása a memóriahasználat optimalizálása érdekében.
-**4. kérdés: Van mód a változtatások előnézetére a prezentáció mentése előtt?**
-A4: Az Aspose renderelési képességeinek használatával képeket vagy miniatűröket hozhat létre előnézetekhez.
-**5. kérdés: Zökkenőmentesen integrálhatom ezt a funkciót a meglévő Java alkalmazásokba?**
-V5: Igen, amennyiben helyesen konfigurálta a projektet az Aspose.Slides és annak függőségeivel.
+
+**1. kérdés: Mi a teendő, ha a dia mérete a Méretezés alkalmazása után is torzulva jelenik meg?**  
+Győződjön meg róla, hogy a megfelelő méretarányt és méreteket használja. Ellenőrizze a kódot az esetleges elgépelések szempontjából.
+
+**2. kérdés: Beállíthatok minden diákhoz külön-külön különböző méreteket?**  
+Igen, minden diákon végighaladva, és a méretüket egy cikluson belül külön-külön beállítva.
+
+**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+A diák kötegelt feldolgozása és a már nem szükséges objektumok eltávolítása a memóriahasználat optimalizálása érdekében.
+
+**4. kérdés: Van mód a változtatások előnézetére a prezentáció mentése előtt?**  
+Az Aspose renderelési képességeinek használatával képeket vagy miniatűröket hozhat létre előnézetekhez.
+
+**5. kérdés: Zökkenőmentesen integrálhatom ezt a funkciót a meglévő Java alkalmazásokba?**  
+Igen, amennyiben helyesen konfigurálta a projektet az Aspose.Slides és annak függőségeivel.
+
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés**: Szerezd meg a legújabb kiadást innen: [Aspose kiadások](https://releases.aspose.com/slides/java/).

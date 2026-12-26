@@ -119,16 +119,22 @@ document.Presentation.Save(outputDir + "/LineSpacing_out.pptx", SaveFormat.Pptx)
 ### 后续步骤
 探索 Aspose.Slides 的其他功能，例如文本格式化、幻灯片切换和多媒体嵌入，以进一步增强您的演示文稿。在您的项目中试用该解决方案，探索 Aspose.Slides .NET 的全部功能！
 ## 常见问题解答部分
-**问题 1：我可以一次调整所有幻灯片的行距吗？**
+
+**我可以一次调整所有幻灯片的行距吗？**  
 是的，遍历每张幻灯片并应用如上所示的类似格式。
-**问题 2：如果我的文本保存后没有显示怎么办？**
+
+**如果我的文本保存后没有显示怎么办？**  
 确保形状引用正确且包含文本。同时检查代码中的路径变量。
-**Q3：如何处理具有不同间距要求的多个段落？**
+
+**如何处理具有不同间距要求的多个段落？**  
 遍历每个段落 `TextFrame` 单独应用特定的格式规则。
-**Q4：Aspose.Slides for .NET 是否与所有版本的 PowerPoint 兼容？**
+
+**Aspose.Slides for .NET 是否与所有版本的 PowerPoint 兼容？**  
 Aspose.Slides 支持多种 PowerPoint 格式，包括 PPT 和 PPTX。查看 [文档](https://reference.aspose.com/slides/net/) 了解兼容性详细信息。
-**Q5：在哪里可以找到有关 Aspose.Slides .NET 的更多资源？**
+
+**在哪里可以找到有关 Aspose.Slides .NET 的更多资源？**  
 访问官方 [Aspose 文档](https://reference.aspose.com/slides/net/) 和 [支持论坛](https://forum.aspose.com/c/slides/11) 以获得额外的指南、示例和社区支持。
+
 ## 资源
 - **文档**：查看详细的 API 文档 [Aspose.Slides .NET 参考](https://reference。aspose.com/slides/net/).
 - **下载**：从 NuGet 或访问最新版本的 Aspose.Slides for .NET [Aspose 版本](https://releases。aspose.com/slides/net/).

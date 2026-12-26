@@ -105,16 +105,21 @@ Teraz wiesz, jak wyodrębnić dźwięk z osi czasu slajdu programu PowerPoint za
 Aby dalej eksplorować możliwości Aspose.Slides lub zagłębić się w rozwój .NET, rozważ eksperymentowanie z innymi funkcjami biblioteki. Zacznij od zintegrowania tego rozwiązania ze swoimi projektami już dziś!
 
 ## Sekcja FAQ
-**P: Jak zapewnić zgodność ze starszymi wersjami programu PowerPoint?**
-A: Przetestuj wyodrębnione pliki audio w różnych wersjach programu PowerPoint, aby potwierdzić ich zgodność.
-**P: Jakie są ograniczenia pakietu Aspose.Slides dla platformy .NET?**
-A: Mimo że potężne, niektóre zaawansowane funkcje programu PowerPoint mogą nie być w pełni obsługiwane. Sprawdź [dokumentacja](https://reference.aspose.com/slides/net/) Więcej szczegółów.
-**P: Czy mogę wyodrębnić dźwięk ze wszystkich slajdów prezentacji?**
-O: Tak, przejrzyj każdy slajd i zastosuj proces ekstrakcji w sposób podobny do zaprezentowanego powyżej.
-**P: Jak wydajnie obsługiwać duże pliki programu PowerPoint?**
-A: Przetwarzaj pliki w mniejszych segmentach lub optymalizuj kod, aby efektywnie zarządzać wykorzystaniem pamięci.
-**P: Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
-A: Ten [Forum Aspose](https://forum.aspose.com/c/slides/11) jest doskonałym źródłem informacji na temat rozwiązywania problemów i porad dla społeczności.
+
+**P: Jak zapewnić zgodność ze starszymi wersjami programu PowerPoint?**  
+Przetestuj wyodrębnione pliki audio w różnych wersjach programu PowerPoint, aby potwierdzić ich zgodność.
+
+**P: Jakie są ograniczenia pakietu Aspose.Slides dla platformy .NET?**  
+Mimo że potężne, niektóre zaawansowane funkcje programu PowerPoint mogą nie być w pełni obsługiwane. Sprawdź [dokumentacja](https://reference.aspose.com/slides/net/) Więcej szczegółów.
+
+**P: Czy mogę wyodrębnić dźwięk ze wszystkich slajdów prezentacji?**  
+Tak, przejrzyj każdy slajd i zastosuj proces ekstrakcji w sposób podobny do zaprezentowanego powyżej.
+
+**P: Jak wydajnie obsługiwać duże pliki programu PowerPoint?**  
+Przetwarzaj pliki w mniejszych segmentach lub optymalizuj kod, aby efektywnie zarządzać wykorzystaniem pamięci.
+
+**P: Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**  
+Ten [Forum Aspose](https://forum.aspose.com/c/slides/11) jest doskonałym źródłem informacji na temat rozwiązywania problemów i porad dla społeczności.
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowy przewodnik na [Dokumentacja Aspose](https://reference.aspose.com/slides/net/)

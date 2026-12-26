@@ -107,16 +107,22 @@ Seguendo questa guida, hai imparato come impostare le dimensioni delle diapositi
 ### Prossimi passi
 Esplora altre funzionalità di Aspose.Slides, come l'aggiunta di animazioni o la conversione di presentazioni in diversi formati. Implementa queste soluzioni nel tuo prossimo progetto!
 ## Sezione FAQ
-**D1: Cosa succede se le dimensioni della diapositiva risultano ancora distorte dopo aver applicato Adatta scala?**
-R1: Assicurati di utilizzare il tipo di scala e le dimensioni corrette. Controlla attentamente il codice per eventuali errori di battitura.
-**D2: Posso impostare dimensioni diverse per ogni singola diapositiva?**
-R2: Sì, iterando su ogni diapositiva e impostandone le dimensioni in modo indipendente all'interno di un ciclo.
-**D3: Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**
-A3: Elaborare le diapositive in batch ed eliminare gli oggetti non più necessari per ottimizzare l'utilizzo della memoria.
-**D4: Esiste un modo per visualizzare in anteprima le modifiche prima di salvare la presentazione?**
-A4: Utilizza le funzionalità di rendering di Aspose per generare immagini o miniature per le anteprime.
-**D5: Posso integrare questa funzionalità senza problemi nelle applicazioni Java esistenti?**
-A5: Sì, a patto che tu abbia configurato correttamente il tuo progetto con Aspose.Slides e le sue dipendenze.
+
+**D1: Cosa succede se le dimensioni della diapositiva risultano ancora distorte dopo aver applicato Adatta scala?**  
+Assicurati di utilizzare il tipo di scala e le dimensioni corrette. Controlla attentamente il codice per eventuali errori di battitura.
+
+**D2: Posso impostare dimensioni diverse per ogni singola diapositiva?**  
+Sì, iterando su ogni diapositiva e impostandone le dimensioni in modo indipendente all'interno di un ciclo.
+
+**D3: Come posso gestire in modo efficiente presentazioni di grandi dimensioni con Aspose.Slides?**  
+Elaborare le diapositive in batch ed eliminare gli oggetti non più necessari per ottimizzare l'utilizzo della memoria.
+
+**D4: Esiste un modo per visualizzare in anteprima le modifiche prima di salvare la presentazione?**  
+Utilizza le funzionalità di rendering di Aspose per generare immagini o miniature per le anteprime.
+
+**D5: Posso integrare questa funzionalità senza problemi nelle applicazioni Java esistenti?**  
+Sì, a patto che tu abbia configurato correttamente il tuo progetto con Aspose.Slides e le sue dipendenze.
+
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione di Aspose](https://reference.aspose.com/slides/java/).
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose](https://releases.aspose.com/slides/java/).

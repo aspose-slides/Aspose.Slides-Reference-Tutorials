@@ -115,16 +115,22 @@ Vous maîtrisez désormais la conversion de présentations PowerPoint en HTML5 a
 - Expérimentez différentes configurations de mise en page pour différents styles de présentation.
 Pourquoi ne pas essayer d'implémenter cette solution dans votre prochain projet ? Partagez votre expérience et participez à la conversation sur notre [forum d'assistance](https://forum.aspose.com/c/slides/11).
 ## Section FAQ
-**1. Puis-je convertir des présentations sans notes à l’aide d’Aspose.Slides ?**
+
+**1. Puis-je convertir des présentations sans notes à l’aide d’Aspose.Slides ?**  
 Oui, omettez simplement le `notes_comments_layouting` configuration.
-**2. Est-il possible de personnaliser les positions des notes au-delà de « BOTTOM_TRUNCATED » ?**
+
+**2. Est-il possible de personnaliser les positions des notes au-delà de « BOTTOM_TRUNCATED » ?**  
 Actuellement, les options sont limitées ; envisagez des ajustements manuels dans la post-conversion HTML pour plus de contrôle.
-**3. Comment gérer efficacement les grandes présentations ?**
+
+**3. Comment gérer efficacement les grandes présentations ?**  
 Utilisez les fonctionnalités de gestion de la mémoire d'Aspose.Slides et conservez les fichiers d'entrée optimisés.
-**4. Puis-je intégrer cette fonctionnalité dans des applications Python existantes ?**
+
+**4. Puis-je intégrer cette fonctionnalité dans des applications Python existantes ?**  
 Absolument ! La bibliothèque est conçue pour fonctionner avec n'importe quel framework d'application Python.
-**5. Quelle est la configuration système requise pour exécuter Aspose.Slides ?**
+
+**5. Quelle est la configuration système requise pour exécuter Aspose.Slides ?**  
 Python 3.6+ avec bibliothèques standard ; assurez-vous d'avoir suffisamment de mémoire pour les fichiers volumineux.
+
 ## Ressources
 - **Documentation**: [Référence des diapositives Aspose](https://reference.aspose.com/slides/python-net/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/slides/python-net/)

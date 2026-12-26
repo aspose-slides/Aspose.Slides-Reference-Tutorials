@@ -85,16 +85,22 @@ Houd bij het werken met Aspose.Slides rekening met de volgende tips:
 Door te leren hoe u de beeldverhouding van tabellen kunt vergrendelen en ontgrendelen met Aspose.Slides, kunt u ervoor zorgen dat uw PowerPoint-presentaties de gewenste ontwerpintegriteit behouden. Deze handleiding biedt een stapsgewijze aanpak voor de implementatie van deze functie in C#.
 Als u de mogelijkheden van Aspose.Slides verder wilt verkennen, kunt u de uitgebreide documentatie raadplegen of experimenteren met extra functies, zoals dia-overgangen en animaties.
 ## FAQ-sectie
-**V1: Hoe installeer ik Aspose.Slides voor .NET?**
+
+**V1: Hoe installeer ik Aspose.Slides voor .NET?**  
 A1: Gebruik de meegeleverde installatiemethoden via .NET CLI, Package Manager of NuGet UI om het in uw project te integreren.
-**V2: Kan ik de beeldverhouding van andere vormen dan tabellen vergrendelen?**
+
+**V2: Kan ik de beeldverhouding van andere vormen dan tabellen vergrendelen?**  
 A2: Ja, deze functie is van toepassing op alle ondersteunde vormtypen in PowerPoint.
-**V3: Wat moet ik doen als de grootte van mijn tabel niet wordt aangepast zoals verwacht?**
+
+**V3: Wat moet ik doen als de grootte van mijn tabel niet wordt aangepast zoals verwacht?**  
 A3: Controleer of de tabel correct is geïdentificeerd en of er geen conflicterende elementen in de dia zitten.
-**V4: Hoe kan ik licenties voor Aspose.Slides beheren?**
+
+**V4: Hoe kan ik licenties voor Aspose.Slides beheren?**  
 A4: Begin met een gratis proefperiode of schaf een tijdelijke licentie aan bij Aspose. Overweeg voor langdurig gebruik een licentie aan te schaffen.
-**V5: Zijn er best practices voor de prestaties bij het gebruik van Aspose.Slides in .NET-toepassingen?**
+
+**V5: Zijn er best practices voor de prestaties bij het gebruik van Aspose.Slides in .NET-toepassingen?**  
 A5: Optimaliseer door alleen de noodzakelijke elementen te verwerken en zorg voor efficiënt geheugenbeheer via de juiste verwijderingspatronen.
+
 ## Bronnen
 - **Documentatie**: [Aspose.Slides-documentatie](https://reference.aspose.com/slides/net/)
 - **Download**: [Aspose.Slides-releases](https://releases.aspose.com/slides/net/)

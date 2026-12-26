@@ -102,16 +102,22 @@ Beachten Sie beim Arbeiten mit Aspose.Slides für Java diese Leistungstipps:
 In dieser Anleitung haben Sie gelernt, wie Sie geometrische Formen in PowerPoint-Präsentationen mit Aspose.Slides für Java bearbeiten. Diese Funktion ermöglicht Ihnen eine präzise Kontrolle über Ihre Foliendesigns und ist ein leistungsstarkes Werkzeug für die Erstellung professioneller Präsentationen.
 Für weitere Informationen können Sie sich auch mit den anderen Funktionen zur Formbearbeitung von Aspose.Slides befassen. Setzen Sie diese Lösung in Ihrem nächsten Projekt ein!
 ## FAQ-Bereich
-**F: Was ist Aspose.Slides für Java?**
+
+**F: Was ist Aspose.Slides für Java?**  
 A: Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert mit Java zu erstellen und zu bearbeiten.
-**F: Kann ich mehrere Segmente gleichzeitig entfernen?**
+
+**F: Kann ich mehrere Segmente gleichzeitig entfernen?**  
 A: Ja, Sie können anrufen `removeAt()` in einer Schleife für jeden Segmentindex, den Sie entfernen möchten.
-**F: Wie beginne ich mit Aspose.Slides für Java?**
+
+**F: Wie beginne ich mit Aspose.Slides für Java?**  
 A: Beginnen Sie mit der Einrichtung wie oben gezeigt mit Maven oder Gradle oder laden Sie es direkt von der offiziellen Site herunter.
-**F: Werden neben PPTX auch andere Dateiformate unterstützt?**
+
+**F: Werden neben PPTX auch andere Dateiformate unterstützt?**  
 A: Ja, Aspose.Slides unterstützt verschiedene Präsentationsformate, einschließlich PDF und Bildexporte.
-**F: Kann ich Aspose.Slides für Java in einem kommerziellen Projekt verwenden?**
+
+**F: Kann ich Aspose.Slides für Java in einem kommerziellen Projekt verwenden?**  
 A: Auf jeden Fall. Kaufen oder erwerben Sie eine temporäre Lizenz, um die volle Funktionalität Ihrer Projekte zu gewährleisten.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Java API-Referenz](https://reference.aspose.com/slides/java/)
 - **Herunterladen**: [Neueste Aspose.Slides-Versionen](https://releases.aspose.com/slides/java/)

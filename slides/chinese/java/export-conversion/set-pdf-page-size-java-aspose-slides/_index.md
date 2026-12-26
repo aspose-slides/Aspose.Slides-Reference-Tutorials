@@ -90,12 +90,16 @@ presentation.save(YOUR_DOCUMENT_DIRECTORY + "/SetPDFPageSize_out.pdf", SaveForma
 在本教程中，您学习了如何使用 Aspose.Slides for Java 设置从演示文稿导出的 PDF 的页面大小。此功能对于确保您的演示文稿在各种情况下都符合特定的格式要求至关重要。为了进一步探索 Aspose.Slides 的功能，您可以考虑深入了解其全面的 [文档](https://reference。aspose.com/slides/java/).
 准备好尝试了吗？立即访问 Aspose 网站，开始免费试用！
 ## 常见问题解答部分
-**问题 1：我可以使用 Aspose.Slides for Java 将演示文稿导出为 PDF 以外的格式吗？**
-A1：是的，Aspose.Slides 支持导出为多种格式，如图像、PowerPoint 文件等。
-**问题 2：如何处理大型演示文稿而不遇到内存问题？**
-A2：通过调整 JVM 设置和管理分辨率来优化您的环境 `PdfOptions`。
-**问题3：在生产环境中使用 Aspose.Slides for Java 的一些最佳实践是什么？**
-A3：定期更新到最新版本，妥善管理许可证，并监控性能指标。
+
+**问题 1: 我可以使用 Aspose.Slides for Java 将演示文稿导出为 PDF 以外的格式吗？**  
+A1: 是的，Aspose.Slides 支持导出为多种格式，如图像、PowerPoint 文件等。
+
+**问题 2: 如何处理大型演示文稿而不遇到内存问题？**  
+A2: 通过调整 JVM 设置和管理分辨率来优化您的环境 `PdfOptions`。
+
+**问题 3: 在生产环境中使用 Aspose.Slides for Java 的一些最佳实践是什么？**  
+A3: 定期更新到最新版本，妥善管理许可证，并监控性能指标。
+
 ## 资源
 - [Aspose.Slides文档](https://reference.aspose.com/slides/java/)
 - [下载 Aspose.Slides](https://releases.aspose.com/slides/java/)

@@ -89,16 +89,22 @@ La maîtrise de la suppression du recadrage d’image peut être bénéfique dan
 ## Conclusion
 Vous savez désormais comment supprimer les zones rognées des cadres photo dans PowerPoint avec Aspose.Slides pour Python. Explorez les fonctionnalités supplémentaires de la bibliothèque et intégrez-les à des projets plus importants. Essayez cette solution dès aujourd'hui !
 ## Section FAQ
-**Q1 : Que faire si ma forme n'est pas un PictureFrame ?**
-A1 : Assurez-vous d'identifier correctement les formes comme des PictureFrames avant d'appeler `delete_picture_cropped_areas`.
-**Q2 : Comment gérer les différents formats d’image dans PowerPoint ?**
-A2 : Aspose.Slides prend en charge différents formats d’image ; consultez la documentation pour connaître les types et les méthodes de conversion pris en charge.
-**Q3 : Puis-je automatiser ce processus pour plusieurs diapositives ?**
-A3 : Oui, parcourez toutes les formes de chaque diapositive pour appliquer la suppression du recadrage si nécessaire.
-**Q4 : Quels sont les avantages de l’utilisation d’Aspose.Slides par rapport aux fonctionnalités natives de PowerPoint ?**
-A4 : Aspose.Slides offre des capacités de programmation étendues pour l’automatisation et la personnalisation au-delà des options natives de PowerPoint.
-**Q5 : Comment résoudre les erreurs dans mon script ?**
-A5 : Utilisez les outils de débogage de Python et reportez-vous à la documentation Aspose pour résoudre efficacement les messages d’erreur.
+
+**Q1: Que faire si ma forme n'est pas un PictureFrame ?**  
+A1: Assurez-vous d'identifier correctement les formes comme des PictureFrames avant d'appeler `delete_picture_cropped_areas`.
+
+**Q2: Comment gérer les différents formats d’image dans PowerPoint ?**  
+A2: Aspose.Slides prend en charge différents formats d’image ; consultez la documentation pour connaître les types et les méthodes de conversion pris en charge.
+
+**Q3: Puis-je automatiser ce processus pour plusieurs diapositives ?**  
+A3: Oui, parcourez toutes les formes de chaque diapositive pour appliquer la suppression du recadrage si nécessaire.
+
+**Q4: Quels sont les avantages de l’utilisation d’Aspose.Slides par rapport aux fonctionnalités natives de PowerPoint ?**  
+A4: Aspose.Slides offre des capacités de programmation étendues pour l’automatisation et la personnalisation au-delà des options natives de PowerPoint.
+
+**Q5: Comment résoudre les erreurs dans mon script ?**  
+A5: Utilisez les outils de débogage de Python et reportez-vous à la documentation Aspose pour résoudre efficacement les messages d’erreur.
+
 ## Ressources
 - [Documentation](https://reference.aspose.com/slides/python-net/)
 - [Télécharger la bibliothèque](https://releases.aspose.com/slides/python-net/)

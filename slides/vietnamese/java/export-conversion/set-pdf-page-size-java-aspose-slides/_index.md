@@ -90,12 +90,16 @@ Khi làm việc với các bài thuyết trình lớn, hãy cân nhắc những 
 Trong hướng dẫn này, bạn đã học cách thiết lập kích thước trang của tệp PDF được xuất từ bản trình bày bằng Aspose.Slides for Java. Chức năng này vô cùng hữu ích để đảm bảo các bản trình bày của bạn tuân thủ các yêu cầu định dạng cụ thể trong nhiều bối cảnh khác nhau. Để khám phá thêm những gì Aspose.Slides có thể cung cấp, hãy xem xét tìm hiểu sâu hơn về [tài liệu](https://reference.aspose.com/slides/java/).
 Bạn đã sẵn sàng dùng thử chưa? Hãy truy cập trang web Aspose và bắt đầu dùng thử miễn phí ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể xuất bản trình bày sang các định dạng khác ngoài PDF bằng Aspose.Slides for Java không?**
-A1: Có, Aspose.Slides hỗ trợ xuất sang nhiều định dạng như hình ảnh, tệp PowerPoint, v.v.
-**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn mà không gặp phải vấn đề về bộ nhớ?**
-A2: Tối ưu hóa môi trường của bạn bằng cách điều chỉnh cài đặt JVM và quản lý độ phân giải trong `PdfOptions`.
-**Câu hỏi 3: Một số biện pháp tốt nhất để sử dụng Aspose.Slides cho Java trong môi trường sản xuất là gì?**
-A3: Thường xuyên cập nhật lên phiên bản mới nhất, quản lý giấy phép hợp lý và theo dõi số liệu hiệu suất.
+
+**Câu hỏi 1: Tôi có thể xuất bản trình bày sang các định dạng khác ngoài PDF bằng Aspose.Slides for Java không?**  
+A: Có, Aspose.Slides hỗ trợ xuất sang nhiều định dạng như hình ảnh, tệp PowerPoint, v.v.
+
+**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn mà không gặp phải vấn đề về bộ nhớ?**  
+A: Tối ưu hóa môi trường của bạn bằng cách điều chỉnh cài đặt JVM và quản lý độ phân giải trong `PdfOptions`.
+
+**Câu hỏi 3: Một số biện pháp tốt nhất để sử dụng Aspose.Slides cho Java trong môi trường sản xuất là gì?**  
+A: Thường xuyên cập nhật lên phiên bản mới nhất, quản lý giấy phép hợp lý và theo dõi số liệu hiệu suất.
+
 ## Tài nguyên
 - [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Tải xuống Aspose.Slides](https://releases.aspose.com/slides/java/)

@@ -97,16 +97,22 @@ Podczas pracy z Aspose.Slides należy wziąć pod uwagę następujące kwestie, 
 ## Wniosek
 Nauczyłeś się, jak ustawić niestandardowe reguły zapasowe czcionek za pomocą Aspose.Slides dla Java, zwiększając spójność i jakość prezentacji, zwłaszcza w kontekstach wielojęzycznych. Aby lepiej poznać Aspose.Slides, rozważ zanurzenie się w dodatkowych funkcjach, takich jak manipulacja slajdami lub integracja wykresów. Eksperymentuj z różnymi ustawieniami, aby zobaczyć ich wpływ na wygląd prezentacji.
 ## Sekcja FAQ
-**P1: Co zrobić, jeśli w moim systemie nie ma czcionki zapasowej?**
+
+**P1: Co zrobić, jeśli w moim systemie nie ma czcionki zapasowej?**  
 A1: Upewnij się, że określone czcionki są zainstalowane. Alternatywnie wybierz powszechnie dostępne zamienniki.
-**P2: Jak zaktualizować Aspose.Slides do nowszej wersji?**
+
+**P2: Jak zaktualizować Aspose.Slides do nowszej wersji?**  
 A2: Zmodyfikuj konfigurację Maven lub Gradle, aby wskazywała na najnowszą wersję [Oficjalna strona Aspose](https://releases.aspose.com/slides/java/).
-**P3: Czy mogę używać tego z innymi bibliotekami Java?**
+
+**P3: Czy mogę używać tego z innymi bibliotekami Java?**  
 A3: Tak, Aspose.Slides dobrze współpracuje z innymi frameworkami Java. Zapewnij zgodność, przeglądając dokumentację biblioteki.
-**P4: Czy istnieją ograniczenia dotyczące reguł zapasowych czcionek?**
+
+**P4: Czy istnieją ograniczenia dotyczące reguł zapasowych czcionek?**  
 A4: Reguły zapasowe czcionek są ograniczone przez czcionki zainstalowane w systemie i ich obsługę Unicode.
-**P5: Jak postępować w przypadku licencjonowania do użytku komercyjnego?**
+
+**P5: Jak postępować w przypadku licencjonowania do użytku komercyjnego?**  
 A5: W przypadku zastosowań komercyjnych należy zakupić licencję od [Strona zakupu Aspose](https://purchase.aspose.com/buy).
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/).

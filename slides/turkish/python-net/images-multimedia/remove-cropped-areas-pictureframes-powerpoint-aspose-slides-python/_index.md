@@ -89,16 +89,22 @@ Görüntü kırpma kaldırma konusunda uzmanlaşmak çeşitli senaryolarda fayda
 ## Çözüm
 Artık Aspose.Slides for Python kullanarak PowerPoint'teki PictureFrames'ten kırpılmış alanları nasıl kaldıracağınızı öğrendiniz. Kütüphanenin ek özelliklerini keşfedin ve bu işlevselliği daha büyük projelere entegre edin. Bu çözümü bugün uygulamaya çalışın!
 ## SSS Bölümü
-**S1: Şeklim PictureFrame değilse ne olur?**
-A1: Resim Çerçevelerini çağırmadan önce şekilleri doğru bir şekilde tanımladığınızdan emin olun `delete_picture_cropped_areas`.
-**S2: PowerPoint'te farklı resim biçimlerini nasıl işlerim?**
-A2: Aspose.Slides çeşitli resim formatlarını destekler; desteklenen türler ve dönüştürme yöntemleri için belgelere bakın.
-**S3: Bu işlemi birden fazla slayt için otomatikleştirebilir miyim?**
-C3: Evet, gerektiğinde kırpma kaldırma işlemini uygulamak için her slayttaki tüm şekillerin üzerinden geçin.
-**S4: Aspose.Slides'ı yerel PowerPoint özelliklerine göre kullanmanın avantajları nelerdir?**
-C4: Aspose.Slides, PowerPoint'in yerel seçeneklerinin ötesinde otomasyon ve özelleştirme için kapsamlı programlama yetenekleri sunar.
-**S5: Komut dosyamdaki hataları nasıl giderebilirim?**
-C5: Python'un hata ayıklama araçlarını kullanın ve hata mesajlarını etkili bir şekilde çözmek için Aspose belgelerine başvurun.
+
+**S1: Şeklim PictureFrame değilse ne olur?**  
+Resim Çerçevelerini çağırmadan önce şekilleri doğru bir şekilde tanımladığınızdan emin olun `delete_picture_cropped_areas`.
+
+**S2: PowerPoint'te farklı resim biçimlerini nasıl işlerim?**  
+Aspose.Slides çeşitli resim formatlarını destekler; desteklenen türler ve dönüştürme yöntemleri için belgelere bakın.
+
+**S3: Bu işlemi birden fazla slayt için otomatikleştirebilir miyim?**  
+Evet, gerektiğinde kırpma kaldırma işlemini uygulamak için her slayttaki tüm şekillerin üzerinden geçin.
+
+**S4: Aspose.Slides'ı yerel PowerPoint özelliklerine göre kullanmanın avantajları nelerdir?**  
+Aspose.Slides, PowerPoint'in yerel seçeneklerinin ötesinde otomasyon ve özelleştirme için kapsamlı programlama yetenekleri sunar.
+
+**S5: Komut dosyamdaki hataları nasıl giderebilirim?**  
+Python'un hata ayıklama araçlarını kullanın ve hata mesajlarını etkili bir şekilde çözmek için Aspose belgelerine başvurun.
+
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/slides/python-net/)
 - [Kütüphaneyi İndir](https://releases.aspose.com/slides/python-net/)

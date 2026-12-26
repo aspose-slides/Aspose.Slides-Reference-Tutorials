@@ -105,16 +105,21 @@ Artık Aspose.Slides for .NET kullanarak bir PowerPoint slayt zaman çizelgesind
 Aspose.Slides yeteneklerini daha fazla keşfetmek veya .NET geliştirmeye daha derinlemesine dalmak için, kütüphanenin diğer özelliklerini denemeyi düşünün. Bu çözümü bugün projelerinize entegre ederek başlayın!
 
 ## SSS Bölümü
-**S: Eski PowerPoint sürümleriyle uyumluluğu nasıl sağlayabilirim?**
-A: Uyumluluğu doğrulamak için çıkarılan ses dosyalarını farklı PowerPoint sürümlerinde test edin.
-**S: Aspose.Slides for .NET'in sınırlamaları nelerdir?**
-A: Güçlü olmasına rağmen, bazı gelişmiş PowerPoint özellikleri tam olarak desteklenmeyebilir. [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılar için.
-**S: Bir sunumdaki tüm slaytlardan ses çıkarabilir miyim?**
-C: Evet, her slaytı tekrarlayarak yukarıda gösterildiği gibi çıkarma sürecini uygulayın.
-**S: Büyük PowerPoint dosyalarını nasıl verimli bir şekilde yönetebilirim?**
-A: Dosyaları daha küçük parçalara ayırın veya kodunuzu optimize ederek bellek kullanımını etkili bir şekilde yönetin.
-**S: Sorunlarla karşılaşırsam nereden destek alabilirim?**
-A: [Aspose Forum](https://forum.aspose.com/c/slides/11) sorun giderme ve topluluk tavsiyeleri için harika bir kaynaktır.
+
+**S: Eski PowerPoint sürümleriyle uyumluluğu nasıl sağlayabilirim?**  
+Uyumluluğu doğrulamak için çıkarılan ses dosyalarını farklı PowerPoint sürümlerinde test edin.
+
+**S: Aspose.Slides for .NET'in sınırlamaları nelerdir?**  
+Güçlü olmasına rağmen, bazı gelişmiş PowerPoint özellikleri tam olarak desteklenmeyebilir. [belgeleme](https://reference.aspose.com/slides/net/) Ayrıntılar için.
+
+**S: Bir sunumdaki tüm slaytlardan ses çıkarabilir miyim?**  
+Evet, her slaytı tekrarlayarak yukarıda gösterildiği gibi çıkarma sürecini uygulayın.
+
+**S: Büyük PowerPoint dosyalarını nasıl verimli bir şekilde yönetebilirim?**  
+Dosyaları daha küçük parçalara ayırın veya kodunuzu optimize ederek bellek kullanımını etkili bir şekilde yönetin.
+
+**S: Sorunlarla karşılaşırsam nereden destek alabilirim?**  
+[Aspose Forum](https://forum.aspose.com/c/slides/11) sorun giderme ve topluluk tavsiyeleri için harika bir kaynaktır.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehber [Aspose Belgeleri](https://reference.aspose.com/slides/net/)

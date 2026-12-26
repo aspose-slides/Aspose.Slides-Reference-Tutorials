@@ -139,16 +139,21 @@ Anda telah mempelajari cara mengekspor objek OLE dari presentasi PPTX ke PDF men
 Langkah selanjutnya dapat melibatkan pengintegrasian fungsi ini ke dalam aplikasi yang lebih besar atau mengeksplorasi format ekspor lain yang didukung oleh Aspose.Slides.
 
 ## Bagian FAQ
-**1. Dapatkah saya menggunakan Aspose.Slides untuk Java tanpa lisensi?**
-   - Ya, tetapi hasilnya akan memiliki tanda air evaluasi. Dapatkan lisensi sementara atau beli untuk menghapusnya.
-**2. Apakah metode ini mendukung semua jenis objek OLE?**
-   - Mendukung jenis dokumen yang paling umum seperti lembar Excel dan dokumen Word yang tertanam dalam berkas PowerPoint.
-**3. Bagaimana saya dapat menangani presentasi besar secara efisien?**
-   - Pertimbangkan untuk membagi presentasi menjadi bagian-bagian yang lebih kecil untuk diproses atau mengoptimalkan penggunaan memori seperti dijelaskan di atas.
-**4. Apakah ada batasan jumlah objek OLE yang dapat diekspor?**
-   - Tidak ada batasan khusus yang diberlakukan oleh Aspose.Slides, tetapi kinerja dapat menurun jika terdapat banyak objek yang kompleks.
-**5. Apakah fitur ini dapat menangani file PPTX yang terenkripsi?**
-   - Ya, selama Anda memiliki akses ke kunci dekripsi atau kata sandi untuk membuka berkas tersebut pada awalnya.
+
+**1. Dapatkah saya menggunakan Aspose.Slides untuk Java tanpa lisensi?**  
+Ya, tetapi hasilnya akan memiliki tanda air evaluasi. Dapatkan lisensi sementara atau beli untuk menghapusnya.
+
+**2. Apakah metode ini mendukung semua jenis objek OLE?**  
+Mendukung jenis dokumen yang paling umum seperti lembar Excel dan dokumen Word yang tertanam dalam berkas PowerPoint.
+
+**3. Bagaimana saya dapat menangani presentasi besar secara efisien?**  
+Pertimbangkan untuk membagi presentasi menjadi bagian-bagian yang lebih kecil untuk diproses atau mengoptimalkan penggunaan memori seperti dijelaskan di atas.
+
+**4. Apakah ada batasan jumlah objek OLE yang dapat diekspor?**  
+Tidak ada batasan khusus yang diberlakukan oleh Aspose.Slides, tetapi kinerja dapat menurun jika terdapat banyak objek yang kompleks.
+
+**5. Apakah fitur ini dapat menangani file PPTX yang terenkripsi?**  
+Ya, selama Anda memiliki akses ke kunci dekripsi atau kata sandi untuk membuka berkas tersebut pada awalnya.
 
 ## Sumber daya
 - **Dokumentasi**:Untuk panduan lengkap, kunjungi [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).

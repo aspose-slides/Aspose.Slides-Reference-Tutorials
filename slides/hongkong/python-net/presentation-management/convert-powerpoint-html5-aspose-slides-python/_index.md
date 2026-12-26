@@ -115,16 +115,22 @@ def convert_to_html(presentation, output_path, html5_options):
 - 嘗試不同的佈局配置以獲得不同的呈現風格。
 為什麼不在您的下一個專案中嘗試實施這個解決方案呢？分享您的經驗並加入我們的討論 [支援論壇](https://forum。aspose.com/c/slides/11).
 ## 常見問題部分
-**1. 我可以使用 Aspose.Slides 轉換沒有註解的簡報嗎？**
+
+**1. 我可以使用 Aspose.Slides 轉換沒有註解的簡報嗎？**  
 是的，只需省略 `notes_comments_layouting` 配置。
-**2. 除了「BOTTOM_TRUNCATED」之外，還可以自訂音符位置嗎？**
+
+**2. 除了「BOTTOM_TRUNCATED」之外，還可以自訂音符位置嗎？**  
 目前，選擇有限；考慮在 HTML 後轉換中進行手動調整以獲得更好的控制。
-**3. 如何有效率地處理大型簡報？**
+
+**3. 如何有效率地處理大型簡報？**  
 利用 Aspose.Slides 的記憶體管理功能並保持輸入檔最佳化。
-**4. 我可以將此功能整合到現有的 Python 應用程式中嗎？**
+
+**4. 我可以將此功能整合到現有的 Python 應用程式中嗎？**  
 絕對地！該庫旨在在任何 Python 應用程式框架內運行。
-**5. 運行 Aspose.Slides 的系統需求是什麼？**
+
+**5. 運行 Aspose.Slides 的系統需求是什麼？**  
 帶有標準庫的 Python 3.6+；確保您有足夠的記憶體來儲存大檔案。
+
 ## 資源
 - **文件**： [Aspose 幻燈片參考](https://reference.aspose.com/slides/python-net/)
 - **下載**： [最新發布](https://releases.aspose.com/slides/python-net/)

@@ -115,16 +115,22 @@ Most már elsajátítottad a PowerPoint prezentációk HTML5 formátumba konvert
 - Kísérletezzen különböző elrendezési konfigurációkkal a különféle prezentációs stílusokhoz.
 Miért ne próbálnád meg megvalósítani ezt a megoldást a következő projektedben? Oszd meg tapasztalataidat, és csatlakozz a beszélgetéshez a következő oldalon: [támogató fórum](https://forum.aspose.com/c/slides/11).
 ## GYIK szekció
-**1. Konvertálhatok prezentációkat jegyzetek nélkül az Aspose.Slides segítségével?**
+
+**1. Konvertálhatok prezentációkat jegyzetek nélkül az Aspose.Slides segítségével?**  
 Igen, egyszerűen hagyd ki a `notes_comments_layouting` konfiguráció.
-**2. Lehetséges a hangjegyek pozícióinak testreszabása a „BOTTOM_TRUNCATED” paraméteren túl is?**
+
+**2. Lehetséges a hangjegyek pozícióinak testreszabása a „BOTTOM_TRUNCATED” paraméteren túl is?**  
 Jelenleg korlátozottak a lehetőségek; a nagyobb kontroll érdekében érdemes lehet manuálisan módosítani a HTML-t a konvertálás után.
-**3. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
+
+**3. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
 Használd ki az Aspose.Slides memóriakezelési funkcióit, és tartsd optimalizálva a bemeneti fájlokat.
-**4. Integrálhatom ezt a funkciót meglévő Python alkalmazásokba?**
+
+**4. Integrálhatom ezt a funkciót meglévő Python alkalmazásokba?**  
 Abszolút! A könyvtárat úgy tervezték, hogy bármilyen Python alkalmazás keretrendszeren belül működjön.
-**5. Milyen rendszerkövetelmények szükségesek az Aspose.Slides futtatásához?**
+
+**5. Milyen rendszerkövetelmények szükségesek az Aspose.Slides futtatásához?**  
 Python 3.6+ szabványos könyvtárakkal; győződjön meg arról, hogy elegendő memóriával rendelkezik a nagy fájlokhoz.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose diák referencia](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/slides/python-net/)

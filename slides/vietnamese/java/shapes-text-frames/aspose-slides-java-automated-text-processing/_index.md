@@ -102,16 +102,22 @@ Thực hiện các biện pháp tốt nhất sau đây để quản lý bộ nh�
 Trong hướng dẫn này, bạn đã học cách thiết lập và sử dụng Aspose.Slides for Java để tải các bài thuyết trình và xử lý các phần văn bản theo chương trình. Bằng cách tự động hóa các tác vụ lặp đi lặp lại, bạn có thể nâng cao đáng kể năng suất của mình.
 Sẵn sàng để tiến xa hơn? Khám phá thêm nhiều tính năng của Aspose.Slides bằng cách tìm hiểu tài liệu và thử nghiệm các chức năng khác nhau!
 ## Phần Câu hỏi thường gặp
-**H: Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**
+
+**H: Làm thế nào để cài đặt Aspose.Slides cho Java bằng Maven?**  
 A: Thêm đoạn mã phụ thuộc được cung cấp trong phần thiết lập vào `pom.xml`.
-**H: Tôi có thể xử lý văn bản từ tất cả các loại slide không?**
+
+**H: Tôi có thể xử lý văn bản từ tất cả các loại slide không?**  
 A: Có, hãy sử dụng các phương pháp và kiểm tra phù hợp để xử lý nội dung slide khác nhau.
-**H: NotesSlide là gì?**
+
+**H: NotesSlide là gì?**  
 A: Một loại slide đặc biệt chứa ghi chú của người thuyết trình cho slide chính.
-**H: Làm thế nào để khắc phục lỗi trong quá trình xử lý bài thuyết trình?**
+
+**H: Làm thế nào để khắc phục lỗi trong quá trình xử lý bài thuyết trình?**  
 A: Kiểm tra đường dẫn tệp, đảm bảo thiết lập thư viện phù hợp và kiểm tra cấu trúc slide.
-**H: Có giải pháp tối ưu hóa hiệu suất nào để xử lý các bài thuyết trình lớn không?**
+
+**H: Có giải pháp tối ưu hóa hiệu suất nào để xử lý các bài thuyết trình lớn không?**  
 A: Có, quản lý bộ nhớ hiệu quả và điều chỉnh cài đặt JVM khi cần.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/java/)

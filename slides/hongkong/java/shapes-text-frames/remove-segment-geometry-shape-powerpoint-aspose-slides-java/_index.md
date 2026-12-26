@@ -102,16 +102,22 @@ pres.save(resultPath, SaveFormat.Pptx);
 透過遵循本指南，您已經學習如何使用 Aspose.Slides for Java 在 PowerPoint 簡報中操作幾何形狀。此功能可精確控制您的投影片設計，並可成為創建專業簡報的強大工具。
 為了進一步探索，請考慮深入研究 Aspose.Slides 提供的其他形狀操作功能。嘗試在您的下一個專案中實施此解決方案！
 ## 常見問題部分
-**Q：什麼是 Aspose.Slides for Java？**
-答：它是一個庫，使開發人員能夠使用 Java 以程式設計方式建立和操作 PowerPoint 簡報。
-**Q：我可以一次刪除多個片段嗎？**
-答：是的，您可以致電 `removeAt()` 對要刪除的每個段索引進行循環。
-**Q：如何開始使用 Aspose.Slides for Java？**
-答：先按照上面的方式進行設置，使用Maven或Gradle，或直接從官方網站下載。
-**Q：除了 PPTX 之外，還支援其他文件格式嗎？**
-答：是的，Aspose.Slides 支援各種示範格式，包括 PDF 和影像匯出。
-**Q：我可以在商業專案中使用 Aspose.Slides for Java 嗎？**
-答：當然。購買或取得臨時許可證以確保專案的全部功能。
+
+**Q: 什麼是 Aspose.Slides for Java？**  
+答: 它是一個庫，使開發人員能夠使用 Java 以程式設計方式建立和操作 PowerPoint 簡報。
+
+**Q: 我可以一次刪除多個片段嗎？**  
+答: 是的，您可以致電 `removeAt()` 對要刪除的每個段索引進行循環。
+
+**Q: 如何開始使用 Aspose.Slides for Java？**  
+答: 先按照上面的方式進行設置，使用Maven或Gradle，或直接從官方網站下載。
+
+**Q: 除了 PPTX 之外，還支援其他文件格式嗎？**  
+答: 是的，Aspose.Slides 支援各種示範格式，包括 PDF 和影像匯出。
+
+**Q: 我可以在商業專案中使用 Aspose.Slides for Java 嗎？**  
+答: 當然。購買或取得臨時許可證以確保專案的全部功能。
+
 ## 資源
 - **文件**： [Aspose.Slides Java API參考](https://reference.aspose.com/slides/java/)
 - **下載**： [最新 Aspose.Slides 版本](https://releases.aspose.com/slides/java/)

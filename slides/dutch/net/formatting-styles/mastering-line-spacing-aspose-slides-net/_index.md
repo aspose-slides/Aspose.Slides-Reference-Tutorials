@@ -119,16 +119,22 @@ In deze tutorial leer je hoe je de regelafstand in PowerPoint-dia's kunt aanpass
 ### Volgende stappen
 Ontdek extra functies van Aspose.Slides, zoals tekstopmaak, dia-overgangen en het insluiten van multimedia, om uw presentaties verder te verbeteren. Probeer de oplossing uit in uw projecten en ontdek alle mogelijkheden van Aspose.Slides .NET!
 ## FAQ-sectie
-**V1: Kan ik de regelafstand voor alle dia's tegelijk aanpassen?**
+
+**Kan ik de regelafstand voor alle dia's tegelijk aanpassen?**  
 Ja, herhaal de stappen voor elke dia en pas dezelfde opmaak toe als hierboven gedemonstreerd.
-**V2: Wat als mijn tekst niet wordt weergegeven nadat ik deze heb opgeslagen?**
+
+**Wat als mijn tekst niet wordt weergegeven nadat ik deze heb opgeslagen?**  
 Zorg ervoor dat vormen correct gerefereerd zijn en tekst bevatten. Controleer ook de padvariabelen in je code.
-**Vraag 3: Hoe ga ik om met meerdere alinea's met verschillende regelafstandvereisten?**
+
+**Hoe ga ik om met meerdere alinea's met verschillende regelafstandvereisten?**  
 Loop door elke paragraaf binnen een `TextFrame` om specifieke opmaakregels afzonderlijk toe te passen.
-**V4: Is Aspose.Slides voor .NET compatibel met alle versies van PowerPoint?**
+
+**Is Aspose.Slides voor .NET compatibel met alle versies van PowerPoint?**  
 Aspose.Slides ondersteunt verschillende PowerPoint-formaten, waaronder PPT en PPTX. Bekijk de [documentatie](https://reference.aspose.com/slides/net/) voor compatibiliteitsdetails.
-**V5: Waar kan ik meer informatie over Aspose.Slides .NET vinden?**
+
+**Waar kan ik meer informatie over Aspose.Slides .NET vinden?**  
 Bezoek de officiële [Aspose-documentatie](https://reference.aspose.com/slides/net/) En [Ondersteuningsforum](https://forum.aspose.com/c/slides/11) voor extra handleidingen, voorbeelden en communityondersteuning.
+
 ## Bronnen
 - **Documentatie**: Ontdek gedetailleerde API-documentatie op [Aspose.Slides .NET-referentie](https://reference.aspose.com/slides/net/).
 - **Download**: Krijg toegang tot de nieuwste versie van Aspose.Slides voor .NET vanuit NuGet of [Aspose-releases](https://releases.aspose.com/slides/net/).

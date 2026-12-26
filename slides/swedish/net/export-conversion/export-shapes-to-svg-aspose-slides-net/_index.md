@@ -139,16 +139,21 @@ Nu vet du hur man exporterar former från PowerPoint-bilder till SVG-format med 
 Implementera den här lösningen i dina projekt idag för att förbättra hur du hanterar grafiskt innehåll!
 
 ## FAQ-sektion
-**1. Kan jag exportera flera former samtidigt?**
-   - Ja, iterera över `slide.Shapes` samling för att exportera varje form individuellt.
-**2. Vad händer om min SVG-fil inte visas korrekt?**
-   - Kontrollera att den exporterade SVG-koden är giltig och kompatibel med ditt visningsprogram.
-**3. Är Aspose.Slides lämplig för kommersiellt bruk?**
-   - Absolut! En köpt licens möjliggör fullständig kommersiell driftsättning.
-**4. Hur kan jag optimera prestandan vid hantering av stora presentationer?**
-   - Effektiv minneshantering och resurshantering är nyckeln; utnyttja `using` uttalande effektivt.
-**5. Kan jag exportera till andra format än SVG?**
-   - Ja, Aspose.Slides stöder olika bild- och dokumentformat för export av innehåll.
+
+**1. Kan jag exportera flera former samtidigt?**  
+Ja, iterera över `slide.Shapes` samling för att exportera varje form individuellt.
+
+**2. Vad händer om min SVG-fil inte visas korrekt?**  
+Kontrollera att den exporterade SVG-koden är giltig och kompatibel med ditt visningsprogram.
+
+**3. Är Aspose.Slides lämplig för kommersiellt bruk?**  
+Absolut! En köpt licens möjliggör fullständig kommersiell driftsättning.
+
+**4. Hur kan jag optimera prestandan vid hantering av stora presentationer?**  
+Effektiv minneshantering och resurshantering är nyckeln; utnyttja `using` uttalande effektivt.
+
+**5. Kan jag exportera till andra format än SVG?**  
+Ja, Aspose.Slides stöder olika bild- och dokumentformat för export av innehåll.
 
 ## Resurser
 - **Dokumentation**Utforska omfattande guider på [Aspose-dokumentation](https://reference.aspose.com/slides/net/).

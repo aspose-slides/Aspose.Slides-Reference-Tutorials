@@ -107,16 +107,22 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawiać rozmia
 ### Następne kroki
 Poznaj inne funkcje Aspose.Slides, takie jak dodawanie animacji lub konwertowanie prezentacji do różnych formatów. Wdróż te rozwiązania w swoim kolejnym projekcie!
 ## Sekcja FAQ
-**P1: Co zrobić, jeśli po zastosowaniu funkcji Scale Fit rozmiar slajdu nadal będzie zniekształcony?**
+
+**P1: Co zrobić, jeśli po zastosowaniu funkcji Scale Fit rozmiar slajdu nadal będzie zniekształcony?**  
 A1: Upewnij się, że używasz prawidłowego typu skali i wymiarów. Sprawdź dwukrotnie kod pod kątem literówek.
-**P2: Czy mogę ustawić różne rozmiary dla każdego slajdu osobno?**
+
+**P2: Czy mogę ustawić różne rozmiary dla każdego slajdu osobno?**  
 A2: Tak, poprzez iterowanie po każdym slajdzie i niezależne ustawianie jego rozmiaru w pętli.
-**P3: Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**
+
+**P3: Jak efektywnie obsługiwać duże prezentacje za pomocą Aspose.Slides?**  
 A3: Przetwarzaj slajdy w partiach i pozbywaj się obiektów, które nie są już potrzebne, aby zoptymalizować wykorzystanie pamięci.
-**P4: Czy istnieje możliwość podglądu zmian przed zapisaniem prezentacji?**
+
+**P4: Czy istnieje możliwość podglądu zmian przed zapisaniem prezentacji?**  
 A4: Użyj funkcji renderowania Aspose, aby wygenerować obrazy lub miniatury do podglądu.
-**P5: Czy mogę bezproblemowo zintegrować tę funkcję z istniejącymi aplikacjami Java?**
+
+**P5: Czy mogę bezproblemowo zintegrować tę funkcję z istniejącymi aplikacjami Java?**  
 A5: Tak, pod warunkiem, że poprawnie skonfigurowałeś swój projekt z Aspose.Slides i jego zależnościami.
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/java/).
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/slides/java/).

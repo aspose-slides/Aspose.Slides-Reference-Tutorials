@@ -139,16 +139,21 @@ Bạn đã học cách xuất các đối tượng OLE từ bản trình bày PP
 Các bước tiếp theo có thể bao gồm tích hợp chức năng này vào một ứng dụng lớn hơn hoặc khám phá các định dạng xuất khác được Aspose.Slides hỗ trợ.
 
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể sử dụng Aspose.Slides cho Java mà không cần giấy phép không?**
-   - Có, nhưng đầu ra sẽ có hình mờ đánh giá. Hãy mua giấy phép tạm thời hoặc mua để xóa chúng.
-**2. Phương pháp này có hỗ trợ tất cả các loại đối tượng OLE không?**
-   - Nó hỗ trợ hầu hết các loại tệp phổ biến như bảng tính Excel và tài liệu Word được nhúng trong tệp PowerPoint.
-**3. Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**
-   - Hãy cân nhắc việc chia bài thuyết trình thành các phần nhỏ hơn để xử lý hoặc tối ưu hóa việc sử dụng bộ nhớ như mô tả ở trên.
-**4. Có giới hạn số lượng đối tượng OLE có thể xuất không?**
-   - Aspose.Slides không áp đặt giới hạn cụ thể nào, nhưng hiệu suất có thể giảm khi có quá nhiều đối tượng phức tạp.
-**5. Tính năng này có xử lý được các tệp PPTX được mã hóa không?**
-   - Có, miễn là bạn có quyền truy cập vào khóa giải mã hoặc mật khẩu để mở tệp ban đầu.
+
+**1. Tôi có thể sử dụng Aspose.Slides cho Java mà không cần giấy phép không?**  
+Có, nhưng đầu ra sẽ có hình mờ đánh giá. Hãy mua giấy phép tạm thời hoặc mua để xóa chúng.
+
+**2. Phương pháp này có hỗ trợ tất cả các loại đối tượng OLE không?**  
+Nó hỗ trợ hầu hết các loại tệp phổ biến như bảng tính Excel và tài liệu Word được nhúng trong tệp PowerPoint.
+
+**3. Làm sao tôi có thể xử lý các bài thuyết trình lớn một cách hiệu quả?**  
+Hãy cân nhắc việc chia bài thuyết trình thành các phần nhỏ hơn để xử lý hoặc tối ưu hóa việc sử dụng bộ nhớ như mô tả ở trên.
+
+**4. Có giới hạn số lượng đối tượng OLE có thể xuất không?**  
+Aspose.Slides không áp đặt giới hạn cụ thể nào, nhưng hiệu suất có thể giảm khi có quá nhiều đối tượng phức tạp.
+
+**5. Tính năng này có xử lý được các tệp PPTX được mã hóa không?**  
+Có, miễn là bạn có quyền truy cập vào khóa giải mã hoặc mật khẩu để mở tệp ban đầu.
 
 ## Tài nguyên
 - **Tài liệu**: Để có hướng dẫn toàn diện, hãy truy cập [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).

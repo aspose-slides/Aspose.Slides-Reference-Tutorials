@@ -104,16 +104,22 @@ System.IO.File.Delete(originalFilePath);
 - 在控制资源使用情况的同时，尝试幻灯片切换或动画等附加功能。
 - 考虑将此解决方案集成到需要高效文档处理的大型应用程序中。
 ## 常见问题解答部分
-**Q1. Aspose.Slides for .NET 处理大文件与其他库有何不同？**
+
+**Q1. Aspose.Slides for .NET 处理大文件与其他库有何不同？**  
 A1. Aspose.Slides 使用 `BlobManagementOptions` 和 `LoadOptions` 通过保持演示文稿锁定而不将其完全加载到内存中来控制内存使用情况。
-**问题 2：我可以将此解决方案与基于云的存储系统一起使用吗？**
+
+**我可以将此解决方案与基于云的存储系统一起使用吗？**  
 A2. 是的，您可以将 Aspose.Slides 集成到与 Azure Blob Storage 或 AWS S3 等云存储解决方案交互的应用程序中。
-**打开大型演示文稿时，有哪些常见问题？**
+
+**打开大型演示文稿时，有哪些常见问题？**  
 A3. 常见问题包括内存占用过高和性能缓慢，可以通过配置来缓解 `BlobManagementOptions`。
-**Q4. 如何获取 Aspose.Slides 的临时许可证？**
+
+**Q4. 如何获取 Aspose.Slides 的临时许可证？**  
 A4. 您可以从 Aspose 官方网站申请临时许可证，以无限制地访问所有功能。
-**Q5. 如果我遇到 Aspose.Slides 问题，可以获得支持吗？**
+
+**Q5. 如果我遇到 Aspose.Slides 问题，可以获得支持吗？**  
 A5. 是的，您可以通过 Aspose 的社区论坛寻求支持，或联系他们的客户服务寻求帮助。
+
 ## 资源
 - **文档**： [Aspose Slides .NET 参考](https://reference.aspose.com/slides/net/)
 - **下载**： [Aspose Slides 发布](https://releases.aspose.com/slides/net/)

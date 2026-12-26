@@ -102,16 +102,22 @@ Java için Aspose.Slides ile çalışırken şu performans ipuçlarını aklın�
 Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak PowerPoint sunumlarında geometrik şekilleri nasıl düzenleyeceğinizi öğrendiniz. Bu yetenek, slayt tasarımlarınız üzerinde hassas kontrol sağlar ve profesyonel görünümlü sunumlar oluşturmada güçlü bir araç olabilir.
 Daha fazla araştırma için Aspose.Slides tarafından sunulan diğer şekil düzenleme özelliklerini incelemeyi düşünün. Bu çözümü bir sonraki projenizde uygulamaya çalışın!
 ## SSS Bölümü
-**S: Java için Aspose.Slides nedir?**
-A: Geliştiricilerin Java kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmalarına ve düzenlemelerine olanak tanıyan bir kütüphanedir.
-**S: Birden fazla segmenti aynı anda kaldırabilir miyim?**
-A: Evet, arayabilirsiniz `removeAt()` Kaldırmak istediğiniz her segment indeksi için bir döngüde.
-**S: Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**
-A: Öncelikle yukarıda gösterildiği gibi Maven veya Gradle kullanarak kurulumunu yapın veya doğrudan resmi siteden indirin.
-**S: PPTX dışında başka dosya formatları için destek var mı?**
-C: Evet, Aspose.Slides PDF ve resim aktarımı da dahil olmak üzere çeşitli sunum formatlarını destekler.
-**S: Aspose.Slides for Java'yı ticari bir projede kullanabilir miyim?**
-A: Kesinlikle. Projelerinizde tam işlevsellik sağlamak için satın alın veya geçici bir lisans edinin.
+
+**S: Java için Aspose.Slides nedir?**  
+Geliştiricilerin Java kullanarak PowerPoint sunumlarını programlı bir şekilde oluşturmalarına ve düzenlemelerine olanak tanıyan bir kütüphanedir.
+
+**S: Birden fazla segmenti aynı anda kaldırabilir miyim?**  
+Evet, arayabilirsiniz `removeAt()` Kaldırmak istediğiniz her segment indeksi için bir döngüde.
+
+**S: Aspose.Slides for Java'yı kullanmaya nasıl başlarım?**  
+Öncelikle yukarıda gösterildiği gibi Maven veya Gradle kullanarak kurulumunu yapın veya doğrudan resmi siteden indirin.
+
+**S: PPTX dışında başka dosya formatları için destek var mı?**  
+Evet, Aspose.Slides PDF ve resim aktarımı da dahil olmak üzere çeşitli sunum formatlarını destekler.
+
+**S: Aspose.Slides for Java'yı ticari bir projede kullanabilir miyim?**  
+Kesinlikle. Projelerinizde tam işlevsellik sağlamak için satın alın veya geçici bir lisans edinin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java API Başvurusu](https://reference.aspose.com/slides/java/)
 - **İndirmek**: [En Son Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/)

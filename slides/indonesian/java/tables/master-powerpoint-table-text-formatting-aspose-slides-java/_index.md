@@ -140,13 +140,18 @@ Dengan memanfaatkan fitur-fitur ini, Anda dapat mengotomatiskan berbagai tugas p
 Anda kini telah menguasai pemformatan teks dalam tabel PowerPoint menggunakan Aspose.Slides untuk Java. Dengan mengotomatiskan tugas-tugas ini, Anda dapat meningkatkan produktivitas dan kualitas presentasi secara signifikan. Terus jelajahi fitur-fitur Aspose.Slides lainnya untuk membuka kemampuan yang lebih hebat lagi.
 Langkah selanjutnya dapat mencakup bereksperimen dengan format teks berbeda atau mengintegrasikan fungsi ini ke dalam alur kerja aplikasi yang lebih besar.
 ## Bagian FAQ
-**Q1: Apa versi Java minimum yang didukung oleh Aspose.Slides?**
+
+**Q1: Apa versi Java minimum yang didukung oleh Aspose.Slides?**  
 A1: JDK 16 atau yang lebih baru diperlukan untuk kinerja dan kompatibilitas yang optimal.
-**Q2: Dapatkah saya memformat beberapa kolom sekaligus?**
+
+**Q2: Dapatkah saya memformat beberapa kolom sekaligus?**  
 A2: Ya, ulangi lagi `someTable.getColumns()` untuk menerapkan pemformatan pada setiap kolom satu per satu.
-**Q3: Bagaimana cara menangani pengecualian selama pemuatan presentasi?**
+
+**Q3: Bagaimana cara menangani pengecualian selama pemuatan presentasi?**  
 A3: Gunakan blok try-catch untuk mengelola IOExceptions atau pengecualian Aspose.Slides tertentu.
-**Q4: Apakah ada batasan jumlah slide atau tabel yang dapat diproses?**
+
+**Q4: Apakah ada batasan jumlah slide atau tabel yang dapat diproses?**  
 A4: Meskipun tidak dibatasi secara eksplisit, kinerja dapat menurun jika presentasi berukuran sangat besar. Optimalkan dengan memproses segmen yang lebih kecil jika diperlukan.
-**Q5: Bagaimana cara saya berkontribusi untuk meningkatkan Aspose.Slides?**
+
+**Q5: Bagaimana cara saya berkontribusi untuk meningkatkan Aspose.Slides?**  
 A5: Bergabunglah dengan [Forum Aspose](https://forum.aspose.com/c/slides/11) untuk mendiskusikan fitur atau melaporkan bug.

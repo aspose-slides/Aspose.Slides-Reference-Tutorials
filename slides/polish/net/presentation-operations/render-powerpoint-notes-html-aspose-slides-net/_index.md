@@ -95,16 +95,22 @@ Dzięki temu przewodnikowi nauczyłeś się, jak renderować notatki PowerPoint 
 - Poznaj inne funkcje Aspose.Slides umożliwiające zaawansowaną manipulację dokumentami.
 Gotowy, aby to wypróbować? Zacznij konwertować swoje prezentacje już dziś!
 ## Sekcja FAQ
-**P1: Czy mogę konwertować slajdy bez notatek, korzystając z tej metody?**
+
+**P1: Czy mogę konwertować slajdy bez notatek, korzystając z tej metody?**  
 Tak, wystarczy dostosować `NotesPosition` lub pominąć konfigurację notatek w `HtmlOptions`.
-**P2: Jak skutecznie prowadzić długie prezentacje?**
+
+**P2: Jak skutecznie prowadzić długie prezentacje?**  
 Warto podzielić prezentację na mniejsze części i omówić je sekwencyjnie.
-**P3: Jakie są najczęstsze błędy występujące podczas konwersji?**
+
+**P3: Jakie są najczęstsze błędy występujące podczas konwersji?**  
 Typowe problemy obejmują nieprawidłowe ścieżki plików i niewystarczające uprawnienia. Upewnij się, że konfiguracja jest prawidłowa, aby tego uniknąć.
-**P4: Czy istnieje możliwość dalszego dostosowania wyników HTML?**
+
+**P4: Czy istnieje możliwość dalszego dostosowania wyników HTML?**  
 Tak, Aspose.Slides oferuje szerokie możliwości personalizacji wynikowego kodu HTML.
-**P5: Gdzie mogę dowiedzieć się więcej o funkcjach Aspose.Slides?**
+
+**P5: Gdzie mogę dowiedzieć się więcej o funkcjach Aspose.Slides?**  
 Odwiedź ich [dokumentacja](https://reference.aspose.com/slides/net/) aby uzyskać kompleksowe przewodniki i odniesienia do API.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/net/)

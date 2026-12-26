@@ -89,16 +89,22 @@ Việc thành thạo việc xóa ảnh có thể mang lại lợi ích trong nhi
 ## Phần kết luận
 Bây giờ bạn đã thành thạo cách xóa vùng bị cắt khỏi PictureFrames trong PowerPoint bằng Aspose.Slides for Python. Khám phá các tính năng bổ sung của thư viện và tích hợp chức năng này vào các dự án lớn hơn. Hãy thử triển khai giải pháp này ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Nếu hình dạng của tôi không phải là PictureFrame thì sao?**
-A1: Đảm bảo bạn xác định đúng hình dạng là PictureFrames trước khi gọi `delete_picture_cropped_areas`.
-**Câu hỏi 2: Làm thế nào để xử lý các định dạng hình ảnh khác nhau trong PowerPoint?**
-A2: Aspose.Slides hỗ trợ nhiều định dạng hình ảnh; tham khảo tài liệu để biết các loại được hỗ trợ và phương pháp chuyển đổi.
-**Câu hỏi 3: Tôi có thể tự động hóa quy trình này cho nhiều slide không?**
-A3: Có, lặp qua tất cả các hình dạng trên mỗi slide để áp dụng chức năng xóa ảnh khi cần.
-**Câu hỏi 4: Sử dụng Aspose.Slides có lợi ích gì so với các tính năng gốc của PowerPoint?**
-A4: Aspose.Slides cung cấp khả năng lập trình mở rộng để tự động hóa và tùy chỉnh ngoài các tùy chọn gốc của PowerPoint.
-**Câu hỏi 5: Làm thế nào để khắc phục lỗi trong tập lệnh của tôi?**
-A5: Sử dụng công cụ gỡ lỗi của Python và tham khảo tài liệu Aspose để giải quyết thông báo lỗi hiệu quả.
+
+**Câu hỏi 1: Nếu hình dạng của tôi không phải là PictureFrame thì sao?**  
+A: Đảm bảo bạn xác định đúng hình dạng là PictureFrames trước khi gọi `delete_picture_cropped_areas`.
+
+**Câu hỏi 2: Làm thế nào để xử lý các định dạng hình ảnh khác nhau trong PowerPoint?**  
+A: Aspose.Slides hỗ trợ nhiều định dạng hình ảnh; tham khảo tài liệu để biết các loại được hỗ trợ và phương pháp chuyển đổi.
+
+**Câu hỏi 3: Tôi có thể tự động hóa quy trình này cho nhiều slide không?**  
+A: Có, lặp qua tất cả các hình dạng trên mỗi slide để áp dụng chức năng xóa ảnh khi cần.
+
+**Câu hỏi 4: Sử dụng Aspose.Slides có lợi ích gì so với các tính năng gốc của PowerPoint?**  
+A: Aspose.Slides cung cấp khả năng lập trình mở rộng để tự động hóa và tùy chỉnh ngoài các tùy chọn gốc của PowerPoint.
+
+**Câu hỏi 5: Làm thế nào để khắc phục lỗi trong tập lệnh của tôi?**  
+A: Sử dụng công cụ gỡ lỗi của Python và tham khảo tài liệu Aspose để giải quyết thông báo lỗi hiệu quả.
+
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/slides/python-net/)
 - [Tải xuống Thư viện](https://releases.aspose.com/slides/python-net/)

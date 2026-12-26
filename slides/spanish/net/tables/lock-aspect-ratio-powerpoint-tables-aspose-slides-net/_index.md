@@ -85,16 +85,22 @@ Al trabajar con Aspose.Slides, tenga en cuenta estos consejos:
 Al dominar el bloqueo y desbloqueo de la relación de aspecto de las tablas con Aspose.Slides, podrá garantizar que sus presentaciones de PowerPoint mantengan la integridad de diseño deseada. Esta guía le proporcionó un enfoque paso a paso para implementar esta función en C#.
 Para explorar más a fondo las capacidades de Aspose.Slides, considere profundizar en su extensa documentación o experimentar con funciones adicionales como transiciones de diapositivas y animaciones.
 ## Sección de preguntas frecuentes
-**P1: ¿Cómo instalo Aspose.Slides para .NET?**
+
+**P1: ¿Cómo instalo Aspose.Slides para .NET?**  
 A1: Utilice los métodos de instalación proporcionados a través de .NET CLI, el Administrador de paquetes o la interfaz de usuario NuGet para integrarlo en su proyecto.
-**P2: ¿Puedo bloquear la relación de aspecto de formas que no sean tablas?**
+
+**P2: ¿Puedo bloquear la relación de aspecto de formas que no sean tablas?**  
 A2: Sí, esta función se aplica a todos los tipos de formas compatibles con PowerPoint.
-**P3: ¿Qué debo hacer si mi tabla no se redimensiona como esperaba?**
+
+**P3: ¿Qué debo hacer si mi tabla no se redimensiona como esperaba?**  
 A3: Verifique que la tabla esté correctamente identificada y que no haya elementos de diapositiva conflictivos que la afecten.
-**P4: ¿Cómo puedo administrar las licencias de Aspose.Slides?**
+
+**P4: ¿Cómo puedo administrar las licencias de Aspose.Slides?**  
 A4: Empieza con una prueba gratuita u obtén una licencia temporal de Aspose. Para un uso a largo plazo, considera comprar una licencia.
-**P5: ¿Existen prácticas recomendadas de rendimiento para el uso de Aspose.Slides en aplicaciones .NET?**
+
+**P5: ¿Existen prácticas recomendadas de rendimiento para el uso de Aspose.Slides en aplicaciones .NET?**  
 A5: Optimizar procesando únicamente los elementos necesarios y garantizar una gestión eficiente de la memoria mediante patrones de eliminación adecuados.
+
 ## Recursos
 - **Documentación**: [Documentación de Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Descargar**: [Lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/net/)

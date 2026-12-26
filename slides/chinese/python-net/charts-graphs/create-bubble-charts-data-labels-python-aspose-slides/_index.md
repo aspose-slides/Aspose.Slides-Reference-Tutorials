@@ -118,13 +118,18 @@ create_bubble_chart_with_labels()
 - 探索更多自定义选项 [Aspose 文档](https://reference。aspose.com/slides/python-net/).
 准备好尝试了吗？在您的项目中实施此解决方案，增强您的数据可视化能力！
 ## 常见问题解答部分
-**问题1：什么是 Aspose.Slides for Python？**
-答：它是一个允许开发人员以编程方式操作 PowerPoint 演示文稿的库。
-**问题2：我可以将 Aspose.Slides 与其他编程语言一起使用吗？**
-答：是的，它支持 .NET、Java 等。检查 [这里](https://reference。aspose.com/slides/).
-**问题 3：如何获得完整功能访问的临时许可证？**
-答：通过以下方式申请 [购买页面](https://purchase。aspose.com/temporary-license/).
-**Q4：使用 Aspose.Slides 可以创建哪些类型的图表？**
-答：它支持各种图表，包括气泡图、条形图、折线图等。
-**Q5：如何更新图表中现有的数据标签？**
-答：修改 `value_from_cell` 属性指向新的单元格值，如上所示。
+
+**什么是 Aspose.Slides for Python？**  
+答: 它是一个允许开发人员以编程方式操作 PowerPoint 演示文稿的库。
+
+**我可以将 Aspose.Slides 与其他编程语言一起使用吗？**  
+答: 是的，它支持 .NET、Java 等。检查 [这里](https://reference。aspose.com/slides/).
+
+**如何获得完整功能访问的临时许可证？**  
+答: 通过以下方式申请 [购买页面](https://purchase。aspose.com/temporary-license/).
+
+**使用 Aspose.Slides 可以创建哪些类型的图表？**  
+答: 它支持各种图表，包括气泡图、条形图、折线图等。
+
+**如何更新图表中现有的数据标签？**  
+答: 修改 `value_from_cell` 属性指向新的单元格值，如上所示。

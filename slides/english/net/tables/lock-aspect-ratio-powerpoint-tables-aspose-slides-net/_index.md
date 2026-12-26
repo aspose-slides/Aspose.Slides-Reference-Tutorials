@@ -90,16 +90,22 @@ When working with Aspose.Slides, keep these tips in mind:
 By mastering how to lock and unlock the aspect ratio of tables using Aspose.Slides, you can ensure your PowerPoint presentations maintain their intended design integrity. This guide provided a step-by-step approach to implementing this feature in C#.
 To further explore Aspose.Slides capabilities, consider delving into its extensive documentation or experimenting with additional features like slide transitions and animations.
 ## FAQ Section
-**Q1: How do I install Aspose.Slides for .NET?**
+
+**Q1: How do I install Aspose.Slides for .NET?**  
 A1: Use the provided installation methods via .NET CLI, Package Manager, or NuGet UI to integrate it into your project.
-**Q2: Can I lock the aspect ratio of shapes other than tables?**
+
+**Q2: Can I lock the aspect ratio of shapes other than tables?**  
 A2: Yes, this feature applies to all supported shape types in PowerPoint.
-**Q3: What should I do if my table isn’t resizing as expected?**
+
+**Q3: What should I do if my table isn’t resizing as expected?**  
 A3: Check that the table is correctly identified and that no conflicting slide elements are affecting it.
-**Q4: How can I manage licenses for Aspose.Slides?**
+
+**Q4: How can I manage licenses for Aspose.Slides?**  
 A4: Start with a free trial or obtain a temporary license from Aspose. For long-term use, consider purchasing a license.
-**Q5: Are there performance best practices for using Aspose.Slides in .NET applications?**
+
+**Q5: Are there performance best practices for using Aspose.Slides in .NET applications?**  
 A5: Optimize by processing only necessary elements and ensure efficient memory management through proper disposal patterns.
+
 ## Resources
 - **Documentation**: [Aspose.Slides Documentation](https://reference.aspose.com/slides/net/)
 - **Download**: [Aspose.Slides Releases](https://releases.aspose.com/slides/net/)

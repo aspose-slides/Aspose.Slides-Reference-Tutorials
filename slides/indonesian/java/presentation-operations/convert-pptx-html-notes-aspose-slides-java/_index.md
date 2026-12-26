@@ -86,16 +86,22 @@ Mengoptimalkan kinerja adalah kunci saat bekerja dengan presentasi besar:
 ## Kesimpulan
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang jelas tentang cara mengonversi presentasi PowerPoint ke HTML menggunakan Aspose.Slides untuk Java. Alat canggih ini memungkinkan Anda menyimpan catatan pembicara dalam dokumen web, sehingga meningkatkan nilai informasinya. Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur dan integrasi tambahan yang ditawarkan oleh Aspose.Slides.
 ## Bagian FAQ
-**Q1: Apa keuntungan utama mengonversi PPTX ke HTML menggunakan Aspose.Slides?**
+
+**Q1: Apa keuntungan utama mengonversi PPTX ke HTML menggunakan Aspose.Slides?**  
 A1: Memungkinkan Anda menyimpan catatan pembicara dalam format yang ramah web sambil memastikan kompatibilitas tinggi di berbagai browser.
-**Q2: Dapatkah saya menggunakan metode ini untuk presentasi dengan animasi yang rumit?**
+
+**Q2: Dapatkah saya menggunakan metode ini untuk presentasi dengan animasi yang rumit?**  
 A2: Meskipun efek animasi dasar didukung, animasi yang rumit mungkin tidak ditampilkan dengan sempurna dalam HTML.
-**Q3: Bagaimana cara menangani presentasi besar tanpa mengalami masalah memori?**
+
+**Q3: Bagaimana cara menangani presentasi besar tanpa mengalami masalah memori?**  
 A3: Buang `Presentation` objek setelah menyimpan dan mengoptimalkan pengaturan lingkungan Java Anda untuk mengelola sumber daya secara efektif.
-**Q4: Apakah mungkin untuk menyesuaikan tata letak catatan lebih jauh daripada opsi BottomFull?**
+
+**Q4: Apakah mungkin untuk menyesuaikan tata letak catatan lebih jauh daripada opsi BottomFull?**  
 A4: Ya, Aspose.Slides menyediakan berbagai opsi tata letak yang dapat Anda jelajahi dalam dokumentasinya.
-**Q5: Apa yang harus saya lakukan jika file HTML hasil konversi terlihat berbeda dari slide aslinya?**
+
+**Q5: Apa yang harus saya lakukan jika file HTML hasil konversi terlihat berbeda dari slide aslinya?**  
 A5: Periksa Anda `HtmlOptions` pengaturan dan pastikan semua konfigurasi selaras dengan format keluaran yang Anda inginkan.
+
 ## Sumber daya
 - **Dokumentasi:** [Referensi Aspose.Slides untuk Java](https://reference.aspose.com/slides/java/)
 - **Unduh:** [Unduhan Rilis Terbaru](https://releases.aspose.com/slides/java/)

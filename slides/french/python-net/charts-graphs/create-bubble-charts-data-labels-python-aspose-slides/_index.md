@@ -118,13 +118,18 @@ Vous savez maintenant comment créer des graphiques à bulles avec des étiquett
 - Explorez d'autres options de personnalisation dans le [Documentation Aspose](https://reference.aspose.com/slides/python-net/).
 Prêt à l'essayer ? Implémentez cette solution dans vos projets et améliorez vos capacités de visualisation de données !
 ## Section FAQ
-**Q1 : Qu'est-ce qu'Aspose.Slides pour Python ?**
-R : C'est une bibliothèque permettant aux développeurs de manipuler des présentations PowerPoint par programmation.
-**Q2 : Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**
-R : Oui, il prend en charge .NET, Java et bien d'autres. Vérifiez [ici](https://reference.aspose.com/slides/).
-**Q3 : Comment puis-je obtenir une licence temporaire pour accéder à toutes les fonctionnalités ?**
-A : Postulez via le [page d'achat](https://purchase.aspose.com/temporary-license/).
-**Q4 : Quels types de graphiques peuvent être créés avec Aspose.Slides ?**
-R : Il prend en charge divers graphiques, notamment à bulles, à barres, à lignes, etc.
-**Q5 : Comment mettre à jour les étiquettes de données existantes dans un graphique ?**
-A : Modifier le `value_from_cell` propriété pour pointer vers de nouvelles valeurs de cellule comme démontré ci-dessus.
+
+**Q1: Qu'est-ce qu'Aspose.Slides pour Python ?**  
+C'est une bibliothèque permettant aux développeurs de manipuler des présentations PowerPoint par programmation.
+
+**Q2: Puis-je utiliser Aspose.Slides avec d’autres langages de programmation ?**  
+Oui, il prend en charge .NET, Java et bien d'autres. Vérifiez [ici](https://reference.aspose.com/slides/).
+
+**Q3: Comment puis-je obtenir une licence temporaire pour accéder à toutes les fonctionnalités ?**  
+Postulez via le [page d'achat](https://purchase.aspose.com/temporary-license/).
+
+**Q4: Quels types de graphiques peuvent être créés avec Aspose.Slides ?**  
+Il prend en charge divers graphiques, notamment à bulles, à barres, à lignes, etc.
+
+**Q5: Comment mettre à jour les étiquettes de données existantes dans un graphique ?**  
+Modifier le `value_from_cell` propriété pour pointer vers de nouvelles valeurs de cellule comme démontré ci-dessus.

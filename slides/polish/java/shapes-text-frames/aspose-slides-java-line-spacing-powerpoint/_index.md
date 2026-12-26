@@ -122,16 +122,22 @@ Poznaj dodatkowe funkcje Aspose.Slides, takie jak dodawanie animacji i łączeni
 ### Wezwanie do działania
 Wypróbuj te techniki w swoim kolejnym projekcie i zobacz, jaką różnicę to robi!
 ## Sekcja FAQ
-**P1: Czym jest Aspose.Slides dla Java?**
+
+**P1: Czym jest Aspose.Slides dla Java?**  
 A1: Jest to kompleksowa biblioteka umożliwiająca programistom Java programowe tworzenie, edytowanie i konwertowanie prezentacji PowerPoint.
-**P2: Jak mogę sobie poradzić z różnymi kształtami ramek tekstowych w mojej prezentacji?**
+
+**P2: Jak mogę sobie poradzić z różnymi kształtami ramek tekstowych w mojej prezentacji?**  
 A2: Przed uzyskaniem dostępu do kształtu sprawdź jego typ. `TextFrame` aby uniknąć błędów. Użyj `if (shape instanceof AutoShape)` w celu walidacji.
-**P3: Czy mogę dostosować odstępy między wierszami w kilku akapitach jednocześnie?**
+
+**P3: Czy mogę dostosować odstępy między wierszami w kilku akapitach jednocześnie?**  
 A3: Tak, przejrzyj wszystkie akapity w ramce tekstowej i zastosuj takie same zmiany formatowania, jakie są potrzebne.
-**P4: Jakie są najczęstsze problemy przy dostosowywaniu odstępu między wierszami?**
+
+**P4: Jakie są najczęstsze problemy przy dostosowywaniu odstępu między wierszami?**  
 A4: Częste problemy obejmują nieprawidłowe typy kształtów lub nieprawidłowo skonfigurowane ścieżki plików. Upewnij się, że importy i konfiguracje ścieżek są prawidłowe, aby uniknąć tych błędów.
-**P5: Jak rozwiązywać problemy z wydajnością podczas korzystania z Aspose.Slides dla Java?**
+
+**P5: Jak rozwiązywać problemy z wydajnością podczas korzystania z Aspose.Slides dla Java?**  
 A5: Monitoruj wykorzystanie pamięci, optymalizuj liczbę slajdów ładowanych jednocześnie i upewnij się, że korzystasz ze zgodnej wersji JDK.
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Pobierać**:Pobierz najnowsze wersje bibliotek z [Wydania Aspose.Slides](https://releases.aspose.com/slides/java/).

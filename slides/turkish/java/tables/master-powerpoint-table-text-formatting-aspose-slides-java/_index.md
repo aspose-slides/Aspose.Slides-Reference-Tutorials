@@ -140,13 +140,18 @@ Bu özelliklerden yararlanarak çeşitli sunum görevlerini otomatikleştirebili
 Artık Aspose.Slides for Java kullanarak PowerPoint tablolarındaki metni biçimlendirmede ustalaştınız. Bu görevleri otomatikleştirerek üretkenliğinizi ve sunum kalitenizi önemli ölçüde artırabilirsiniz. Daha da güçlü yeteneklerin kilidini açmak için Aspose.Slides'ın diğer özelliklerini keşfetmeye devam edin.
 Sonraki adımlar arasında farklı metin biçimleriyle denemeler yapmak veya bu işlevselliği daha geniş bir uygulama iş akışına entegre etmek yer alabilir.
 ## SSS Bölümü
-**S1: Aspose.Slides'ın desteklediği minimum Java sürümü nedir?**
-C1: En iyi performans ve uyumluluk için JDK 16 veya üzeri gereklidir.
-**S2: Birden fazla sütunu aynı anda biçimlendirebilir miyim?**
-A2: Evet, tekrarla `someTable.getColumns()` Her sütuna ayrı ayrı biçimlendirme uygulamak.
-**S3: Sunum yüklenirken istisnaları nasıl ele alabilirim?**
-C3: IOException'ları veya belirli Aspose.Slides istisnalarını yönetmek için try-catch bloklarını kullanın.
-**S4: İşlenebilecek slayt veya tablo sayısında bir sınırlama var mı?**
-A4: Açıkça sınırlandırılmamış olsa da, performans çok büyük sunumlarda düşebilir. Gerekirse daha küçük segmentleri işleyerek optimize edin.
-**S5: Aspose.Slides'ın iyileştirilmesine nasıl katkıda bulunabilirim?**
-A5: Katılın [Aspose Forum](https://forum.aspose.com/c/slides/11) özellikleri tartışmak veya hataları bildirmek için.
+
+**S1: Aspose.Slides'ın desteklediği minimum Java sürümü nedir?**  
+En iyi performans ve uyumluluk için JDK 16 veya üzeri gereklidir.
+
+**S2: Birden fazla sütunu aynı anda biçimlendirebilir miyim?**  
+Evet, tekrarla `someTable.getColumns()` Her sütuna ayrı ayrı biçimlendirme uygulamak.
+
+**S3: Sunum yüklenirken istisnaları nasıl ele alabilirim?**  
+IOException'ları veya belirli Aspose.Slides istisnalarını yönetmek için try-catch bloklarını kullanın.
+
+**S4: İşlenebilecek slayt veya tablo sayısında bir sınırlama var mı?**  
+Açıkça sınırlandırılmamış olsa da, performans çok büyük sunumlarda düşebilir. Gerekirse daha küçük segmentleri işleyerek optimize edin.
+
+**S5: Aspose.Slides'ın iyileştirilmesine nasıl katkıda bulunabilirim?**  
+Katılın [Aspose Forum](https://forum.aspose.com/c/slides/11) özellikleri tartışmak veya hataları bildirmek için.

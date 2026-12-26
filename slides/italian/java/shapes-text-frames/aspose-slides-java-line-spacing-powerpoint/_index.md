@@ -122,16 +122,22 @@ Esplora le funzionalità aggiuntive di Aspose.Slides, come l'aggiunta di animazi
 ### invito all'azione
 Prova ad applicare queste tecniche al tuo prossimo progetto e scopri la differenza che fa!
 ## Sezione FAQ
-**D1: Che cos'è Aspose.Slides per Java?**
-A1: È una libreria completa che consente agli sviluppatori Java di creare, manipolare e convertire le presentazioni di PowerPoint a livello di programmazione.
-**D2: Come posso gestire le diverse forme delle cornici di testo nella mia presentazione?**
-A2: Controllare il tipo di forma prima di accedervi `TextFrame` per evitare errori. Usa `if (shape instanceof AutoShape)` per la convalida.
-**D3: Posso regolare la spaziatura delle righe per più paragrafi contemporaneamente?**
-A3: Sì, puoi scorrere tutti i paragrafi in una cornice di testo e applicare le stesse modifiche di formattazione secondo necessità.
-**D4: Quali sono alcuni problemi comuni nella regolazione della spaziatura delle linee?**
-R4: Problemi comuni includono tipi di forma errati o percorsi di file non configurati correttamente. Assicurarsi che le importazioni e le configurazioni dei percorsi siano corrette per evitare questi errori.
-**D5: Come posso risolvere i problemi di prestazioni quando utilizzo Aspose.Slides per Java?**
-A5: Monitorare l'utilizzo della memoria, ottimizzare il numero di diapositive caricate contemporaneamente e assicurarsi di utilizzare una versione JDK compatibile.
+
+**D1: Che cos'è Aspose.Slides per Java?**  
+È una libreria completa che consente agli sviluppatori Java di creare, manipolare e convertire le presentazioni di PowerPoint a livello di programmazione.
+
+**D2: Come posso gestire le diverse forme delle cornici di testo nella mia presentazione?**  
+Controllare il tipo di forma prima di accedervi `TextFrame` per evitare errori. Usa `if (shape instanceof AutoShape)` per la convalida.
+
+**D3: Posso regolare la spaziatura delle righe per più paragrafi contemporaneamente?**  
+Sì, puoi scorrere tutti i paragrafi in una cornice di testo e applicare le stesse modifiche di formattazione secondo necessità.
+
+**D4: Quali sono alcuni problemi comuni nella regolazione della spaziatura delle linee?**  
+Problemi comuni includono tipi di forma errati o percorsi di file non configurati correttamente. Assicurarsi che le importazioni e le configurazioni dei percorsi siano corrette per evitare questi errori.
+
+**D5: Come posso risolvere i problemi di prestazioni quando utilizzo Aspose.Slides per Java?**  
+Monitorare l'utilizzo della memoria, ottimizzare il numero di diapositive caricate contemporaneamente e assicurarsi di utilizzare una versione JDK compatibile.
+
 ## Risorse
 - **Documentazione**Esplora guide dettagliate e riferimenti API su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Scaricamento**: Ottieni le ultime versioni della libreria da [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/java/).

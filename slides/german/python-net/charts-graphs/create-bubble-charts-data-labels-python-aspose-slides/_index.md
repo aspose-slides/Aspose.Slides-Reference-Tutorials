@@ -118,13 +118,18 @@ Sie wissen nun, wie Sie mit Aspose.Slides für Python Blasendiagramme mit Datenb
 - Entdecken Sie weitere Anpassungsmöglichkeiten in der [Aspose-Dokumentation](https://reference.aspose.com/slides/python-net/).
 Bereit zum Ausprobieren? Implementieren Sie diese Lösung in Ihre Projekte und verbessern Sie Ihre Datenvisualisierungsfunktionen!
 ## FAQ-Bereich
-**F1: Was ist Aspose.Slides für Python?**
-A: Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu bearbeiten.
-**F2: Kann ich Aspose.Slides mit anderen Programmiersprachen verwenden?**
-A: Ja, es unterstützt .NET, Java und mehr. Überprüfen Sie [Hier](https://reference.aspose.com/slides/).
-**F3: Wie erhalte ich eine temporäre Lizenz für den vollständigen Funktionszugriff?**
-A: Bewerben Sie sich über das [Kaufseite](https://purchase.aspose.com/temporary-license/).
-**F4: Welche Arten von Diagrammen können mit Aspose.Slides erstellt werden?**
-A: Es unterstützt verschiedene Diagramme, darunter Blasen-, Balken-, Liniendiagramme und mehr.
-**F5: Wie aktualisiere ich vorhandene Datenbeschriftungen in einem Diagramm?**
-A: Ändern Sie die `value_from_cell` Eigenschaft, um auf neue Zellenwerte zu verweisen, wie oben gezeigt.
+
+**F1: Was ist Aspose.Slides für Python?**  
+A1: Es handelt sich um eine Bibliothek, die es Entwicklern ermöglicht, PowerPoint-Präsentationen programmgesteuert zu bearbeiten.
+
+**F2: Kann ich Aspose.Slides mit anderen Programmiersprachen verwenden?**  
+A2: Ja, es unterstützt .NET, Java und mehr. Überprüfen Sie [Hier](https://reference.aspose.com/slides/).
+
+**F3: Wie erhalte ich eine temporäre Lizenz für den vollständigen Funktionszugriff?**  
+A3: Bewerben Sie sich über das [Kaufseite](https://purchase.aspose.com/temporary-license/).
+
+**F4: Welche Arten von Diagrammen können mit Aspose.Slides erstellt werden?**  
+A4: Es unterstützt verschiedene Diagramme, darunter Blasen-, Balken-, Liniendiagramme und mehr.
+
+**F5: Wie aktualisiere ich vorhandene Datenbeschriftungen in einem Diagramm?**  
+A5: Ändern Sie die `value_from_cell` Eigenschaft, um auf neue Zellenwerte zu verweisen, wie oben gezeigt.

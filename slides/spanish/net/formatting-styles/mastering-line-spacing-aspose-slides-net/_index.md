@@ -119,16 +119,22 @@ Este tutorial explicó cómo ajustar el interlineado en diapositivas de PowerPoi
 ### Próximos pasos
 Explora las funciones adicionales de Aspose.Slides, como el formato de texto, las transiciones de diapositivas y la incrustación multimedia, para mejorar aún más tus presentaciones. ¡Prueba la solución en tus proyectos y explora todas las capacidades de Aspose.Slides .NET!
 ## Sección de preguntas frecuentes
-**P1: ¿Puedo ajustar el interlineado de todas las diapositivas a la vez?**
+
+**P1: ¿Puedo ajustar el interlineado de todas las diapositivas a la vez?**  
 Sí, itere sobre cada diapositiva y aplique un formato similar al que se muestra arriba.
-**P2: ¿Qué pasa si mi texto no aparece después de guardarlo?**
+
+**P2: ¿Qué pasa si mi texto no aparece después de guardarlo?**  
 Asegúrate de que las formas estén correctamente referenciadas y contengan texto. Revisa también las variables de ruta en tu código.
-**P3: ¿Cómo puedo manejar varios párrafos con diferentes requisitos de espaciado?**
+
+**P3: ¿Cómo puedo manejar varios párrafos con diferentes requisitos de espaciado?**  
 Iterar a través de cada párrafo dentro de un `TextFrame` para aplicar reglas de formato específicas individualmente.
-**P4: ¿Aspose.Slides para .NET es compatible con todas las versiones de PowerPoint?**
+
+**P4: ¿Aspose.Slides para .NET es compatible con todas las versiones de PowerPoint?**  
 Aspose.Slides admite varios formatos de PowerPoint, incluidos PPT y PPTX. Consulta la [documentación](https://reference.aspose.com/slides/net/) para obtener detalles de compatibilidad.
-**P5: ¿Dónde puedo encontrar más recursos sobre Aspose.Slides .NET?**
+
+**P5: ¿Dónde puedo encontrar más recursos sobre Aspose.Slides .NET?**  
 Visita la página oficial [Documentación de Aspose](https://reference.aspose.com/slides/net/) y [Foro de soporte](https://forum.aspose.com/c/slides/11) para guías adicionales, ejemplos y soporte de la comunidad.
+
 ## Recursos
 - **Documentación**:Explore la documentación detallada de la API en [Referencia de Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Descargar**:Acceda a la última versión de Aspose.Slides para .NET desde NuGet o [Lanzamientos de Aspose](https://releases.aspose.com/slides/net/).

@@ -105,16 +105,21 @@ Vous savez maintenant comment extraire l'audio d'une chronologie de diapositives
 Pour explorer davantage les fonctionnalités d'Aspose.Slides ou approfondir le développement .NET, n'hésitez pas à tester d'autres fonctionnalités de la bibliothèque. Intégrez cette solution à vos projets dès aujourd'hui !
 
 ## Section FAQ
-**Q : Comment puis-je garantir la compatibilité avec les anciennes versions de PowerPoint ?**
-A : Testez les fichiers audio extraits sur différentes versions de PowerPoint pour confirmer la compatibilité.
-**Q : Quelles sont les limites d’Aspose.Slides pour .NET ?**
-R : Bien que puissantes, certaines fonctionnalités avancées de PowerPoint peuvent ne pas être entièrement prises en charge. Vérifiez [documentation](https://reference.aspose.com/slides/net/) pour plus de détails.
-**Q : Puis-je extraire l’audio de toutes les diapositives d’une présentation ?**
+
+**Q: Comment puis-je garantir la compatibilité avec les anciennes versions de PowerPoint ?**  
+Testez les fichiers audio extraits sur différentes versions de PowerPoint pour confirmer la compatibilité.
+
+**Q: Quelles sont les limites d’Aspose.Slides pour .NET ?**  
+Bien que puissantes, certaines fonctionnalités avancées de PowerPoint peuvent ne pas être entièrement prises en charge. Vérifiez [documentation](https://reference.aspose.com/slides/net/) pour plus de détails.
+
+**Q: Puis-je extraire l’audio de toutes les diapositives d’une présentation ?**  
 : Oui, parcourez chaque diapositive et appliquez le processus d’extraction de manière similaire à ce qui a été démontré ci-dessus.
-**Q : Comment gérer efficacement les fichiers PowerPoint volumineux ?**
-A : Traitez les fichiers en segments plus petits ou optimisez votre code pour gérer efficacement l’utilisation de la mémoire.
-**Q : Où puis-je trouver de l’aide si je rencontre des problèmes ?**
-A : Le [Forum Aspose](https://forum.aspose.com/c/slides/11) est une excellente ressource pour le dépannage et les conseils communautaires.
+
+**Q: Comment gérer efficacement les fichiers PowerPoint volumineux ?**  
+Traitez les fichiers en segments plus petits ou optimisez votre code pour gérer efficacement l’utilisation de la mémoire.
+
+**Q: Où puis-je trouver de l’aide si je rencontre des problèmes ?**  
+Le [Forum Aspose](https://forum.aspose.com/c/slides/11) est une excellente ressource pour le dépannage et les conseils communautaires.
 
 ## Ressources
 - **Documentation**: Guide complet à [Documentation Aspose](https://reference.aspose.com/slides/net/)

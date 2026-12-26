@@ -114,14 +114,19 @@ Durch die Befolgung dieser Best Practices können Sie einen reibungslosen Betrie
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Slides für Java eine neue Präsentation erstellen und geometrische Formen hinzufügen oder ändern. Mit den oben beschriebenen Schritten können Sie Ihre Präsentationen programmgesteuert mit anspruchsvollen Designs verbessern.
 Um die Möglichkeiten von Aspose.Slides weiter zu erkunden, experimentieren Sie mit verschiedenen Formtypen und Konfigurationen. Bei Fragen oder für zusätzliche Unterstützung finden Sie die unten aufgeführten Ressourcen.
 ## FAQ-Bereich
-**1. Wie füge ich außer Rechtecken noch andere Formen hinzu?**
+
+**1. Wie füge ich außer Rechtecken noch andere Formen hinzu?**  
 Sie können verschiedene `ShapeType` Konstanten wie `Ellipse`, `Triangle`, usw., um unterschiedliche Geometrien zu erstellen.
-**2. Was ist, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**
+
+**2. Was ist, wenn meine Präsentationsdatei nicht richtig gespeichert wird?**  
 Stellen Sie sicher, dass Sie über Schreibberechtigungen für das Ausgabeverzeichnis verfügen, und prüfen Sie, ob während der Speichervorgänge Ausnahmen auftreten.
-**3. Kann ich vorhandene Folien oder Formen in einer geladenen Präsentation ändern?**
+
+**3. Kann ich vorhandene Folien oder Formen in einer geladenen Präsentation ändern?**  
 Ja, Sie können auf die Folien über ihren Index zugreifen und ihre Eigenschaften auf ähnliche Weise bearbeiten, wie Sie neue Folien erstellen.
-**4. Wie bewältige ich große Präsentationen effizient?**
+
+**4. Wie bewältige ich große Präsentationen effizient?**  
 Erwägen Sie die Stapelverarbeitung von Folien und nutzen Sie speichereffiziente Verfahren, wie im Abschnitt „Leistung“ beschrieben.
-**5. Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides für Java?**
+
+**5. Wo finde ich weitere Beispiele zur Verwendung von Aspose.Slides für Java?**  
 Besuchen [Aspose-Dokumentation](https://reference.aspose.com/slides/java/) für umfassende Anleitungen und Beispielcode.
 Wir hoffen, dieses Tutorial war hilfreich für Sie. Viel Spaß beim Programmieren!

@@ -119,16 +119,22 @@ document.Presentation.Save(outputDir + "/LineSpacing_out.pptx", SaveFormat.Pptx)
 ### 다음 단계
 텍스트 서식, 슬라이드 전환, 멀티미디어 임베드 등 Aspose.Slides의 추가 기능을 살펴보고 프레젠테이션을 더욱 풍성하게 만들어 보세요. 프로젝트에서 이 솔루션을 직접 사용해 보고 Aspose.Slides .NET의 모든 기능을 경험해 보세요!
 ## FAQ 섹션
-**질문 1: 모든 슬라이드의 줄 간격을 한꺼번에 조정할 수 있나요?**
+
+**질문 1: 모든 슬라이드의 줄 간격을 한꺼번에 조정할 수 있나요?**  
 네, 각 슬라이드를 반복해서 살펴보고 위에 설명한 것과 비슷한 서식을 적용합니다.
-**질문 2: 저장한 후 텍스트가 표시되지 않으면 어떻게 해야 하나요?**
+
+**질문 2: 저장한 후 텍스트가 표시되지 않으면 어떻게 해야 하나요?**  
 도형이 올바르게 참조되고 텍스트를 포함하는지 확인하세요. 코드의 경로 변수도 확인하세요.
-**질문 3: 간격 요구 사항이 서로 다른 여러 문단을 어떻게 처리합니까?**
+
+**질문 3: 간격 요구 사항이 서로 다른 여러 문단을 어떻게 처리합니까?**  
 각 문단을 반복합니다. `TextFrame` 특정 서식 규칙을 개별적으로 적용합니다.
-**질문 4: Aspose.Slides for .NET은 모든 버전의 PowerPoint와 호환됩니까?**
+
+**질문 4: Aspose.Slides for .NET은 모든 버전의 PowerPoint와 호환됩니까?**  
 Aspose.Slides는 PPT 및 PPTX를 포함한 다양한 PowerPoint 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/slides/net/) 호환성에 대한 자세한 내용은 다음을 참조하세요.
-**질문 5: Aspose.Slides .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**
+
+**질문 5: Aspose.Slides .NET에 대한 추가 리소스는 어디에서 찾을 수 있나요?**  
 공식을 방문하세요 [Aspose 문서](https://reference.aspose.com/slides/net/) 그리고 [지원 포럼](https://forum.aspose.com/c/slides/11) 추가 가이드, 예제 및 커뮤니티 지원을 확인하세요.
+
 ## 자원
 - **선적 서류 비치**: 자세한 API 문서는 여기에서 확인하세요. [Aspose.Slides .NET 참조](https://reference.aspose.com/slides/net/).
 - **다운로드**: NuGet 또는 .NET용 Aspose.Slides의 최신 버전에 액세스하세요. [Aspose 릴리스](https://releases.aspose.com/slides/net/).

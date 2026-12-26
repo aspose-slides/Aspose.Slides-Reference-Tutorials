@@ -85,16 +85,22 @@ Lorsque vous travaillez avec Aspose.Slides, gardez ces conseils à l’esprit :
 En maîtrisant le verrouillage et le déverrouillage des proportions des tableaux avec Aspose.Slides, vous garantirez l'intégrité de vos présentations PowerPoint. Ce guide propose une approche étape par étape pour implémenter cette fonctionnalité en C#.
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, pensez à vous plonger dans sa documentation complète ou à expérimenter des fonctionnalités supplémentaires telles que les transitions de diapositives et les animations.
 ## Section FAQ
-**Q1 : Comment installer Aspose.Slides pour .NET ?**
-A1 : Utilisez les méthodes d’installation fournies via .NET CLI, Package Manager ou NuGet UI pour l’intégrer à votre projet.
-**Q2 : Puis-je verrouiller le rapport hauteur/largeur des formes autres que les tableaux ?**
-A2 : Oui, cette fonctionnalité s’applique à tous les types de formes pris en charge dans PowerPoint.
-**Q3 : Que dois-je faire si mon tableau ne se redimensionne pas comme prévu ?**
-A3 : Vérifiez que le tableau est correctement identifié et qu'aucun élément de diapositive conflictuel ne l'affecte.
-**Q4 : Comment puis-je gérer les licences pour Aspose.Slides ?**
-A4 : Commencez par un essai gratuit ou obtenez une licence temporaire auprès d'Aspose. Pour une utilisation à long terme, pensez à acheter une licence.
-**Q5 : Existe-t-il des bonnes pratiques en matière de performances pour l’utilisation d’Aspose.Slides dans les applications .NET ?**
-A5 : Optimisez en traitant uniquement les éléments nécessaires et assurez une gestion efficace de la mémoire grâce à des modèles d’élimination appropriés.
+
+**Q1: Comment installer Aspose.Slides pour .NET ?**  
+A1: Utilisez les méthodes d’installation fournies via .NET CLI, Package Manager ou NuGet UI pour l’intégrer à votre projet.
+
+**Q2: Puis-je verrouiller le rapport hauteur/largeur des formes autres que les tableaux ?**  
+A2: Oui, cette fonctionnalité s’applique à tous les types de formes pris en charge dans PowerPoint.
+
+**Q3: Que dois-je faire si mon tableau ne se redimensionne pas comme prévu ?**  
+A3: Vérifiez que le tableau est correctement identifié et qu'aucun élément de diapositive conflictuel ne l'affecte.
+
+**Q4: Comment puis-je gérer les licences pour Aspose.Slides ?**  
+A4: Commencez par un essai gratuit ou obtenez une licence temporaire auprès d'Aspose. Pour une utilisation à long terme, pensez à acheter une licence.
+
+**Q5: Existe-t-il des bonnes pratiques en matière de performances pour l’utilisation d’Aspose.Slides dans les applications .NET ?**  
+A5: Optimisez en traitant uniquement les éléments nécessaires et assurez une gestion efficace de la mémoire grâce à des modèles d’élimination appropriés.
+
 ## Ressources
 - **Documentation**: [Documentation Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -114,14 +114,19 @@ Ezen ajánlott gyakorlatok betartása segít fenntartani az alkalmazások zökke
 Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre új prezentációkat, és hogyan adhatsz hozzá vagy módosíthatsz geometriai alakzatokat az Aspose.Slides for Java használatával. A fent vázolt lépések végrehajtásával programozottan, kifinomult dizájnokkal gazdagíthatod prezentációidat.
 Az Aspose.Slides képességeinek további felfedezéséhez próbáljon ki különböző alakzatokat és konfigurációkat. Ha kérdése van, vagy további segítségre van szüksége, tekintse meg az alábbi forrásokat.
 ## GYIK szekció
-**1. Hogyan adhatok hozzá más alakzatokat a téglalapokon kívül?**
+
+**1. Hogyan adhatok hozzá más alakzatokat a téglalapokon kívül?**  
 Különböző `ShapeType` állandók, mint például `Ellipse`, `Triangle`stb., hogy különböző geometriákat hozzunk létre.
-**2. Mi van, ha a prezentációs fájlom nem mentődik el megfelelően?**
+
+**2. Mi van, ha a prezentációs fájlom nem mentődik el megfelelően?**  
 Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz, és ellenőrizze, hogy vannak-e kivételek a mentési műveletek során.
-**3. Módosíthatom a meglévő diákat vagy alakzatokat egy betöltött bemutatóban?**
+
+**3. Módosíthatom a meglévő diákat vagy alakzatokat egy betöltött bemutatóban?**  
 Igen, a diákat az indexükön keresztül érheted el, és a tulajdonságaikat hasonlóan kezelheted, mint ahogy az újakat létrehozod.
-**4. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**
+
+**4. Hogyan kezeljem hatékonyan a nagyméretű prezentációkat?**  
 Fontolja meg a diák kötegelt feldolgozását, és alkalmazza a memóriahatékony gyakorlatokat a teljesítmény részben leírtak szerint.
-**5. Hol találok további példákat az Aspose.Slides Java-beli használatára?**
+
+**5. Hol találok további példákat az Aspose.Slides Java-beli használatára?**  
 Látogatás [Aspose dokumentáció](https://reference.aspose.com/slides/java/) átfogó útmutatókért és mintakódért.
 Reméljük, hasznosnak találtad ezt az oktatóanyagot. Jó kódolást!

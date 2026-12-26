@@ -119,16 +119,22 @@ In diesem Tutorial erfahren Sie, wie Sie den Zeilenabstand in PowerPoint-Folien 
 ### Nächste Schritte
 Entdecken Sie zusätzliche Funktionen von Aspose.Slides wie Textformatierung, Folienübergänge und Multimedia-Einbettung, um Ihre Präsentationen noch besser zu gestalten. Testen Sie die Lösung in Ihren Projekten und entdecken Sie die volle Leistungsfähigkeit von Aspose.Slides .NET!
 ## FAQ-Bereich
-**F1: Kann ich den Zeilenabstand für alle Folien gleichzeitig anpassen?**
+
+**F1: Kann ich den Zeilenabstand für alle Folien gleichzeitig anpassen?**  
 Ja, durchlaufen Sie jede Folie und wenden Sie eine ähnliche Formatierung an, wie oben gezeigt.
-**F2: Was ist, wenn mein Text nach dem Speichern nicht angezeigt wird?**
+
+**F2: Was ist, wenn mein Text nach dem Speichern nicht angezeigt wird?**  
 Stellen Sie sicher, dass die Formen korrekt referenziert sind und Text enthalten. Überprüfen Sie auch die Pfadvariablen in Ihrem Code.
-**F3: Wie gehe ich mit mehreren Absätzen mit unterschiedlichen Abstandsanforderungen um?**
+
+**F3: Wie gehe ich mit mehreren Absätzen mit unterschiedlichen Abstandsanforderungen um?**  
 Iterieren Sie durch jeden Absatz innerhalb eines `TextFrame` um bestimmte Formatierungsregeln einzeln anzuwenden.
-**F4: Ist Aspose.Slides für .NET mit allen Versionen von PowerPoint kompatibel?**
+
+**F4: Ist Aspose.Slides für .NET mit allen Versionen von PowerPoint kompatibel?**  
 Aspose.Slides unterstützt verschiedene PowerPoint-Formate, darunter PPT und PPTX. Überprüfen Sie die [Dokumentation](https://reference.aspose.com/slides/net/) für Kompatibilitätsdetails.
-**F5: Wo finde ich weitere Ressourcen zu Aspose.Slides .NET?**
+
+**F5: Wo finde ich weitere Ressourcen zu Aspose.Slides .NET?**  
 Besuchen Sie die offizielle [Aspose-Dokumentation](https://reference.aspose.com/slides/net/) Und [Support-Forum](https://forum.aspose.com/c/slides/11) für zusätzliche Anleitungen, Beispiele und Community-Support.
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie die ausführliche API-Dokumentation unter [Aspose.Slides .NET-Referenz](https://reference.aspose.com/slides/net/).
 - **Herunterladen**: Greifen Sie über NuGet auf die neueste Version von Aspose.Slides für .NET zu oder [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/net/).

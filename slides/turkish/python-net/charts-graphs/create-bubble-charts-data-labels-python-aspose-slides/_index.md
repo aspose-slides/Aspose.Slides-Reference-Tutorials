@@ -118,13 +118,18 @@ Artık Aspose.Slides for Python kullanarak veri etiketli kabarcık grafikleri ol
 - Daha fazla özelleştirme seçeneğini keşfedin [Aspose belgeleri](https://reference.aspose.com/slides/python-net/).
 Denemeye hazır mısınız? Bu çözümü projelerinize uygulayın ve veri görselleştirme yeteneklerinizi geliştirin!
 ## SSS Bölümü
-**S1: Python için Aspose.Slides nedir?**
-A: Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak sağlayan bir kütüphanedir.
-**S2: Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**
-A: Evet, .NET, Java ve daha fazlasını destekler. Kontrol edin [Burada](https://reference.aspose.com/slides/).
-**S3: Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**
-A: Başvurunuzu şu şekilde yapın: [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
-**S4: Aspose.Slides ile hangi tür grafikler oluşturulabilir?**
-A: Balon, çubuk, çizgi ve daha fazlası dahil olmak üzere çeşitli grafikleri destekler.
-**S5: Bir grafikteki mevcut veri etiketlerini nasıl güncellerim?**
-A: Değiştir `value_from_cell` Yukarıda gösterildiği gibi yeni hücre değerlerine işaret eden özellik.
+
+**S1: Python için Aspose.Slides nedir?**  
+A1: Geliştiricilerin PowerPoint sunumlarını programlı bir şekilde düzenlemelerine olanak sağlayan bir kütüphanedir.
+
+**S2: Aspose.Slides'ı diğer programlama dilleriyle kullanabilir miyim?**  
+A2: Evet, .NET, Java ve daha fazlasını destekler. Kontrol edin [Burada](https://reference.aspose.com/slides/).
+
+**S3: Tüm özelliklere erişim için geçici lisansı nasıl alabilirim?**  
+A3: Başvurunuzu şu şekilde yapın: [satın alma sayfası](https://purchase.aspose.com/temporary-license/).
+
+**S4: Aspose.Slides ile hangi tür grafikler oluşturulabilir?**  
+A4: Balon, çubuk, çizgi ve daha fazlası dahil olmak üzere çeşitli grafikleri destekler.
+
+**S5: Bir grafikteki mevcut veri etiketlerini nasıl güncellerim?**  
+A5: Değiştir `value_from_cell` Yukarıda gösterildiği gibi yeni hücre değerlerine işaret eden özellik.

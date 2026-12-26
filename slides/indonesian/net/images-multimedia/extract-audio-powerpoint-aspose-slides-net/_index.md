@@ -105,15 +105,20 @@ Anda kini telah mempelajari cara mengekstrak audio dari alur waktu slide PowerPo
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides atau mendalami pengembangan .NET, pertimbangkan untuk bereksperimen dengan fitur lain dari pustaka ini. Mulailah dengan mengintegrasikan solusi ini ke dalam proyek Anda hari ini!
 
 ## Bagian FAQ
-**T: Bagaimana cara memastikan kompatibilitas dengan versi PowerPoint yang lebih lama?**
+
+**T: Bagaimana cara memastikan kompatibilitas dengan versi PowerPoint yang lebih lama?**  
 A: Uji file audio yang diekstraksi di berbagai versi PowerPoint untuk mengonfirmasi kompatibilitas.
-**T: Apa saja keterbatasan Aspose.Slides untuk .NET?**
+
+**T: Apa saja keterbatasan Aspose.Slides untuk .NET?**  
 A: Meskipun hebat, beberapa fitur PowerPoint tingkat lanjut mungkin tidak didukung sepenuhnya. Periksa [dokumentasi](https://reference.aspose.com/slides/net/) untuk rinciannya.
-**T: Dapatkah saya mengekstrak audio dari semua slide dalam presentasi?**
+
+**T: Dapatkah saya mengekstrak audio dari semua slide dalam presentasi?**  
 A: Ya, ulangi setiap slide dan terapkan proses ekstraksi serupa dengan yang ditunjukkan di atas.
-**T: Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**
+
+**T: Bagaimana cara menangani file PowerPoint berukuran besar secara efisien?**  
 A: Proses file dalam segmen yang lebih kecil atau optimalkan kode Anda untuk mengelola penggunaan memori secara efektif.
-**T: Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**
+
+**T: Di mana saya dapat menemukan dukungan jika saya mengalami masalah?**  
 A: Itu [Forum Aspose](https://forum.aspose.com/c/slides/11) merupakan sumber yang bagus untuk pemecahan masalah dan saran komunitas.
 
 ## Sumber daya

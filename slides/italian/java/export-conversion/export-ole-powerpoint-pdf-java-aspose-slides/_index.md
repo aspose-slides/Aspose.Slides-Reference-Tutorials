@@ -139,16 +139,21 @@ Hai imparato come esportare oggetti OLE da presentazioni PPTX in PDF utilizzando
 I prossimi passi potrebbero riguardare l'integrazione di questa funzionalità in un'applicazione più ampia o l'esplorazione di altri formati di esportazione supportati da Aspose.Slides.
 
 ## Sezione FAQ
-**1. Posso usare Aspose.Slides per Java senza licenza?**
-   - Sì, ma l'output presenterà filigrane di valutazione. Acquista una licenza temporanea o a pagamento per rimuoverle.
-**2. Questo metodo supporta tutti i tipi di oggetti OLE?**
-   - Supporta la maggior parte dei tipi più comuni, come fogli Excel e documenti Word incorporati nei file PowerPoint.
-**3. Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
-   - Si consiglia di suddividere la presentazione in parti più piccole per l'elaborazione o l'ottimizzazione dell'utilizzo della memoria, come descritto sopra.
-**4. Esiste un limite al numero di oggetti OLE che possono essere esportati?**
-   - Aspose.Slides non impone alcun limite specifico, ma le prestazioni potrebbero peggiorare con un numero molto elevato di oggetti complessi.
-**5. Questa funzionalità può gestire file PPTX crittografati?**
-   - Sì, a patto che tu abbia accesso alla chiave di decrittazione o alla password per aprire inizialmente il file.
+
+**1. Posso usare Aspose.Slides per Java senza licenza?**  
+Sì, ma l'output presenterà filigrane di valutazione. Acquista una licenza temporanea o a pagamento per rimuoverle.
+
+**2. Questo metodo supporta tutti i tipi di oggetti OLE?**  
+Supporta la maggior parte dei tipi più comuni, come fogli Excel e documenti Word incorporati nei file PowerPoint.
+
+**3. Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
+Si consiglia di suddividere la presentazione in parti più piccole per l'elaborazione o l'ottimizzazione dell'utilizzo della memoria, come descritto sopra.
+
+**4. Esiste un limite al numero di oggetti OLE che possono essere esportati?**  
+Aspose.Slides non impone alcun limite specifico, ma le prestazioni potrebbero peggiorare con un numero molto elevato di oggetti complessi.
+
+**5. Questa funzionalità può gestire file PPTX crittografati?**  
+Sì, a patto che tu abbia accesso alla chiave di decrittazione o alla password per aprire inizialmente il file.
 
 ## Risorse
 - **Documentazione**: Per una guida completa, visita [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).

@@ -122,16 +122,22 @@ Jelajahi fitur tambahan Aspose.Slides, seperti menambahkan animasi atau menggabu
 ### Ajakan Bertindak
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan rasakan perbedaannya!
 ## Bagian FAQ
-**Q1: Apa itu Aspose.Slides untuk Java?**
+
+**Q1: Apa itu Aspose.Slides untuk Java?**  
 A1: Ini adalah pustaka komprehensif yang memungkinkan pengembang Java untuk membuat, memanipulasi, dan mengonversi presentasi PowerPoint secara terprogram.
-**Q2: Bagaimana saya dapat menangani bentuk bingkai teks yang berbeda dalam presentasi saya?**
+
+**Q2: Bagaimana saya dapat menangani bentuk bingkai teks yang berbeda dalam presentasi saya?**  
 A2: Periksa jenis bentuk sebelum mengaksesnya `TextFrame` untuk menghindari kesalahan. Gunakan `if (shape instanceof AutoShape)` untuk validasi.
-**Q3: Dapatkah saya menyesuaikan spasi baris untuk beberapa paragraf sekaligus?**
+
+**Q3: Dapatkah saya menyesuaikan spasi baris untuk beberapa paragraf sekaligus?**  
 A3: Ya, ulangi semua paragraf dalam bingkai teks dan terapkan penyesuaian format yang sama sebagaimana diperlukan.
-**Q4: Apa saja masalah umum terkait penyesuaian spasi baris?**
+
+**Q4: Apa saja masalah umum terkait penyesuaian spasi baris?**  
 A4: Masalah umum meliputi jenis bentuk yang salah atau jalur berkas yang dikonfigurasi secara salah. Pastikan impor dan konfigurasi jalur yang benar untuk menghindari kesalahan ini.
-**Q5: Bagaimana cara memecahkan masalah kinerja saat menggunakan Aspose.Slides untuk Java?**
+
+**Q5: Bagaimana cara memecahkan masalah kinerja saat menggunakan Aspose.Slides untuk Java?**  
 A5: Pantau penggunaan memori, optimalkan jumlah slide yang dimuat sekaligus, dan pastikan Anda menjalankan versi JDK yang kompatibel.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci dan referensi API di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Unduh**: Dapatkan versi perpustakaan terbaru dari [Rilis Aspose.Slides](https://releases.aspose.com/slides/java/).

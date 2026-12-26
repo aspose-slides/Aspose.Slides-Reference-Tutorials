@@ -145,13 +145,18 @@ Leveraging these features, you can automate various presentation tasks:
 You've now mastered formatting text within PowerPoint tables using Aspose.Slides for Java. By automating these tasks, you can significantly enhance your productivity and presentation quality. Continue exploring other features of Aspose.Slides to unlock even more powerful capabilities.
 Next steps could include experimenting with different text formats or integrating this functionality into a larger application workflow.
 ## FAQ Section
-**Q1: What is the minimum Java version supported by Aspose.Slides?**
+
+**Q1: What is the minimum Java version supported by Aspose.Slides?**  
 A1: JDK 16 or later is required for optimal performance and compatibility.
-**Q2: Can I format multiple columns at once?**
+
+**Q2: Can I format multiple columns at once?**  
 A2: Yes, iterate over `someTable.getColumns()` to apply formatting to each column individually.
-**Q3: How do I handle exceptions during presentation loading?**
+
+**Q3: How do I handle exceptions during presentation loading?**  
 A3: Use try-catch blocks to manage IOExceptions or specific Aspose.Slides exceptions.
-**Q4: Are there limits on the number of slides or tables that can be processed?**
+
+**Q4: Are there limits on the number of slides or tables that can be processed?**  
 A4: While not explicitly limited, performance may degrade with very large presentations. Optimize by processing smaller segments if needed.
-**Q5: How do I contribute to improving Aspose.Slides?**
+
+**Q5: How do I contribute to improving Aspose.Slides?**  
 A5: Join the [Aspose Forum](https://forum.aspose.com/c/slides/11) to discuss features or report bugs.

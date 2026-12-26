@@ -102,16 +102,22 @@ Saat bekerja dengan Aspose.Slides untuk Java, ingatlah kiat kinerja berikut:
 Dengan mengikuti panduan ini, Anda telah mempelajari cara memanipulasi bentuk geometri dalam presentasi PowerPoint menggunakan Aspose.Slides untuk Java. Kemampuan ini memungkinkan kontrol yang tepat atas desain slide Anda dan dapat menjadi alat yang ampuh dalam menciptakan presentasi yang tampak profesional.
 Untuk eksplorasi lebih lanjut, pertimbangkan untuk menyelami fitur manipulasi bentuk lain yang ditawarkan oleh Aspose.Slides. Coba terapkan solusi ini di proyek Anda berikutnya!
 ## Bagian FAQ
-**T: Apa itu Aspose.Slides untuk Java?**
+
+**T: Apa itu Aspose.Slides untuk Java?**  
 A: Ini adalah pustaka yang memungkinkan pengembang untuk membuat dan memanipulasi presentasi PowerPoint secara terprogram menggunakan Java.
-**T: Dapatkah saya menghapus beberapa segmen sekaligus?**
+
+**T: Dapatkah saya menghapus beberapa segmen sekaligus?**  
 A: Ya, kamu bisa menelepon `removeAt()` dalam satu lingkaran untuk setiap indeks segmen yang ingin Anda hapus.
-**T: Bagaimana cara memulai dengan Aspose.Slides untuk Java?**
+
+**T: Bagaimana cara memulai dengan Aspose.Slides untuk Java?**  
 A: Mulailah dengan mengaturnya seperti yang ditunjukkan di atas, menggunakan Maven atau Gradle, atau unduh langsung dari situs resminya.
-**T: Apakah ada dukungan untuk format file lain selain PPTX?**
+
+**T: Apakah ada dukungan untuk format file lain selain PPTX?**  
 A: Ya, Aspose.Slides mendukung berbagai format presentasi termasuk PDF dan ekspor gambar.
-**T: Dapatkah saya menggunakan Aspose.Slides untuk Java dalam proyek komersial?**
+
+**T: Dapatkah saya menggunakan Aspose.Slides untuk Java dalam proyek komersial?**  
 A: Tentu saja. Beli atau dapatkan lisensi sementara untuk memastikan fungsionalitas penuh dalam proyek Anda.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Rilis Aspose.Slides Terbaru](https://releases.aspose.com/slides/java/)

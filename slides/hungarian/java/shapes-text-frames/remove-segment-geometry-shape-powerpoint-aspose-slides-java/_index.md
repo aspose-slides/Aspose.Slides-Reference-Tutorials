@@ -102,16 +102,22 @@ Amikor az Aspose.Slides for Java programmal dolgozik, tartsa szem előtt a köve
 Az útmutató követésével megtanultad, hogyan manipulálhatod a geometriai alakzatokat PowerPoint-bemutatókon belül az Aspose.Slides for Java segítségével. Ez a funkció lehetővé teszi a diatervek precíz irányítását, és hatékony eszköz lehet professzionális megjelenésű prezentációk készítéséhez.
 További felfedezéshez érdemes lehet megfontolni az Aspose.Slides által kínált egyéb alakzatmanipulációs funkciókat is. Próbáld ki ezt a megoldást a következő projektedben!
 ## GYIK szekció
-**K: Mi az Aspose.Slides Java-hoz?**
+
+**K: Mi az Aspose.Slides Java-hoz?**  
 V: Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy PowerPoint-bemutatókat hozzanak létre és szerkeszszenek programozottan Java használatával.
-**K: Eltávolíthatok egyszerre több szegmenst?**
+
+**K: Eltávolíthatok egyszerre több szegmenst?**  
 V: Igen, hívhat `removeAt()` egy ciklusban minden egyes eltávolítani kívánt szegmensindexhez.
-**K: Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**
+
+**K: Hogyan kezdhetem el az Aspose.Slides használatát Java-ban?**  
 V: Kezdje a fentiek szerint beállítva Maven vagy Gradle használatával, vagy töltse le közvetlenül a hivatalos weboldalról.
-**K: A PPTX-en kívül más fájlformátumok is támogatottak?**
+
+**K: A PPTX-en kívül más fájlformátumok is támogatottak?**  
 V: Igen, az Aspose.Slides különféle prezentációs formátumokat támogat, beleértve a PDF-et és a képexportálást.
-**K: Használhatom az Aspose.Slides for Java-t egy kereskedelmi projektben?**
+
+**K: Használhatom az Aspose.Slides for Java-t egy kereskedelmi projektben?**  
 V: Természetesen. Vásároljon vagy szerezzen be egy ideiglenes licencet a projektjei teljes funkcionalitásának biztosítása érdekében.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java API referencia](https://reference.aspose.com/slides/java/)
 - **Letöltés**: [Legújabb Aspose.Slides kiadások](https://releases.aspose.com/slides/java/)

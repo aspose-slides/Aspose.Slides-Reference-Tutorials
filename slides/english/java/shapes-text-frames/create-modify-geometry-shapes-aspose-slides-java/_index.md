@@ -119,14 +119,19 @@ Following these best practices will help maintain smooth operations and efficien
 In this tutorial, you've learned how to create a new presentation and add or modify geometry shapes using Aspose.Slides for Java. By implementing the steps outlined above, you can enhance your presentations programmatically with sophisticated designs.
 To further explore Aspose.Slides' capabilities, try experimenting with different shape types and configurations. If you have questions or need additional support, check out the resources provided below.
 ## FAQ Section
-**1. How do I add other shapes besides rectangles?**
+
+**1. How do I add other shapes besides rectangles?**  
 You can use various `ShapeType` constants like `Ellipse`, `Triangle`, etc., to create different geometries.
-**2. What if my presentation file isn't saving correctly?**
+
+**2. What if my presentation file isn't saving correctly?**  
 Ensure you have write permissions for the output directory and check for any exceptions during save operations.
-**3. Can I modify existing slides or shapes in a loaded presentation?**
+
+**3. Can I modify existing slides or shapes in a loaded presentation?**  
 Yes, access slides via their index and manipulate their properties similarly to how new ones are created.
-**4. How do I handle large presentations efficiently?**
+
+**4. How do I handle large presentations efficiently?**  
 Consider processing slides in batches and utilize memory-efficient practices as described in the performance section.
-**5. Where can I find more examples of using Aspose.Slides for Java?**
+
+**5. Where can I find more examples of using Aspose.Slides for Java?**  
 Visit [Aspose Documentation](https://reference.aspose.com/slides/java/) for comprehensive guides and sample code.
 We hope you found this tutorial helpful. Happy coding!

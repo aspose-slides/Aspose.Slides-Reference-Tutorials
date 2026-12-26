@@ -95,16 +95,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - Khám phá các tính năng khác của Aspose.Slides để xử lý tài liệu nâng cao.
 Bạn đã sẵn sàng thử chưa? Hãy bắt đầu chuyển đổi bài thuyết trình của bạn ngay hôm nay!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể chuyển đổi các slide mà không có ghi chú bằng phương pháp này không?**
+
+**Câu hỏi 1: Tôi có thể chuyển đổi các slide mà không có ghi chú bằng phương pháp này không?**  
 Vâng, chỉ cần điều chỉnh `NotesPosition` hoặc bỏ qua cấu hình ghi chú trong `HtmlOptions`.
-**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
+
+**Câu hỏi 2: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
 Hãy cân nhắc việc chia nhỏ bài thuyết trình thành các phần nhỏ hơn và xử lý chúng theo trình tự.
-**Câu 3: Một số lỗi thường gặp trong quá trình chuyển đổi là gì?**
+
+**Một số lỗi thường gặp trong quá trình chuyển đổi là gì?**  
 Các vấn đề thường gặp bao gồm đường dẫn tệp không đúng và quyền không đủ. Đảm bảo thiết lập của bạn là chính xác để tránh những vấn đề này.
-**Câu hỏi 4: Có thể tùy chỉnh thêm đầu ra HTML không?**
+
+**Câu hỏi 4: Có thể tùy chỉnh thêm đầu ra HTML không?**  
 Có, Aspose.Slides cung cấp nhiều tùy chọn tùy chỉnh cho mã HTML kết quả.
-**Câu hỏi 5: Làm thế nào tôi có thể tìm hiểu thêm về các tính năng của Aspose.Slides?**
+
+**Câu hỏi 5: Làm thế nào tôi có thể tìm hiểu thêm về các tính năng của Aspose.Slides?**  
 Ghé thăm họ [tài liệu](https://reference.aspose.com/slides/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/slides/net/)

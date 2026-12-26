@@ -118,13 +118,18 @@ Python에서 Aspose.Slides를 사용할 때 다음과 같은 성능 팁을 고�
 - 추가 사용자 정의 옵션을 살펴보세요. [Aspose 문서](https://reference.aspose.com/slides/python-net/).
 사용해 볼 준비가 되셨나요? 이 솔루션을 여러분의 프로젝트에 구현하고 데이터 시각화 역량을 강화해 보세요!
 ## FAQ 섹션
-**Q1: Python용 Aspose.Slides란 무엇인가요?**
-답변: 개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있도록 해주는 라이브러리입니다.
-**질문 2: Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**
-A: 네, .NET, Java 등을 지원합니다. 확인해 보세요. [여기](https://reference.aspose.com/slides/).
-**질문 3: 모든 기능에 액세스할 수 있는 임시 라이선스를 얻으려면 어떻게 해야 합니까?**
-A: 다음을 통해 신청하세요. [구매 페이지](https://purchase.aspose.com/temporary-license/).
-**질문 4: Aspose.Slides로 어떤 유형의 차트를 만들 수 있나요?**
-답변: 버블, 막대, 라인 등 다양한 차트를 지원합니다.
-**질문 5: 차트의 기존 데이터 레이블을 업데이트하려면 어떻게 해야 하나요?**
-A: 수정하다 `value_from_cell` 위에 표시된 대로 새 셀 값을 가리키는 속성입니다.
+
+**Python용 Aspose.Slides란 무엇인가요?**  
+개발자가 PowerPoint 프레젠테이션을 프로그래밍 방식으로 조작할 수 있도록 해주는 라이브러리입니다.
+
+**Aspose.Slides를 다른 프로그래밍 언어와 함께 사용할 수 있나요?**  
+네, .NET, Java 등을 지원합니다. 확인해 보세요. [여기](https://reference.aspose.com/slides/).
+
+**모든 기능에 액세스할 수 있는 임시 라이선스를 얻으려면 어떻게 해야 합니까?**  
+다음을 통해 신청하세요. [구매 페이지](https://purchase.aspose.com/temporary-license/).
+
+**Aspose.Slides로 어떤 유형의 차트를 만들 수 있나요?**  
+버블, 막대, 라인 등 다양한 차트를 지원합니다.
+
+**차트의 기존 데이터 레이블을 업데이트하려면 어떻게 해야 하나요?**  
+수정하다 `value_from_cell` 위에 표시된 대로 새 셀 값을 가리키는 속성입니다.

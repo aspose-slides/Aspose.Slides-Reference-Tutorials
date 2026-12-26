@@ -89,16 +89,22 @@ Dominar a remoção de cortes de imagens pode ser benéfico em vários cenários
 ## Conclusão
 Agora você já domina como remover áreas cortadas de PictureFrames no PowerPoint usando o Aspose.Slides para Python. Explore recursos adicionais da biblioteca e integre essa funcionalidade a projetos maiores. Experimente implementar esta solução hoje mesmo!
 ## Seção de perguntas frequentes
-**P1: E se minha forma não for um PictureFrame?**
-A1: Certifique-se de identificar corretamente as formas como PictureFrames antes de chamar `delete_picture_cropped_areas`.
-**P2: Como lidar com diferentes formatos de imagem no PowerPoint?**
-R2: O Aspose.Slides suporta vários formatos de imagem; consulte a documentação para saber os tipos e métodos de conversão suportados.
-**P3: Posso automatizar esse processo para vários slides?**
-R3: Sim, percorra todas as formas em cada slide para aplicar a remoção de cortes conforme necessário.
-**T4: Quais são os benefícios de usar o Aspose.Slides em vez dos recursos nativos do PowerPoint?**
-A4: O Aspose.Slides oferece amplos recursos de programação para automação e personalização além das opções nativas do PowerPoint.
-**P5: Como posso solucionar erros no meu script?**
-R5: Use as ferramentas de depuração do Python e consulte a documentação do Aspose para resolver mensagens de erro de forma eficaz.
+
+**E se minha forma não for um PictureFrame?**  
+Certifique-se de identificar corretamente as formas como PictureFrames antes de chamar `delete_picture_cropped_areas`.
+
+**Como lidar com diferentes formatos de imagem no PowerPoint?**  
+O Aspose.Slides suporta vários formatos de imagem; consulte a documentação para saber os tipos e métodos de conversão suportados.
+
+**Posso automatizar esse processo para vários slides?**  
+Sim, percorra todas as formas em cada slide para aplicar a remoção de cortes conforme necessário.
+
+**Quais são os benefícios de usar o Aspose.Slides em vez dos recursos nativos do PowerPoint?**  
+O Aspose.Slides oferece amplos recursos de programação para automação e personalização além das opções nativas do PowerPoint.
+
+**Como posso solucionar erros no meu script?**  
+Use as ferramentas de depuração do Python e consulte a documentação do Aspose para resolver mensagens de erro de forma eficaz.
+
 ## Recursos
 - [Documentação](https://reference.aspose.com/slides/python-net/)
 - [Baixar Biblioteca](https://releases.aspose.com/slides/python-net/)

@@ -85,16 +85,22 @@ Saat bekerja dengan Aspose.Slides, ingatlah kiat-kiat berikut:
 Dengan menguasai cara mengunci dan membuka rasio aspek tabel menggunakan Aspose.Slides, Anda dapat memastikan presentasi PowerPoint Anda mempertahankan integritas desain yang diinginkan. Panduan ini memberikan pendekatan langkah demi langkah untuk mengimplementasikan fitur ini dalam C#.
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, pertimbangkan untuk mempelajari dokumentasinya yang luas atau bereksperimen dengan fitur tambahan seperti transisi slide dan animasi.
 ## Bagian FAQ
-**Q1: Bagaimana cara menginstal Aspose.Slides untuk .NET?**
+
+**Q1: Bagaimana cara menginstal Aspose.Slides untuk .NET?**  
 A1: Gunakan metode instalasi yang disediakan melalui .NET CLI, Package Manager, atau NuGet UI untuk mengintegrasikannya ke dalam proyek Anda.
-**Q2: Dapatkah saya mengunci rasio aspek bentuk selain tabel?**
+
+**Q2: Dapatkah saya mengunci rasio aspek bentuk selain tabel?**  
 A2: Ya, fitur ini berlaku untuk semua jenis bentuk yang didukung di PowerPoint.
-**Q3: Apa yang harus saya lakukan jika tabel saya tidak berubah ukuran seperti yang diharapkan?**
+
+**Q3: Apa yang harus saya lakukan jika tabel saya tidak berubah ukuran seperti yang diharapkan?**  
 A3: Periksa apakah tabel diidentifikasi dengan benar dan tidak ada elemen slide yang saling bertentangan yang memengaruhinya.
-**Q4: Bagaimana saya dapat mengelola lisensi untuk Aspose.Slides?**
+
+**Q4: Bagaimana saya dapat mengelola lisensi untuk Aspose.Slides?**  
 A4: Mulailah dengan uji coba gratis atau dapatkan lisensi sementara dari Aspose. Untuk penggunaan jangka panjang, pertimbangkan untuk membeli lisensi.
-**Q5: Apakah ada praktik terbaik kinerja untuk menggunakan Aspose.Slides dalam aplikasi .NET?**
+
+**Q5: Apakah ada praktik terbaik kinerja untuk menggunakan Aspose.Slides dalam aplikasi .NET?**  
 A5: Optimalkan dengan memproses hanya elemen yang diperlukan dan pastikan manajemen memori yang efisien melalui pola pembuangan yang tepat.
+
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilis Aspose.Slides](https://releases.aspose.com/slides/net/)

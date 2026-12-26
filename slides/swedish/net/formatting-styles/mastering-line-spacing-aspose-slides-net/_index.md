@@ -119,16 +119,22 @@ Den här handledningen visade hur man justerar radavstånd i PowerPoint-bilder m
 ### Nästa steg
 Utforska ytterligare funktioner i Aspose.Slides, som textformatering, bildövergångar och multimediainbäddning, för att ytterligare förbättra dina presentationer. Testa lösningen i dina projekt och utforska alla funktioner i Aspose.Slides .NET!
 ## FAQ-sektion
-**F1: Kan jag justera radavståndet för alla bilder samtidigt?**
+
+**F1: Kan jag justera radavståndet för alla bilder samtidigt?**  
 Ja, iterera över varje bild och använd liknande formatering som visas ovan.
-**F2: Vad händer om min text inte visas efter att jag har sparat?**
+
+**F2: Vad händer om min text inte visas efter att jag har sparat?**  
 Se till att former har korrekta referenser och innehåller text. Kontrollera även sökvägsvariabler i din kod.
-**F3: Hur hanterar jag flera stycken med olika avståndskrav?**
+
+**F3: Hur hanterar jag flera stycken med olika avståndskrav?**  
 Iterera genom varje stycke inom en `TextFrame` att tillämpa specifika formateringsregler individuellt.
-**F4: Är Aspose.Slides för .NET kompatibelt med alla versioner av PowerPoint?**
+
+**F4: Är Aspose.Slides för .NET kompatibelt med alla versioner av PowerPoint?**  
 Aspose.Slides stöder olika PowerPoint-format, inklusive PPT och PPTX. Kontrollera [dokumentation](https://reference.aspose.com/slides/net/) för kompatibilitetsinformation.
-**F5: Var kan jag hitta fler resurser om Aspose.Slides .NET?**
+
+**F5: Var kan jag hitta fler resurser om Aspose.Slides .NET?**  
 Besök den officiella [Aspose-dokumentation](https://reference.aspose.com/slides/net/) och [Supportforum](https://forum.aspose.com/c/slides/11) för ytterligare guider, exempel och stöd från communityn.
+
 ## Resurser
 - **Dokumentation**Utforska detaljerad API-dokumentation på [Aspose.Slides .NET-referens](https://reference.aspose.com/slides/net/).
 - **Ladda ner**Få åtkomst till den senaste versionen av Aspose.Slides för .NET från NuGet eller [Aspose-utgåvor](https://releases.aspose.com/slides/net/).

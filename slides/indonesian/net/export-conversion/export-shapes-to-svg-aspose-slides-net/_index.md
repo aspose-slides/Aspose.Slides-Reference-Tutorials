@@ -139,16 +139,21 @@ Kini Anda tahu cara mengekspor bentuk dari slide PowerPoint ke format SVG menggu
 Terapkan solusi ini dalam proyek Anda hari ini untuk meningkatkan cara Anda menangani konten grafis!
 
 ## Bagian FAQ
-**1. Bisakah saya mengekspor beberapa bentuk sekaligus?**
-   - Ya, ulangi lagi `slide.Shapes` koleksi untuk mengekspor setiap bentuk satu per satu.
-**2. Bagaimana jika berkas SVG saya tidak ditampilkan dengan benar?**
-   - Verifikasi bahwa kode SVG yang diekspor valid dan kompatibel dengan aplikasi tampilan Anda.
-**3. Apakah Aspose.Slides cocok untuk penggunaan komersial?**
-   - Tentu saja! Lisensi yang dibeli memungkinkan penerapan komersial penuh.
-**4. Bagaimana saya dapat mengoptimalkan kinerja saat menangani presentasi besar?**
-   - Manajemen memori dan pembuangan sumber daya yang efisien adalah kuncinya; manfaatkan `using` pernyataan secara efektif.
-**5. Bisakah saya mengekspor ke format lain selain SVG?**
-   - Ya, Aspose.Slides mendukung berbagai format gambar dan dokumen untuk mengekspor konten.
+
+**1. Bisakah saya mengekspor beberapa bentuk sekaligus?**  
+Ya, ulangi lagi `slide.Shapes` koleksi untuk mengekspor setiap bentuk satu per satu.
+
+**2. Bagaimana jika berkas SVG saya tidak ditampilkan dengan benar?**  
+Verifikasi bahwa kode SVG yang diekspor valid dan kompatibel dengan aplikasi tampilan Anda.
+
+**3. Apakah Aspose.Slides cocok untuk penggunaan komersial?**  
+Tentu saja! Lisensi yang dibeli memungkinkan penerapan komersial penuh.
+
+**4. Bagaimana saya dapat mengoptimalkan kinerja saat menangani presentasi besar?**  
+Manajemen memori dan pembuangan sumber daya yang efisien adalah kuncinya; manfaatkan `using` pernyataan secara efektif.
+
+**5. Bisakah saya mengekspor ke format lain selain SVG?**  
+Ya, Aspose.Slides mendukung berbagai format gambar dan dokumen untuk mengekspor konten.
 
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/net/).

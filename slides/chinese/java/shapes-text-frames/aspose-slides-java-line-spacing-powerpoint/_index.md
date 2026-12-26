@@ -122,16 +122,22 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/LineSpacing_out.pptx", SaveFormat.Pptx)
 ### 号召性用语
 尝试在您的下一个项目中实施这些技术并体验它带来的不同！
 ## 常见问题解答部分
-**问题1：什么是 Aspose.Slides for Java？**
-A1：它是一个综合库，允许 Java 开发人员以编程方式创建、操作和转换 PowerPoint 演示文稿。
-**问题 2：如何在演示文稿中处理不同的文本框架形状？**
-A2：在访问形状之前检查其类型 `TextFrame` 以避免错误。使用 `if (shape instanceof AutoShape)` 进行验证。
-**Q3：我可以一次调整多个段落的行距吗？**
-A3：是的，循环遍历文本框中的所有段落并根据需要应用相同的格式调整。
-**Q4：调整行距时常见问题有哪些？**
-A4：常见问题包括形状类型不正确或文件路径配置错误。请确保导入和路径配置正确，以避免这些错误。
-**问题5：如何解决使用 Aspose.Slides for Java 时的性能问题？**
-A5：监控内存使用情况，优化一次加载的幻灯片数量，并确保您在兼容的 JDK 版本上运行。
+
+**什么是 Aspose.Slides for Java？**  
+A: 它是一个综合库，允许 Java 开发人员以编程方式创建、操作和转换 PowerPoint 演示文稿。
+
+**如何在演示文稿中处理不同的文本框架形状？**  
+A: 在访问形状之前检查其类型 `TextFrame` 以避免错误。使用 `if (shape instanceof AutoShape)` 进行验证。
+
+**我可以一次调整多个段落的行距吗？**  
+A: 是的，循环遍历文本框中的所有段落并根据需要应用相同的格式调整。
+
+**调整行距时常见问题有哪些？**  
+A: 常见问题包括形状类型不正确或文件路径配置错误。请确保导入和路径配置正确，以避免这些错误。
+
+**如何解决使用 Aspose.Slides for Java 时的性能问题？**  
+A: 监控内存使用情况，优化一次加载的幻灯片数量，并确保您在兼容的 JDK 版本上运行。
+
 ## 资源
 - **文档**：查看详细指南和 API 参考 [Aspose.Slides文档](https://reference。aspose.com/slides/java/).
 - **下载**：从获取最新的库版本 [Aspose.Slides 发布](https://releases。aspose.com/slides/java/).

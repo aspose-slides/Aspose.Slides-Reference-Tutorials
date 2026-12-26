@@ -105,16 +105,21 @@ File.WriteAllBytes(outMediaPath, audio);
 為了進一步探索 Aspose.Slides 功能或深入了解 .NET 開發，請考慮嘗試該程式庫的其他功能。立即開始將此解決方案整合到您的專案中！
 
 ## 常見問題部分
-**Q：如何確保與舊版 PowerPoint 相容？**
-答：在不同版本的 PowerPoint 中測試提取的音訊檔案以確認相容性。
-**Q：Aspose.Slides for .NET 有哪些限制？**
-答：雖然功能強大，但某些進階 PowerPoint 功能可能無法完全支援。檢查 [文件](https://reference.aspose.com/slides/net/) 了解詳情。
-**Q：我可以從簡報的所有幻燈片中提取音訊嗎？**
-答：是的，遍歷每張幻燈片並應用與上面演示的類似的提取過程。
-**Q：如何有效地處理大型 PowerPoint 文件？**
-答：將檔案分成更小的段來處理，或優化程式碼以有效管理記憶體使用。
-**Q：如果遇到問題，我可以在哪裡尋求支援？**
-答： [Aspose 論壇](https://forum.aspose.com/c/slides/11) 是故障排除和社區建議的重要資源。
+
+**Q: 如何確保與舊版 PowerPoint 相容？**  
+答: 在不同版本的 PowerPoint 中測試提取的音訊檔案以確認相容性。
+
+**Q: Aspose.Slides for .NET 有哪些限制？**  
+答: 雖然功能強大，但某些進階 PowerPoint 功能可能無法完全支援。檢查 [文件](https://reference.aspose.com/slides/net/) 了解詳情。
+
+**Q: 我可以從簡報的所有幻燈片中提取音訊嗎？**  
+答: 是的，遍歷每張幻燈片並應用與上面演示的類似的提取過程。
+
+**Q: 如何有效地處理大型 PowerPoint 文件？**  
+答: 將檔案分成更小的段來處理，或優化程式碼以有效管理記憶體使用。
+
+**Q: 如果遇到問題，我可以在哪裡尋求支援？**  
+答: [Aspose 論壇](https://forum.aspose.com/c/slides/11) 是故障排除和社區建議的重要資源。
 
 ## 資源
 - **文件**：綜合指南 [Aspose 文檔](https://reference.aspose.com/slides/net/)

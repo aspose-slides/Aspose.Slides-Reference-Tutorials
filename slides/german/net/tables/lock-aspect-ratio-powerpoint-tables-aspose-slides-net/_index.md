@@ -85,16 +85,22 @@ Beachten Sie beim Arbeiten mit Aspose.Slides die folgenden Tipps:
 Wenn Sie das Seitenverhältnis von Tabellen mit Aspose.Slides sperren und entsperren, können Sie sicherstellen, dass Ihre PowerPoint-Präsentationen die gewünschte Designintegrität beibehalten. Diese Anleitung bietet eine schrittweise Anleitung zur Implementierung dieser Funktion in C#.
 Um die Funktionen von Aspose.Slides weiter zu erkunden, sollten Sie in die umfangreiche Dokumentation eintauchen oder mit zusätzlichen Funktionen wie Folienübergängen und Animationen experimentieren.
 ## FAQ-Bereich
-**F1: Wie installiere ich Aspose.Slides für .NET?**
+
+**F1: Wie installiere ich Aspose.Slides für .NET?**  
 A1: Verwenden Sie die bereitgestellten Installationsmethoden über .NET CLI, Package Manager oder NuGet UI, um es in Ihr Projekt zu integrieren.
-**F2: Kann ich das Seitenverhältnis von anderen Formen als Tabellen sperren?**
+
+**F2: Kann ich das Seitenverhältnis von anderen Formen als Tabellen sperren?**  
 A2: Ja, diese Funktion gilt für alle unterstützten Formtypen in PowerPoint.
-**F3: Was soll ich tun, wenn die Größe meiner Tabelle nicht wie erwartet geändert wird?**
+
+**F3: Was soll ich tun, wenn die Größe meiner Tabelle nicht wie erwartet geändert wird?**  
 A3: Überprüfen Sie, ob die Tabelle richtig identifiziert wurde und ob sie durch keine widersprüchlichen Folienelemente beeinträchtigt wird.
-**F4: Wie kann ich Lizenzen für Aspose.Slides verwalten?**
+
+**F4: Wie kann ich Lizenzen für Aspose.Slides verwalten?**  
 A4: Starten Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz von Aspose. Für eine langfristige Nutzung sollten Sie den Kauf einer Lizenz in Erwägung ziehen.
-**F5: Gibt es bewährte Methoden zur Leistungsverbesserung bei der Verwendung von Aspose.Slides in .NET-Anwendungen?**
+
+**F5: Gibt es bewährte Methoden zur Leistungsverbesserung bei der Verwendung von Aspose.Slides in .NET-Anwendungen?**  
 A5: Optimieren Sie, indem Sie nur die notwendigen Elemente verarbeiten und durch geeignete Entsorgungsmuster eine effiziente Speicherverwaltung sicherstellen.
+
 ## Ressourcen
 - **Dokumentation**: [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/net/)
 - **Herunterladen**: [Aspose.Slides-Veröffentlichungen](https://releases.aspose.com/slides/net/)

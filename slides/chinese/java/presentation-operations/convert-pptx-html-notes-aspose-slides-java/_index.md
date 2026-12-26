@@ -86,16 +86,22 @@ pres.save(dataDir + "/Output.html", SaveFormat.Html, opt);
 ## 结论
 到目前为止，您应该已经清楚地了解如何使用 Aspose.Slides for Java 将 PowerPoint 演示文稿转换为 HTML。这款强大的工具允许您在 Web 文档中保留演讲者备注，从而提升其信息价值。如需进一步探索，请尝试 Aspose.Slides 提供的其他功能和集成。
 ## 常见问题解答部分
-**Q1：使用 Aspose.Slides 将 PPTX 转换为 HTML 的主要优势是什么？**
-A1：它允许您以网络友好格式保留演讲者备注，同时确保跨不同浏览器的高兼容性。
-**问题 2：我可以将此方法用于具有复杂动画的演示文稿吗？**
-A2：虽然支持基本的动画效果，但复杂的动画可能无法在 HTML 中完美呈现。
-**问题 3：如何处理大型演示文稿而不遇到内存问题？**
-A3：处理 `Presentation` 保存后的对象并优化您的 Java 环境设置以有效地管理资源。
-**Q4：除了 BottomFull 选项之外，还可以进一步自定义笔记布局吗？**
-A4：是的，Aspose.Slides 提供了各种布局选项，您可以在其文档中进行探索。
-**问题5：如果转换后的HTML文件看起来与原始幻灯片不同，我该怎么办？**
-A5：检查您的 `HtmlOptions` 设置并确保所有配置符合您想要的输出格式。
+
+**使用 Aspose.Slides 将 PPTX 转换为 HTML 的主要优势是什么？**  
+A: 它允许您以网络友好格式保留演讲者备注，同时确保跨不同浏览器的高兼容性。
+
+**我可以将此方法用于具有复杂动画的演示文稿吗？**  
+A: 虽然支持基本的动画效果，但复杂的动画可能无法在 HTML 中完美呈现。
+
+**如何处理大型演示文稿而不遇到内存问题？**  
+A: 处理 `Presentation` 保存后的对象并优化您的 Java 环境设置以有效地管理资源。
+
+**除了 BottomFull 选项之外，还可以进一步自定义笔记布局吗？**  
+A: 是的，Aspose.Slides 提供了各种布局选项，您可以在其文档中进行探索。
+
+**如果转换后的HTML文件看起来与原始幻灯片不同，我该怎么办？**  
+A: 检查您的 `HtmlOptions` 设置并确保所有配置符合您想要的输出格式。
+
 ## 资源
 - **文档：** [Aspose.Slides for Java 参考](https://reference.aspose.com/slides/java/)
 - **下载：** [最新版本下载](https://releases.aspose.com/slides/java/)

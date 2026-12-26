@@ -102,16 +102,22 @@ Ikuti praktik terbaik ini untuk manajemen memori Java dengan Aspose.Slides agar 
 Dalam tutorial ini, Anda telah mempelajari cara menyiapkan dan menggunakan Aspose.Slides untuk Java guna memuat presentasi dan memproses bagian teks secara terprogram. Dengan mengotomatiskan tugas-tugas berulang, Anda dapat meningkatkan produktivitas secara signifikan.
 Siap untuk melangkah lebih jauh? Jelajahi lebih banyak fitur Aspose.Slides dengan mempelajari dokumentasi dan bereksperimen dengan berbagai fungsi!
 ## Bagian FAQ
-**T: Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Maven?**
+
+**T: Bagaimana cara menginstal Aspose.Slides untuk Java menggunakan Maven?**  
 A: Tambahkan potongan dependensi yang disediakan di bagian pengaturan ke `pom.xml`.
-**T: Dapatkah saya memproses teks dari semua jenis slide?**
+
+**T: Dapatkah saya memproses teks dari semua jenis slide?**  
 A: Ya, gunakan pemeriksaan dan metode yang tepat untuk menangani konten slide yang berbeda.
-**T: Apa itu NotesSlide?**
+
+**T: Apa itu NotesSlide?**  
 A: Jenis slide khusus yang berisi catatan penyaji untuk slide utama.
-**T: Bagaimana cara mengatasi kesalahan saat memproses presentasi?**
+
+**T: Bagaimana cara mengatasi kesalahan saat memproses presentasi?**  
 A: Verifikasi jalur berkas, pastikan pengaturan pustaka yang tepat, dan periksa struktur slide.
-**T: Apakah ada pengoptimalan kinerja untuk menangani presentasi besar?**
+
+**T: Apakah ada pengoptimalan kinerja untuk menangani presentasi besar?**  
 A: Ya, kelola memori secara efisien dan sesuaikan pengaturan JVM sesuai kebutuhan.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/java/)

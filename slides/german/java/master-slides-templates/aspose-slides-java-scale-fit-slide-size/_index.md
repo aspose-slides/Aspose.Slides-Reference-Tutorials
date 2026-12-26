@@ -107,16 +107,22 @@ In dieser Anleitung haben Sie gelernt, wie Sie Foliengrößen mit der Option „
 ### Nächste Schritte
 Entdecken Sie weitere Funktionen von Aspose.Slides, wie das Hinzufügen von Animationen oder das Konvertieren von Präsentationen in verschiedene Formate. Implementieren Sie diese Lösungen in Ihrem nächsten Projekt!
 ## FAQ-Bereich
-**F1: Was passiert, wenn die Foliengröße nach dem Anwenden der Skalierungsanpassung immer noch verzerrt erscheint?**
+
+**F1: Was passiert, wenn die Foliengröße nach dem Anwenden der Skalierungsanpassung immer noch verzerrt erscheint?**  
 A1: Stellen Sie sicher, dass Sie den richtigen Maßstab und die richtigen Abmessungen verwenden. Überprüfen Sie Ihren Code auf Tippfehler.
-**F2: Kann ich für jede Folie einzeln unterschiedliche Größen festlegen?**
+
+**F2: Kann ich für jede Folie einzeln unterschiedliche Größen festlegen?**  
 A2: Ja, indem Sie jede Folie durchlaufen und ihre Größe innerhalb einer Schleife unabhängig festlegen.
-**F3: Wie kann ich mit Aspose.Slides große Präsentationen effizient bearbeiten?**
+
+**F3: Wie kann ich mit Aspose.Slides große Präsentationen effizient bearbeiten?**  
 A3: Verarbeiten Sie Folien stapelweise und entsorgen Sie nicht mehr benötigte Objekte, um die Speichernutzung zu optimieren.
-**F4: Gibt es eine Möglichkeit, Änderungen vor dem Speichern der Präsentation in der Vorschau anzuzeigen?**
+
+**F4: Gibt es eine Möglichkeit, Änderungen vor dem Speichern der Präsentation in der Vorschau anzuzeigen?**  
 A4: Verwenden Sie die Rendering-Funktionen von Aspose, um Bilder oder Miniaturansichten für die Vorschau zu generieren.
-**F5: Kann ich diese Funktion nahtlos in vorhandene Java-Anwendungen integrieren?**
+
+**F5: Kann ich diese Funktion nahtlos in vorhandene Java-Anwendungen integrieren?**  
 A5: Ja, solange Sie Ihr Projekt mit Aspose.Slides und seinen Abhängigkeiten korrekt konfiguriert haben.
+
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/slides/java/).

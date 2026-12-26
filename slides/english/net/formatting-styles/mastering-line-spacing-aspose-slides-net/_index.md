@@ -124,16 +124,22 @@ This tutorial covered how to adjust line spacing within PowerPoint slides using 
 ### Next Steps
 Explore additional features of Aspose.Slides like text formatting, slide transitions, and multimedia embedding to further enhance your presentations. Try out the solution in your projects and explore the full capabilities of Aspose.Slides .NET!
 ## FAQ Section
-**Q1: Can I adjust line spacing for all slides at once?**
+
+**Q1: Can I adjust line spacing for all slides at once?**  
 Yes, iterate over each slide and apply similar formatting as demonstrated above.
-**Q2: What if my text isn't showing up after saving?**
+
+**Q2: What if my text isn't showing up after saving?**  
 Ensure shapes are correctly referenced and contain text. Check path variables in your code too.
-**Q3: How do I handle multiple paragraphs with different spacing requirements?**
+
+**Q3: How do I handle multiple paragraphs with different spacing requirements?**  
 Iterate through each paragraph within a `TextFrame` to apply specific formatting rules individually.
-**Q4: Is Aspose.Slides for .NET compatible with all versions of PowerPoint?**
+
+**Q4: Is Aspose.Slides for .NET compatible with all versions of PowerPoint?**  
 Aspose.Slides supports various PowerPoint formats, including PPT and PPTX. Check the [documentation](https://reference.aspose.com/slides/net/) for compatibility details.
-**Q5: Where can I find more resources on Aspose.Slides .NET?**
+
+**Q5: Where can I find more resources on Aspose.Slides .NET?**  
 Visit the official [Aspose Documentation](https://reference.aspose.com/slides/net/) and [Support Forum](https://forum.aspose.com/c/slides/11) for additional guides, examples, and community support.
+
 ## Resources
 - **Documentation**: Explore detailed API documentation at [Aspose.Slides .NET Reference](https://reference.aspose.com/slides/net/).
 - **Download**: Access the latest version of Aspose.Slides for .NET from NuGet or [Aspose Releases](https://releases.aspose.com/slides/net/).

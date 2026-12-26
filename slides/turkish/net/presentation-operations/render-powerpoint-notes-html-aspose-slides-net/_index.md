@@ -95,16 +95,22 @@ Bu kılavuzu takip ederek, Aspose.Slides .NET kullanarak PowerPoint notlarını 
 - Gelişmiş belge düzenleme için Aspose.Slides'ın diğer özelliklerini keşfedin.
 Denemeye hazır mısınız? Sunumlarınızı bugün dönüştürmeye başlayın!
 ## SSS Bölümü
-**S1: Bu yöntemi kullanarak not içermeyen slaytları dönüştürebilir miyim?**
+
+**S1: Bu yöntemi kullanarak not içermeyen slaytları dönüştürebilir miyim?**  
 Evet, sadece ayarlayın `NotesPosition` veya not yapılandırmasını atla `HtmlOptions`.
-**S2: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
+
+**S2: Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
 Sunumu daha küçük parçalara bölüp bunları sırayla işlemeyi düşünebilirsiniz.
-**S3: Dönüştürme sırasında yapılan yaygın hatalar nelerdir?**
+
+**S3: Dönüştürme sırasında yapılan yaygın hatalar nelerdir?**  
 Yaygın sorunlar arasında yanlış dosya yolları ve yetersiz izinler bulunur. Bunlardan kaçınmak için kurulumunuzun doğru olduğundan emin olun.
-**S4: HTML çıktısını daha da özelleştirmek mümkün mü?**
+
+**S4: HTML çıktısını daha da özelleştirmek mümkün mü?**  
 Evet, Aspose.Slides ortaya çıkan HTML için kapsamlı özelleştirme seçenekleri sunuyor.
-**S5: Aspose.Slides özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**
+
+**S5: Aspose.Slides özellikleri hakkında daha fazla bilgi nasıl edinebilirim?**  
 Onları ziyaret edin [belgeleme](https://reference.aspose.com/slides/net/) kapsamlı kılavuzlar ve API referansları için.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides .NET Belgeleri](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/slides/net/)

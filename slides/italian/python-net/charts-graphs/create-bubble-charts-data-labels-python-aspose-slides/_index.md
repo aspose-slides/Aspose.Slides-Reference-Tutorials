@@ -118,13 +118,18 @@ Ora sai come creare grafici a bolle con etichette dati utilizzando Aspose.Slides
 - Esplora ulteriori opzioni di personalizzazione in [Documentazione di Aspose](https://reference.aspose.com/slides/python-net/).
 Pronti a provarlo? Implementate questa soluzione nei vostri progetti e migliorate le vostre capacità di visualizzazione dei dati!
 ## Sezione FAQ
-**D1: Che cos'è Aspose.Slides per Python?**
-R: È una libreria che consente agli sviluppatori di manipolare le presentazioni di PowerPoint a livello di programmazione.
-**D2: Posso usare Aspose.Slides con altri linguaggi di programmazione?**
-A: Sì, supporta .NET, Java e altro. Controlla [Qui](https://reference.aspose.com/slides/).
-**D3: Come posso ottenere una licenza temporanea per l'accesso completo alle funzionalità?**
-A: Applicare tramite il [pagina di acquisto](https://purchase.aspose.com/temporary-license/).
-**D4: Quali tipi di grafici possono essere creati con Aspose.Slides?**
-R: Supporta vari tipi di grafici, tra cui grafici a bolle, a barre, a linee e altro ancora.
-**D5: Come posso aggiornare le etichette dati esistenti in un grafico?**
-A: Modificare il `value_from_cell` proprietà per puntare ai nuovi valori delle celle come dimostrato sopra.
+
+**D1: Che cos'è Aspose.Slides per Python?**  
+È una libreria che consente agli sviluppatori di manipolare le presentazioni di PowerPoint a livello di programmazione.
+
+**D2: Posso usare Aspose.Slides con altri linguaggi di programmazione?**  
+Sì, supporta .NET, Java e altro. Controlla [Qui](https://reference.aspose.com/slides/).
+
+**D3: Come posso ottenere una licenza temporanea per l'accesso completo alle funzionalità?**  
+Applicare tramite il [pagina di acquisto](https://purchase.aspose.com/temporary-license/).
+
+**D4: Quali tipi di grafici possono essere creati con Aspose.Slides?**  
+Supporta vari tipi di grafici, tra cui grafici a bolle, a barre, a linee e altro ancora.
+
+**D5: Come posso aggiornare le etichette dati esistenti in un grafico?**  
+Modificare il `value_from_cell` proprietà per puntare ai nuovi valori delle celle come dimostrato sopra.

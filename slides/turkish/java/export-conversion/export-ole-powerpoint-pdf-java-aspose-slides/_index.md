@@ -139,16 +139,21 @@ Aspose.Slides for Java kullanarak PPTX sunumlarından OLE nesnelerini PDF'lere n
 Sonraki adımlar bu işlevselliği daha büyük bir uygulamaya entegre etmeyi veya Aspose.Slides tarafından desteklenen diğer dışa aktarma biçimlerini keşfetmeyi içerebilir.
 
 ## SSS Bölümü
-**1. Lisans olmadan Aspose.Slides for Java'yı kullanabilir miyim?**
-   - Evet, ancak çıktıda değerlendirme filigranları olacak. Bunları kaldırmak için geçici veya satın alınmış bir lisans edinin.
-**2. Bu yöntem tüm OLE nesne türlerini destekliyor mu?**
-   - PowerPoint dosyalarına gömülü Excel sayfaları ve Word belgeleri gibi en yaygın türleri destekler.
-**3. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-   - Yukarıda açıklandığı gibi, sunumu işlemek veya bellek kullanımını optimize etmek için daha küçük parçalara bölmeyi düşünün.
-**4. Dışa aktarılabilecek OLE nesnelerinin sayısında bir sınırlama var mıdır?**
-   - Aspose.Slides tarafından belirli bir sınır getirilmemiştir, ancak çok sayıda karmaşık nesnenin bulunması durumunda performans düşebilir.
-**5. Bu özellik şifrelenmiş PPTX dosyalarını işleyebilir mi?**
-   - Evet, dosyayı başlangıçta açmak için şifre çözme anahtarına veya parolaya erişiminiz olduğu sürece.
+
+**1. Lisans olmadan Aspose.Slides for Java'yı kullanabilir miyim?**  
+Evet, ancak çıktıda değerlendirme filigranları olacak. Bunları kaldırmak için geçici veya satın alınmış bir lisans edinin.
+
+**2. Bu yöntem tüm OLE nesne türlerini destekliyor mu?**  
+PowerPoint dosyalarına gömülü Excel sayfaları ve Word belgeleri gibi en yaygın türleri destekler.
+
+**3. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Yukarıda açıklandığı gibi, sunumu işlemek veya bellek kullanımını optimize etmek için daha küçük parçalara bölmeyi düşünün.
+
+**4. Dışa aktarılabilecek OLE nesnelerinin sayısında bir sınırlama var mıdır?**  
+Aspose.Slides tarafından belirli bir sınır getirilmemiştir, ancak çok sayıda karmaşık nesnenin bulunması durumunda performans düşebilir.
+
+**5. Bu özellik şifrelenmiş PPTX dosyalarını işleyebilir mi?**  
+Evet, dosyayı başlangıçta açmak için şifre çözme anahtarına veya parolaya erişiminiz olduğu sürece.
 
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı rehberlik için ziyaret edin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).

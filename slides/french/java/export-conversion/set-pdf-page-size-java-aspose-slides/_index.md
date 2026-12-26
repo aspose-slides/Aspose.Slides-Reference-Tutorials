@@ -90,12 +90,16 @@ Lorsque vous travaillez avec de grandes présentations, tenez compte de ces cons
 Dans ce tutoriel, vous avez appris à définir la taille de page d'un PDF exporté depuis une présentation avec Aspose.Slides pour Java. Cette fonctionnalité est précieuse pour garantir le respect des exigences de formatage spécifiques à vos présentations dans différents contextes. Pour en savoir plus sur les possibilités d'Aspose.Slides, consultez son guide complet. [documentation](https://reference.aspose.com/slides/java/).
 Prêt à l'essayer ? Rendez-vous sur le site web d'Aspose et commencez votre essai gratuit dès aujourd'hui !
 ## Section FAQ
-**Q1 : Puis-je exporter des présentations vers des formats autres que PDF à l’aide d’Aspose.Slides pour Java ?**
-A1 : Oui, Aspose.Slides prend en charge l’exportation vers plusieurs formats tels que des images, des fichiers PowerPoint, etc.
-**Q2 : Comment gérer des présentations volumineuses sans rencontrer de problèmes de mémoire ?**
-A2 : Optimisez votre environnement en ajustant les paramètres JVM et en gérant la résolution dans `PdfOptions`.
-**Q3 : Quelles sont les meilleures pratiques pour utiliser Aspose.Slides pour Java dans les environnements de production ?**
-A3 : Mettez régulièrement à jour la dernière version, gérez correctement les licences et surveillez les indicateurs de performance.
+
+**Q1: Puis-je exporter des présentations vers des formats autres que PDF à l’aide d’Aspose.Slides pour Java ?**  
+A1: Oui, Aspose.Slides prend en charge l’exportation vers plusieurs formats tels que des images, des fichiers PowerPoint, etc.
+
+**Q2: Comment gérer des présentations volumineuses sans rencontrer de problèmes de mémoire ?**  
+A2: Optimisez votre environnement en ajustant les paramètres JVM et en gérant la résolution dans `PdfOptions`.
+
+**Q3: Quelles sont les meilleures pratiques pour utiliser Aspose.Slides pour Java dans les environnements de production ?**  
+A3: Mettez régulièrement à jour la dernière version, gérez correctement les licences et surveillez les indicateurs de performance.
+
 ## Ressources
 - [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Télécharger Aspose.Slides](https://releases.aspose.com/slides/java/)

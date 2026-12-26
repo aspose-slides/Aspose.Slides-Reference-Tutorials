@@ -114,14 +114,19 @@ Wanneer u deze best practices volgt, zorgt u ervoor dat uw toepassingen soepel v
 In deze tutorial heb je geleerd hoe je een nieuwe presentatie maakt en geometrische vormen toevoegt of wijzigt met Aspose.Slides voor Java. Door de hierboven beschreven stappen te volgen, kun je je presentaties programmatisch verbeteren met geavanceerde ontwerpen.
 Om de mogelijkheden van Aspose.Slides verder te verkennen, kunt u experimenteren met verschillende vormtypen en configuraties. Heeft u vragen of heeft u extra ondersteuning nodig? Bekijk dan de onderstaande bronnen.
 ## FAQ-sectie
-**1. Hoe voeg ik andere vormen toe dan rechthoeken?**
+
+**1. Hoe voeg ik andere vormen toe dan rechthoeken?**  
 Je kunt verschillende `ShapeType` constanten zoals `Ellipse`, `Triangle`, enz., om verschillende geometrieën te creëren.
-**2. Wat moet ik doen als mijn presentatiebestand niet correct wordt opgeslagen?**
+
+**2. Wat moet ik doen als mijn presentatiebestand niet correct wordt opgeslagen?**  
 Zorg ervoor dat u schrijfrechten hebt voor de uitvoermap en controleer of er uitzonderingen zijn tijdens opslagbewerkingen.
-**3. Kan ik bestaande dia's of vormen in een geladen presentatie wijzigen?**
+
+**3. Kan ik bestaande dia's of vormen in een geladen presentatie wijzigen?**  
 Ja, u kunt dia's openen via de index en de eigenschappen ervan op dezelfde manier bewerken als waarmee u nieuwe dia's maakt.
-**4. Hoe kan ik grote presentaties efficiënt afhandelen?**
+
+**4. Hoe kan ik grote presentaties efficiënt afhandelen?**  
 Overweeg om dia's in batches te verwerken en maak gebruik van geheugenefficiënte methoden zoals beschreven in het gedeelte over prestaties.
-**5. Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides voor Java?**
+
+**5. Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Slides voor Java?**  
 Bezoek [Aspose-documentatie](https://reference.aspose.com/slides/java/) voor uitgebreide handleidingen en voorbeeldcode.
 We hopen dat je deze tutorial nuttig vond. Veel plezier met coderen!

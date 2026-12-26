@@ -112,16 +112,22 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/convert_to_swf_with_notes_out.swf", sli
 现在，您已经掌握了如何使用 Aspose.Slides for Python 将 PowerPoint 演示文稿转换为 SWF 格式（无论是否使用查看器）。这种灵活性使您可以定制输出，以有效地满足各种分发需求。
 如需进一步探索，您可以考虑将这些转换集成到更大的工作流程中，或尝试使用 Aspose.Slides 的其他功能。别忘了立即在您的项目中尝试实施此解决方案！
 ## 常见问题解答部分
-**Q1：SWF格式有什么用途？**
-A1：SWF（小型网络格式）是一种多媒体文件格式，常用于在网络上显示矢量图形、动画和交互式内容。
-**问题2：我可以使用 Aspose.Slides 将 PPT 文件转换为其他格式吗？**
-A2：是的，Aspose.Slides 支持转换为各种格式，如 PDF、PNG、JPEG 等。
-**问题 3：如何使用 Aspose.Slides 处理大型演示文稿？**
-A3：考虑将演示文稿分成更小的部分或优化幻灯片内容以有效管理内存使用情况。
-**Q4：一次可以转换的幻灯片数量有限制吗？**
-A4：没有固有的限制，但性能可能会根据系统资源和文件复杂性而有所不同。
-**问题 5：如何解决转换错误？**
-A5：检查错误日志中的特定消息，确保所有路径正确，并验证您的 Aspose.Slides 版本是否是最新的。
+
+**SWF格式有什么用途？**  
+A: SWF（小型网络格式）是一种多媒体文件格式，常用于在网络上显示矢量图形、动画和交互式内容。
+
+**我可以使用 Aspose.Slides 将 PPT 文件转换为其他格式吗？**  
+A: 是的，Aspose.Slides 支持转换为各种格式，如 PDF、PNG、JPEG 等。
+
+**如何使用 Aspose.Slides 处理大型演示文稿？**  
+A: 考虑将演示文稿分成更小的部分或优化幻灯片内容以有效管理内存使用情况。
+
+**一次可以转换的幻灯片数量有限制吗？**  
+A: 没有固有的限制，但性能可能会根据系统资源和文件复杂性而有所不同。
+
+**如何解决转换错误？**  
+A: 检查错误日志中的特定消息，确保所有路径正确，并验证您的 Aspose.Slides 版本是否是最新的。
+
 ## 资源
 - **文档**： [Aspose.Slides Python文档](https://reference.aspose.com/slides/python-net/)
 - **下载**： [Aspose.Slides 发布](https://releases.aspose.com/slides/python-net/)

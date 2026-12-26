@@ -85,16 +85,22 @@ Quando lavori con Aspose.Slides, tieni a mente questi suggerimenti:
 Imparando a bloccare e sbloccare le proporzioni delle tabelle utilizzando Aspose.Slides, puoi garantire che le tue presentazioni PowerPoint mantengano l'integrità del design previsto. Questa guida ha fornito un approccio passo passo all'implementazione di questa funzionalità in C#.
 Per esplorare ulteriormente le funzionalità di Aspose.Slides, ti consigliamo di consultare la sua ampia documentazione o di sperimentare funzionalità aggiuntive come le transizioni delle diapositive e le animazioni.
 ## Sezione FAQ
-**D1: Come faccio a installare Aspose.Slides per .NET?**
-A1: Utilizza i metodi di installazione forniti tramite .NET CLI, Package Manager o NuGet UI per integrarlo nel tuo progetto.
-**D2: Posso bloccare le proporzioni di forme diverse dalle tabelle?**
-R2: Sì, questa funzionalità si applica a tutti i tipi di forma supportati in PowerPoint.
-**D3: Cosa devo fare se la mia tabella non si ridimensiona come previsto?**
-A3: Verificare che la tabella sia identificata correttamente e che non vi siano elementi in conflitto nella diapositiva.
-**D4: Come posso gestire le licenze per Aspose.Slides?**
-A4: Inizia con una prova gratuita o richiedi una licenza temporanea da Aspose. Per un utilizzo a lungo termine, valuta l'acquisto di una licenza.
-**D5: Esistono best practice per migliorare le prestazioni quando si utilizza Aspose.Slides nelle applicazioni .NET?**
-A5: Ottimizzare elaborando solo gli elementi necessari e garantire una gestione efficiente della memoria tramite modelli di smaltimento appropriati.
+
+**D1: Come faccio a installare Aspose.Slides per .NET?**  
+Utilizza i metodi di installazione forniti tramite .NET CLI, Package Manager o NuGet UI per integrarlo nel tuo progetto.
+
+**D2: Posso bloccare le proporzioni di forme diverse dalle tabelle?**  
+Sì, questa funzionalità si applica a tutti i tipi di forma supportati in PowerPoint.
+
+**D3: Cosa devo fare se la mia tabella non si ridimensiona come previsto?**  
+Verificare che la tabella sia identificata correttamente e che non vi siano elementi in conflitto nella diapositiva.
+
+**D4: Come posso gestire le licenze per Aspose.Slides?**  
+Inizia con una prova gratuita o richiedi una licenza temporanea da Aspose. Per un utilizzo a lungo termine, valuta l'acquisto di una licenza.
+
+**D5: Esistono best practice per migliorare le prestazioni quando si utilizza Aspose.Slides nelle applicazioni .NET?**  
+Ottimizzare elaborando solo gli elementi necessari e garantire una gestione efficiente della memoria tramite modelli di smaltimento appropriati.
+
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Scaricamento**: [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -97,16 +97,22 @@ presentation.getFontsManager().setFontFallBackRulesCollection(userRulesList);
 ## 結論
 您已經學習如何使用 Aspose.Slides for Java 設定自訂字體回退規則，從而增強簡報的一致性和質量，尤其是在多語言環境中。為了進一步探索 Aspose.Slides，請考慮深入了解幻燈片操作或圖表整合等其他功能。嘗試不同的設定來查看它們對簡報外觀的影響。
 ## 常見問題部分
-**問題 1：如果我的系統上沒有後備字體怎麼辦？**
-A1：確保安裝了指定的字型。或者，選擇更常見的替代品。
-**問題 2：如何將 Aspose.Slides 更新到較新版本？**
-A2：修改 Maven 或 Gradle 設定以指向最新版本 [Aspose 官方網站](https://releases。aspose.com/slides/java/).
-**問題 3：我可以將它與其他 Java 庫一起使用嗎？**
-A3：是的，Aspose.Slides 可以與其他 Java 框架很好地協同工作。透過檢查庫文檔來確保相容性。
-**Q4：字體回退規則有限制嗎？**
-A4：字型後備規則受到系統上安裝的字型及其 Unicode 支援的限制。
-**Q5：如何辦理商業使用許可？**
-A5：對於商業應用程序，請從 [Aspose的購買頁面](https://purchase。aspose.com/buy).
+
+**如果我的系統上沒有後備字體怎麼辦？**  
+A: 確保安裝了指定的字型。或者，選擇更常見的替代品。
+
+**如何將 Aspose.Slides 更新到較新版本？**  
+A: 修改 Maven 或 Gradle 設定以指向最新版本 [Aspose 官方網站](https://releases。aspose.com/slides/java/).
+
+**我可以將它與其他 Java 庫一起使用嗎？**  
+A: 是的，Aspose.Slides 可以與其他 Java 框架很好地協同工作。透過檢查庫文檔來確保相容性。
+
+**字體回退規則有限制嗎？**  
+A: 字型後備規則受到系統上安裝的字型及其 Unicode 支援的限制。
+
+**如何辦理商業使用許可？**  
+A: 對於商業應用程序，請從 [Aspose的購買頁面](https://purchase。aspose.com/buy).
+
 ## 資源
 - **文件**：查看詳細指南 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).
 - **下載**：從取得最新版本 [Aspose.Slides 發布](https://releases。aspose.com/slides/java/).

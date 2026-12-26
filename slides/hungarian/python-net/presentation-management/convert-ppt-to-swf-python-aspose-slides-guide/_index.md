@@ -112,16 +112,22 @@ Nagyszámú PPT fájl SWF formátumba konvertálásakor a következőket kell fi
 Most már elsajátítottad, hogyan konvertálhatsz PowerPoint prezentációkat SWF formátumba az Aspose.Slides for Python segítségével, mind a megjelenítővel, mind anélkül. Ez a rugalmasság lehetővé teszi, hogy a kimenetet hatékonyan testreszabd a különféle terjesztési igényekhez.
 További kutatás céljából érdemes lehet ezeket a konverziókat nagyobb munkafolyamatokba integrálni, vagy további Aspose.Slides funkciókkal kísérletezni. Ne felejtsd el kipróbálni ezt a megoldást a projektjeidben még ma!
 ## GYIK szekció
-**1. kérdés: Mire használják az SWF formátumot?**
-A1: Az SWF (Small Web Format) egy multimédiás fájlformátum, amelyet általában vektorgrafikák, animációk és interaktív tartalmak webes megjelenítésére használnak.
-**2. kérdés: Konvertálhatok PPT fájlokat más formátumokba az Aspose.Slides segítségével?**
-A2: Igen, az Aspose.Slides támogatja a konverziókat különféle formátumokba, például PDF, PNG, JPEG és egyebekbe.
-**3. kérdés: Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**
-A3: Fontolja meg a prezentáció kisebb részekre osztását vagy a diák tartalmának optimalizálását a memóriahasználat hatékony kezelése érdekében.
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány dia konvertálható?**
+
+**1. kérdés: Mire használják az SWF formátumot?**  
+Az SWF (Small Web Format) egy multimédiás fájlformátum, amelyet általában vektorgrafikák, animációk és interaktív tartalmak webes megjelenítésére használnak.
+
+**2. kérdés: Konvertálhatok PPT fájlokat más formátumokba az Aspose.Slides segítségével?**  
+Igen, az Aspose.Slides támogatja a konverziókat különféle formátumokba, például PDF, PNG, JPEG és egyebekbe.
+
+**3. kérdés: Hogyan kezelhetek nagyméretű prezentációkat az Aspose.Slides segítségével?**  
+Fontolja meg a prezentáció kisebb részekre osztását vagy a diák tartalmának optimalizálását a memóriahasználat hatékony kezelése érdekében.
+
+**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy egyszerre hány dia konvertálható?**  
 4. válasz: Nincsenek belső korlátok, de a teljesítmény a rendszer erőforrásaitól és a fájlok összetettségétől függően változhat.
-**5. kérdés: Hogyan javíthatom ki a konverziós hibákat?**
-V5: Ellenőrizze a hibanaplókat az adott üzenetekhez, győződjön meg arról, hogy minden elérési út helyes, és ellenőrizze, hogy az Aspose.Slides verziója naprakész-e.
+
+**5. kérdés: Hogyan javíthatom ki a konverziós hibákat?**  
+Ellenőrizze a hibanaplókat az adott üzenetekhez, győződjön meg arról, hogy minden elérési út helyes, és ellenőrizze, hogy az Aspose.Slides verziója naprakész-e.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Python dokumentáció](https://reference.aspose.com/slides/python-net/)
 - **Letöltés**: [Aspose.Slides kiadások](https://releases.aspose.com/slides/python-net/)

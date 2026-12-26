@@ -98,16 +98,22 @@ Pour approfondir vos connaissances, explorez la documentation officielle et exp�
 ### Prochaines étapes
 Envisagez de plonger plus profondément dans Aspose.Slides pour découvrir des fonctionnalités plus avancées telles que les effets d'animation ou les transitions de diapositives.
 ## Section FAQ
-**Q1 : Qu'est-ce que `KeepTextFlat`, et pourquoi devrais-je l'utiliser ?**
+
+**Q1: Qu'est-ce que `KeepTextFlat`, et pourquoi devrais-je l'utiliser ?**  
 *`KeepTextFlat` aide à maintenir la cohérence du formatage du texte lors de l'exportation de présentations, ce qui le rend idéal pour les scénarios nécessitant une uniformité sur différentes plates-formes.*
-**Q2 : Aspose.Slides peut-il gérer efficacement les grandes présentations ?**
+
+**Q2: Aspose.Slides peut-il gérer efficacement les grandes présentations ?**  
 *Oui, en traitant les diapositives individuellement et en assurant une gestion appropriée des ressources, vous pouvez optimiser les performances même avec des fichiers volumineux.*
-**Q3 : Comment intégrer Aspose.Slides avec d'autres systèmes ?**
+
+**Q3: Comment intégrer Aspose.Slides avec d'autres systèmes ?**  
 *Aspose.Slides propose une API robuste qui peut être intégrée à divers systèmes tels que des bases de données ou des services Web pour automatiser les flux de travail de présentation.*
-**Q4 : Quels sont les avantages de l’utilisation d’Aspose.Slides par rapport aux méthodes de manipulation PowerPoint traditionnelles ?**
+
+**Q4: Quels sont les avantages de l’utilisation d’Aspose.Slides par rapport aux méthodes de manipulation PowerPoint traditionnelles ?**  
 *Il permet un contrôle et une automatisation programmatiques, réduisant ainsi l'effort manuel et améliorant la cohérence entre les présentations.*
-**Q5 : Où puis-je trouver plus de ressources sur Aspose.Slides ?**
+
+**Q5: Où puis-je trouver plus de ressources sur Aspose.Slides ?**  
 *Se référer à [Documentation Aspose](https://reference.aspose.com/slides/net/) et explorez les forums communautaires pour obtenir de l'aide et des conseils.*
+
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/slides/net/)

@@ -139,16 +139,21 @@ Megtanultad, hogyan exportálhatsz OLE objektumokat PPTX prezentációkból PDF 
 A következő lépések magukban foglalhatják ennek a funkciónak az integrálását egy nagyobb alkalmazásba, vagy az Aspose.Slides által támogatott más exportálási formátumok feltárását.
 
 ## GYIK szekció
-**1. Használhatom az Aspose.Slides-t Java-ban licenc nélkül?**
-   - Igen, de a kimenet kiértékelési vízjeleket tartalmazni fog. Szerezzen be egy ideiglenes vagy vásárolt licencet az eltávolításukhoz.
-**2. Ez a módszer minden OLE objektumtípust támogat?**
-   - Támogatja a leggyakoribb típusokat, például az Excel-táblázatokat és a PowerPoint-fájlokba ágyazott Word-dokumentumokat.
-**3. Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**
-   - Fontolja meg a prezentáció kisebb részekre bontását a feldolgozáshoz vagy a memóriahasználat optimalizálásához a fent leírtak szerint.
-**4. Van-e korlátozás az exportálható OLE-objektumok számára?**
-   - Az Aspose.Slides nem szab meg konkrét korlátot, de a teljesítmény romolhat nagyon nagyszámú összetett objektum esetén.
-**5. Ez a funkció képes kezelni a titkosított PPTX fájlokat?**
-   - Igen, amennyiben hozzáférsz a fájl kezdeti megnyitásához szükséges visszafejtési kulcshoz vagy jelszóhoz.
+
+**1. Használhatom az Aspose.Slides-t Java-ban licenc nélkül?**  
+Igen, de a kimenet kiértékelési vízjeleket tartalmazni fog. Szerezzen be egy ideiglenes vagy vásárolt licencet az eltávolításukhoz.
+
+**2. Ez a módszer minden OLE objektumtípust támogat?**  
+Támogatja a leggyakoribb típusokat, például az Excel-táblázatokat és a PowerPoint-fájlokba ágyazott Word-dokumentumokat.
+
+**3. Hogyan kezelhetem hatékonyan a nagyméretű prezentációkat?**  
+Fontolja meg a prezentáció kisebb részekre bontását a feldolgozáshoz vagy a memóriahasználat optimalizálásához a fent leírtak szerint.
+
+**4. Van-e korlátozás az exportálható OLE-objektumok számára?**  
+Az Aspose.Slides nem szab meg konkrét korlátot, de a teljesítmény romolhat nagyon nagyszámú összetett objektum esetén.
+
+**5. Ez a funkció képes kezelni a titkosított PPTX fájlokat?**  
+Igen, amennyiben hozzáférsz a fájl kezdeti megnyitásához szükséges visszafejtési kulcshoz vagy jelszóhoz.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatásért látogasson el a következő oldalra: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).

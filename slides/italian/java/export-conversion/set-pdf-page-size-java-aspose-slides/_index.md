@@ -90,12 +90,16 @@ Quando si lavora con presentazioni di grandi dimensioni, tenere a mente questi s
 In questo tutorial, hai imparato come impostare le dimensioni di pagina di un PDF esportato da una presentazione utilizzando Aspose.Slides per Java. Questa funzionalità è preziosa per garantire che le tue presentazioni rispettino specifici requisiti di formattazione in diversi contesti. Per approfondire le potenzialità di Aspose.Slides, ti consigliamo di approfondire la sua completa conoscenza. [documentazione](https://reference.aspose.com/slides/java/).
 Pronti a provarlo? Visitate il sito web di Aspose e iniziate subito una prova gratuita!
 ## Sezione FAQ
-**D1: Posso esportare presentazioni in formati diversi dal PDF utilizzando Aspose.Slides per Java?**
-R1: Sì, Aspose.Slides supporta l'esportazione in più formati, come immagini, file PowerPoint e altro ancora.
-**D2: Come posso gestire presentazioni di grandi dimensioni senza incorrere in problemi di memoria?**
-A2: Ottimizza il tuo ambiente regolando le impostazioni JVM e gestendo la risoluzione in `PdfOptions`.
-**D3: Quali sono le best practice per l'utilizzo di Aspose.Slides per Java in ambienti di produzione?**
-A3: Aggiornare regolarmente alla versione più recente, gestire correttamente le licenze e monitorare le metriche delle prestazioni.
+
+**D1: Posso esportare presentazioni in formati diversi dal PDF utilizzando Aspose.Slides per Java?**  
+Sì, Aspose.Slides supporta l'esportazione in più formati, come immagini, file PowerPoint e altro ancora.
+
+**D2: Come posso gestire presentazioni di grandi dimensioni senza incorrere in problemi di memoria?**  
+Ottimizza il tuo ambiente regolando le impostazioni JVM e gestendo la risoluzione in `PdfOptions`.
+
+**D3: Quali sono le best practice per l'utilizzo di Aspose.Slides per Java in ambienti di produzione?**  
+Aggiornare regolarmente alla versione più recente, gestire correttamente le licenze e monitorare le metriche delle prestazioni.
+
 ## Risorse
 - [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Scarica Aspose.Slides](https://releases.aspose.com/slides/java/)

@@ -89,16 +89,22 @@ Opanowanie umiejętności usuwania kadrowania obrazu może okazać się przydatn
 ## Wniosek
 Teraz opanowałeś już sposób usuwania przyciętych obszarów z PictureFrames w programie PowerPoint za pomocą Aspose.Slides dla Pythona. Poznaj dodatkowe funkcje biblioteki i zintegruj tę funkcjonalność z większymi projektami. Spróbuj wdrożyć to rozwiązanie już dziś!
 ## Sekcja FAQ
-**P1: Co zrobić, jeśli mój kształt nie jest ramką obrazu?**
+
+**P1: Co zrobić, jeśli mój kształt nie jest ramką obrazu?**  
 A1: Przed wywołaniem upewnij się, że prawidłowo identyfikujesz kształty jako ramki obrazu. `delete_picture_cropped_areas`.
-**P2: Jak obsługiwać różne formaty obrazów w programie PowerPoint?**
+
+**P2: Jak obsługiwać różne formaty obrazów w programie PowerPoint?**  
 A2: Aspose.Slides obsługuje różne formaty obrazów. Informacje na temat obsługiwanych typów i metod konwersji można znaleźć w dokumentacji.
-**P3: Czy mogę zautomatyzować ten proces dla wielu slajdów?**
+
+**P3: Czy mogę zautomatyzować ten proces dla wielu slajdów?**  
 A3: Tak, przejrzyj wszystkie kształty na każdym slajdzie, aby w razie potrzeby zastosować usuwanie kadrowania.
-**P4: Jakie są korzyści ze stosowania Aspose.Slides zamiast natywnych funkcji programu PowerPoint?**
+
+**P4: Jakie są korzyści ze stosowania Aspose.Slides zamiast natywnych funkcji programu PowerPoint?**  
 A4: Aspose.Slides oferuje rozbudowane możliwości programowania umożliwiające automatyzację i dostosowywanie wykraczające poza natywne opcje programu PowerPoint.
-**P5: Jak rozwiązywać błędy w skrypcie?**
+
+**P5: Jak rozwiązywać błędy w skrypcie?**  
 A5: Użyj narzędzi do debugowania Pythona i zapoznaj się z dokumentacją Aspose, aby skutecznie rozwiązywać komunikaty o błędach.
+
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/slides/python-net/)
 - [Pobierz bibliotekę](https://releases.aspose.com/slides/python-net/)

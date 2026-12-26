@@ -89,16 +89,22 @@ Dominar la eliminación de recortes de imágenes puede resultar beneficioso en d
 ## Conclusión
 Ya dominas la eliminación de áreas recortadas de PictureFrames en PowerPoint con Aspose.Slides para Python. Explora las funciones adicionales de la biblioteca e integra esta funcionalidad en proyectos más grandes. ¡Prueba a implementar esta solución hoy mismo!
 ## Sección de preguntas frecuentes
-**P1: ¿Qué pasa si mi forma no es un PictureFrame?**
-A1: Asegúrese de identificar correctamente las formas como PictureFrames antes de llamar `delete_picture_cropped_areas`.
-**P2: ¿Cómo manejo diferentes formatos de imagen en PowerPoint?**
-A2: Aspose.Slides admite varios formatos de imagen; consulte la documentación para conocer los tipos admitidos y los métodos de conversión.
-**P3: ¿Puedo automatizar este proceso para varias diapositivas?**
-A3: Sí, recorra todas las formas en cada diapositiva para aplicar la eliminación de recorte según sea necesario.
-**P4: ¿Cuáles son los beneficios de utilizar Aspose.Slides en lugar de las funciones nativas de PowerPoint?**
-A4: Aspose.Slides ofrece amplias capacidades de programación para la automatización y personalización más allá de las opciones nativas de PowerPoint.
-**Q5: ¿Cómo puedo solucionar errores en mi script?**
-A5: Utilice las herramientas de depuración de Python y consulte la documentación de Aspose para resolver mensajes de error de manera efectiva.
+
+**¿Qué pasa si mi forma no es un PictureFrame?**  
+A: Asegúrese de identificar correctamente las formas como PictureFrames antes de llamar `delete_picture_cropped_areas`.
+
+**¿Cómo manejo diferentes formatos de imagen en PowerPoint?**  
+A: Aspose.Slides admite varios formatos de imagen; consulte la documentación para conocer los tipos admitidos y los métodos de conversión.
+
+**¿Puedo automatizar este proceso para varias diapositivas?**  
+A: Sí, recorra todas las formas en cada diapositiva para aplicar la eliminación de recorte según sea necesario.
+
+**¿Cuáles son los beneficios de utilizar Aspose.Slides en lugar de las funciones nativas de PowerPoint?**  
+A: Aspose.Slides ofrece amplias capacidades de programación para la automatización y personalización más allá de las opciones nativas de PowerPoint.
+
+**¿Cómo puedo solucionar errores en mi script?**  
+A: Utilice las herramientas de depuración de Python y consulte la documentación de Aspose para resolver mensajes de error de manera efectiva.
+
 ## Recursos
 - [Documentación](https://reference.aspose.com/slides/python-net/)
 - [Descargar biblioteca](https://releases.aspose.com/slides/python-net/)

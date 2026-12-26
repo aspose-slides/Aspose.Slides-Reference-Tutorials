@@ -119,16 +119,22 @@ Este tutorial abordou como ajustar o espaçamento entre linhas em slides do Powe
 ### Próximos passos
 Explore recursos adicionais do Aspose.Slides, como formatação de texto, transições de slides e incorporação de multimídia para aprimorar ainda mais suas apresentações. Experimente a solução em seus projetos e explore todos os recursos do Aspose.Slides .NET!
 ## Seção de perguntas frequentes
-**P1: Posso ajustar o espaçamento entre linhas para todos os slides de uma só vez?**
+
+**Posso ajustar o espaçamento entre linhas para todos os slides de uma só vez?**  
 Sim, repita cada slide e aplique formatação semelhante à demonstrada acima.
-**P2: E se meu texto não aparecer depois de salvar?**
+
+**E se meu texto não aparecer depois de salvar?**  
 Certifique-se de que as formas estejam referenciadas corretamente e contenham texto. Verifique também as variáveis de caminho no seu código.
-**T3: Como lidar com vários parágrafos com diferentes requisitos de espaçamento?**
+
+**Como lidar com vários parágrafos com diferentes requisitos de espaçamento?**  
 Iterar por cada parágrafo dentro de um `TextFrame` para aplicar regras de formatação específicas individualmente.
-**T4: O Aspose.Slides para .NET é compatível com todas as versões do PowerPoint?**
+
+**O Aspose.Slides para .NET é compatível com todas as versões do PowerPoint?**  
 O Aspose.Slides suporta vários formatos do PowerPoint, incluindo PPT e PPTX. Verifique o [documentação](https://reference.aspose.com/slides/net/) para detalhes de compatibilidade.
-**P5: Onde posso encontrar mais recursos no Aspose.Slides .NET?**
+
+**Onde posso encontrar mais recursos no Aspose.Slides .NET?**  
 Visite o site oficial [Documentação Aspose](https://reference.aspose.com/slides/net/) e [Fórum de Suporte](https://forum.aspose.com/c/slides/11) para guias adicionais, exemplos e suporte da comunidade.
+
 ## Recursos
 - **Documentação**: Explore a documentação detalhada da API em [Referência Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Download**: Acesse a versão mais recente do Aspose.Slides para .NET do NuGet ou [Lançamentos Aspose](https://releases.aspose.com/slides/net/).

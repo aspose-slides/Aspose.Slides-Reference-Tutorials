@@ -102,16 +102,22 @@ Postępuj zgodnie z tymi najlepszymi praktykami zarządzania pamięcią Java w A
 W tym samouczku dowiedziałeś się, jak skonfigurować i używać Aspose.Slides dla Java, aby programowo ładować prezentacje i przetwarzać fragmenty tekstu. Automatyzując powtarzalne zadania, możesz znacznie zwiększyć swoją produktywność.
 Gotowy, aby pójść dalej? Odkryj więcej funkcji Aspose.Slides, zagłębiając się w dokumentację i eksperymentując z różnymi funkcjonalnościami!
 ## Sekcja FAQ
-**P: Jak zainstalować Aspose.Slides dla Java za pomocą Maven?**
-A: Dodaj fragment zależności dostarczony w sekcji konfiguracji do swojego `pom.xml`.
-**P: Czy mogę przetwarzać tekst ze wszystkich typów slajdów?**
-O: Tak, należy używać odpowiednich kontroli i metod w celu obsługi różnych zawartości slajdów.
-**P: Czym jest NotesSlide?**
-A: Specjalny rodzaj slajdu zawierający notatki prezentera dotyczące głównego slajdu.
-**P: Jak rozwiązywać problemy związane z przetwarzaniem prezentacji?**
-A: Sprawdź ścieżki plików, upewnij się, że biblioteka jest poprawnie skonfigurowana i sprawdź strukturę slajdów.
-**P: Czy istnieją optymalizacje wydajnościowe ułatwiające obsługę dużych prezentacji?**
-O: Tak, należy efektywnie zarządzać pamięcią i dostosowywać ustawienia JVM w razie potrzeby.
+
+**P: Jak zainstalować Aspose.Slides dla Java za pomocą Maven?**  
+Dodaj fragment zależności dostarczony w sekcji konfiguracji do swojego `pom.xml`.
+
+**P: Czy mogę przetwarzać tekst ze wszystkich typów slajdów?**  
+Tak, należy używać odpowiednich kontroli i metod w celu obsługi różnych zawartości slajdów.
+
+**P: Czym jest NotesSlide?**  
+Specjalny rodzaj slajdu zawierający notatki prezentera dotyczące głównego slajdu.
+
+**P: Jak rozwiązywać problemy związane z przetwarzaniem prezentacji?**  
+Sprawdź ścieżki plików, upewnij się, że biblioteka jest poprawnie skonfigurowana i sprawdź strukturę slajdów.
+
+**P: Czy istnieją optymalizacje wydajnościowe ułatwiające obsługę dużych prezentacji?**  
+Tak, należy efektywnie zarządzać pamięcią i dostosowywać ustawienia JVM w razie potrzeby.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose.Slides Dokumentacja Java](https://reference.aspose.com/slides/java/)
 - **Pobierać**: [Najnowsze wydania](https://releases.aspose.com/slides/java/)

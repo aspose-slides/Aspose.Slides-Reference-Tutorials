@@ -85,16 +85,22 @@ Tänk på dessa tips när du arbetar med Aspose.Slides:
 Genom att bemästra hur man låser och låser upp bildförhållandet i tabeller med hjälp av Aspose.Slides kan du säkerställa att dina PowerPoint-presentationer bibehåller sin avsedda designintegritet. Den här guiden gav en steg-för-steg-metod för att implementera den här funktionen i C#.
 För att utforska Aspose.Slides funktioner ytterligare, överväg att fördjupa dig i dess omfattande dokumentation eller experimentera med ytterligare funktioner som bildövergångar och animationer.
 ## FAQ-sektion
-**F1: Hur installerar jag Aspose.Slides för .NET?**
+
+**F1: Hur installerar jag Aspose.Slides för .NET?**  
 A1: Använd de angivna installationsmetoderna via .NET CLI, pakethanteraren eller NuGet UI för att integrera det i ditt projekt.
-**F2: Kan jag låsa bildförhållandet för andra former än tabeller?**
+
+**F2: Kan jag låsa bildförhållandet för andra former än tabeller?**  
 A2: Ja, den här funktionen gäller alla formtyper som stöds i PowerPoint.
-**F3: Vad ska jag göra om min tabell inte ändrar storlek som förväntat?**
+
+**F3: Vad ska jag göra om min tabell inte ändrar storlek som förväntat?**  
 A3: Kontrollera att tabellen är korrekt identifierad och att inga motstridiga bildelement påverkar den.
-**F4: Hur kan jag hantera licenser för Aspose.Slides?**
+
+**F4: Hur kan jag hantera licenser för Aspose.Slides?**  
 A4: Börja med en gratis provperiod eller skaffa en tillfällig licens från Aspose. För långvarig användning, överväg att köpa en licens.
-**F5: Finns det några prestandabeständiga metoder för att använda Aspose.Slides i .NET-applikationer?**
+
+**F5: Finns det några prestandabeständiga metoder för att använda Aspose.Slides i .NET-applikationer?**  
 A5: Optimera genom att endast bearbeta nödvändiga element och säkerställa effektiv minneshantering genom korrekta kasseringsmönster.
+
 ## Resurser
 - **Dokumentation**: [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/net/)
 - **Ladda ner**: [Aspose.Slides-utgåvor](https://releases.aspose.com/slides/net/)

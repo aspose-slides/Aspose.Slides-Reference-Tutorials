@@ -140,13 +140,18 @@ Sfruttando queste funzionalità, è possibile automatizzare varie attività di p
 Ora hai imparato a formattare il testo nelle tabelle di PowerPoint utilizzando Aspose.Slides per Java. Automatizzando queste attività, puoi migliorare significativamente la tua produttività e la qualità delle presentazioni. Continua a esplorare altre funzionalità di Aspose.Slides per sbloccare funzionalità ancora più potenti.
 I passaggi successivi potrebbero includere la sperimentazione di diversi formati di testo o l'integrazione di questa funzionalità in un flusso di lavoro applicativo più ampio.
 ## Sezione FAQ
-**D1: Qual è la versione minima di Java supportata da Aspose.Slides?**
-A1: Per prestazioni e compatibilità ottimali è richiesto JDK 16 o versione successiva.
-**D2: Posso formattare più colonne contemporaneamente?**
-A2: Sì, iterare `someTable.getColumns()` per applicare la formattazione a ogni colonna singolarmente.
-**D3: Come gestisco le eccezioni durante il caricamento della presentazione?**
-A3: Utilizzare blocchi try-catch per gestire IOException o eccezioni specifiche di Aspose.Slides.
-**D4: Esistono limiti al numero di diapositive o tabelle che possono essere elaborate?**
-R4: Sebbene non ci siano limitazioni esplicite, le prestazioni potrebbero peggiorare con presentazioni molto grandi. Ottimizzare elaborando segmenti più piccoli, se necessario.
-**D5: Come posso contribuire a migliorare Aspose.Slides?**
-A5: Unisciti al [Forum Aspose](https://forum.aspose.com/c/slides/11) per discutere di funzionalità o segnalare bug.
+
+**D1: Qual è la versione minima di Java supportata da Aspose.Slides?**  
+Per prestazioni e compatibilità ottimali è richiesto JDK 16 o versione successiva.
+
+**D2: Posso formattare più colonne contemporaneamente?**  
+Sì, iterare `someTable.getColumns()` per applicare la formattazione a ogni colonna singolarmente.
+
+**D3: Come gestisco le eccezioni durante il caricamento della presentazione?**  
+Utilizzare blocchi try-catch per gestire IOException o eccezioni specifiche di Aspose.Slides.
+
+**D4: Esistono limiti al numero di diapositive o tabelle che possono essere elaborate?**  
+Sebbene non ci siano limitazioni esplicite, le prestazioni potrebbero peggiorare con presentazioni molto grandi. Ottimizzare elaborando segmenti più piccoli, se necessario.
+
+**D5: Come posso contribuire a migliorare Aspose.Slides?**  
+Unisciti al [Forum Aspose](https://forum.aspose.com/c/slides/11) per discutere di funzionalità o segnalare bug.

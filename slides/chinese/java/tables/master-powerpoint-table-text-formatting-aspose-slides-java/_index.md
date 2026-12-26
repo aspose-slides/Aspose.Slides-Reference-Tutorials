@@ -140,13 +140,18 @@ public class FormatTableColumnText {
 现在，您已经掌握了使用 Aspose.Slides for Java 在 PowerPoint 表格中设置文本格式的技巧。通过自动化这些任务，您可以显著提高工作效率和演示质量。继续探索 Aspose.Slides 的其他功能，解锁更多强大功能。
 下一步可能包括尝试不同的文本格式或将此功能集成到更大的应用程序工作流程中。
 ## 常见问题解答部分
-**Q1：Aspose.Slides 支持的最低 Java 版本是多少？**
-A1：为了获得最佳性能和兼容性，需要 JDK 16 或更高版本。
-**问题 2：我可以一次格式化多个列吗？**
-A2：是的，迭代 `someTable.getColumns()` 将格式单独应用于每一列。
-**Q3：演示文稿加载过程中出现异常如何处理？**
-A3：使用 try-catch 块来管理 IOException 或特定的 Aspose.Slides 异常。
-**Q4：可处理的幻灯片或表格数量有限制吗？**
-A4：虽然没有明确限制，但大型演示文稿的性能可能会下降。如有需要，可以通过处理较小的片段进行优化。
-**Q5：我如何为改进 Aspose.Slides 做出贡献？**
-A5：加入 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 讨论功能或报告错误。
+
+**Aspose.Slides 支持的最低 Java 版本是多少？**  
+A: 为了获得最佳性能和兼容性，需要 JDK 16 或更高版本。
+
+**我可以一次格式化多个列吗？**  
+A: 是的，迭代 `someTable.getColumns()` 将格式单独应用于每一列。
+
+**演示文稿加载过程中出现异常如何处理？**  
+A: 使用 try-catch 块来管理 IOException 或特定的 Aspose.Slides 异常。
+
+**可处理的幻灯片或表格数量有限制吗？**  
+A: 虽然没有明确限制，但大型演示文稿的性能可能会下降。如有需要，可以通过处理较小的片段进行优化。
+
+**我如何为改进 Aspose.Slides 做出贡献？**  
+A: 加入 [Aspose 论坛](https://forum.aspose.com/c/slides/11) 讨论功能或报告错误。

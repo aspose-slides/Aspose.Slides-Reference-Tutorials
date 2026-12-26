@@ -104,16 +104,22 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat untuk menangani presentasi
 - Bereksperimenlah dengan fitur-fitur tambahan seperti transisi slide atau animasi sambil tetap mengendalikan penggunaan sumber daya.
 - Pertimbangkan untuk mengintegrasikan solusi ini dalam aplikasi yang lebih besar yang memerlukan pemrosesan dokumen yang efisien.
 ## Bagian FAQ
-**Q1. Bagaimana Aspose.Slides for .NET menangani file besar secara berbeda dari pustaka lainnya?**
+
+**Q1. Bagaimana Aspose.Slides for .NET menangani file besar secara berbeda dari pustaka lainnya?**  
 A1. Aspose.Slides menggunakan `BlobManagementOptions` Dan `LoadOptions` untuk mengendalikan penggunaan memori dengan menjaga presentasi terkunci tanpa memuatnya sepenuhnya ke dalam memori.
-**Q2. Dapatkah saya menggunakan solusi ini dengan sistem penyimpanan berbasis cloud?**
+
+**Q2. Dapatkah saya menggunakan solusi ini dengan sistem penyimpanan berbasis cloud?**  
 A2. Ya, Anda dapat mengintegrasikan Aspose.Slides dalam aplikasi yang berinteraksi dengan solusi penyimpanan cloud seperti Azure Blob Storage atau AWS S3.
-**Q3. Apa saja masalah umum saat membuka presentasi berukuran besar?**
+
+**Q3. Apa saja masalah umum saat membuka presentasi berukuran besar?**  
 A3. Masalah umum termasuk penggunaan memori yang berlebihan dan kinerja yang lambat, yang dapat diatasi dengan mengonfigurasi `BlobManagementOptions`.
-**Q4. Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**
+
+**Q4. Bagaimana cara mendapatkan lisensi sementara untuk Aspose.Slides?**  
 A4. Anda dapat meminta lisensi sementara dari situs web resmi Aspose untuk mengakses fitur lengkap tanpa batasan.
-**Q5. Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Slides?**
+
+**Q5. Apakah ada dukungan yang tersedia jika saya mengalami masalah dengan Aspose.Slides?**  
 A5. Ya, Anda dapat memperoleh dukungan melalui forum komunitas Aspose atau menghubungi layanan pelanggan mereka untuk mendapatkan bantuan.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilisan Aspose Slides](https://releases.aspose.com/slides/net/)

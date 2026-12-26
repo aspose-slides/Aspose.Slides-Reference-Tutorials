@@ -107,16 +107,22 @@ Seguindo este guia, você aprendeu a definir o tamanho dos slides com a opção 
 ### Próximos passos
 Explore outros recursos do Aspose.Slides, como adicionar animações ou converter apresentações para diferentes formatos. Implemente essas soluções no seu próximo projeto!
 ## Seção de perguntas frequentes
-**P1: E se o tamanho do slide ainda parecer distorcido após aplicar o Ajuste de Escala?**
-R1: Certifique-se de usar o tipo de escala e as dimensões corretas. Verifique novamente o código para ver se há erros de digitação.
-**P2: Posso definir tamanhos diferentes para cada slide individualmente?**
-R2: Sim, iterando sobre cada slide e definindo seu tamanho independentemente dentro de um loop.
-**T3: Como posso lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**
-A3: Processe slides em lotes e descarte objetos que não são mais necessários para otimizar o uso da memória.
-**P4: Existe uma maneira de visualizar as alterações antes de salvar a apresentação?**
-A4: Use os recursos de renderização do Aspose para gerar imagens ou miniaturas para visualizações.
-**P5: Posso integrar esse recurso perfeitamente em aplicativos Java existentes?**
-R5: Sim, desde que você tenha configurado corretamente seu projeto com o Aspose.Slides e suas dependências.
+
+**E se o tamanho do slide ainda parecer distorcido após aplicar o Ajuste de Escala?**  
+Certifique-se de usar o tipo de escala e as dimensões corretas. Verifique novamente o código para ver se há erros de digitação.
+
+**Posso definir tamanhos diferentes para cada slide individualmente?**  
+Sim, iterando sobre cada slide e definindo seu tamanho independentemente dentro de um loop.
+
+**Como posso lidar com apresentações grandes de forma eficiente com o Aspose.Slides?**  
+Processe slides em lotes e descarte objetos que não são mais necessários para otimizar o uso da memória.
+
+**Existe uma maneira de visualizar as alterações antes de salvar a apresentação?**  
+Use os recursos de renderização do Aspose para gerar imagens ou miniaturas para visualizações.
+
+**Posso integrar esse recurso perfeitamente em aplicativos Java existentes?**  
+Sim, desde que você tenha configurado corretamente seu projeto com o Aspose.Slides e suas dependências.
+
 ## Recursos
 - **Documentação**: Explore guias abrangentes em [Documentação Aspose](https://reference.aspose.com/slides/java/).
 - **Download**: Obtenha o último lançamento de [Lançamentos Aspose](https://releases.aspose.com/slides/java/).

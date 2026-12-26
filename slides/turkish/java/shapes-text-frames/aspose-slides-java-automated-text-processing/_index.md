@@ -102,16 +102,22 @@ Aspose.Slides ile Java bellek yönetimi için en iyi uygulamaları takip ederek 
 Bu eğitimde, sunumları yüklemek ve metin bölümlerini programatik olarak işlemek için Aspose.Slides for Java'yı nasıl kuracağınızı ve kullanacağınızı öğrendiniz. Tekrarlayan görevleri otomatikleştirerek üretkenliğinizi önemli ölçüde artırabilirsiniz.
 Daha ileri gitmeye hazır mısınız? Belgelere dalarak ve farklı işlevler deneyerek Aspose.Slides'ın daha fazla özelliğini keşfedin!
 ## SSS Bölümü
-**S: Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**
-A: Kurulum bölümünde sağlanan bağımlılık kod parçacığını bilgisayarınıza ekleyin. `pom.xml`.
-**S: Tüm slayt türlerinden metin işleyebilir miyim?**
-C: Evet, farklı slayt içeriklerini ele almak için uygun denetimleri ve yöntemleri kullanın.
-**S: NotesSlide nedir?**
-A: Ana slayt için sunum yapan kişinin notlarını içeren özel bir slayt türü.
-**S: Sunumların işlenmesindeki hataları nasıl giderebilirim?**
-A: Dosya yollarını doğrulayın, kütüphanenin doğru şekilde kurulduğundan emin olun ve slayt yapılarını kontrol edin.
-**S: Büyük sunumların işlenmesine yönelik performans iyileştirmeleri var mı?**
-C: Evet, belleği etkin bir şekilde yönetin ve JVM ayarlarını gerektiği gibi düzenleyin.
+
+**S: Maven kullanarak Java için Aspose.Slides'ı nasıl yüklerim?**  
+Kurulum bölümünde sağlanan bağımlılık kod parçacığını bilgisayarınıza ekleyin. `pom.xml`.
+
+**S: Tüm slayt türlerinden metin işleyebilir miyim?**  
+Evet, farklı slayt içeriklerini ele almak için uygun denetimleri ve yöntemleri kullanın.
+
+**S: NotesSlide nedir?**  
+Ana slayt için sunum yapan kişinin notlarını içeren özel bir slayt türü.
+
+**S: Sunumların işlenmesindeki hataları nasıl giderebilirim?**  
+Dosya yollarını doğrulayın, kütüphanenin doğru şekilde kurulduğundan emin olun ve slayt yapılarını kontrol edin.
+
+**S: Büyük sunumların işlenmesine yönelik performans iyileştirmeleri var mı?**  
+Evet, belleği etkin bir şekilde yönetin ve JVM ayarlarını gerektiği gibi düzenleyin.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Java Referansı](https://reference.aspose.com/slides/java/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/slides/java/)

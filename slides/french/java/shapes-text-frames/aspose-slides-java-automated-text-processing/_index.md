@@ -102,16 +102,22 @@ Suivez ces bonnes pratiques pour la gestion de la mémoire Java avec Aspose.Slid
 Dans ce tutoriel, vous avez appris à configurer et utiliser Aspose.Slides pour Java afin de charger des présentations et de traiter des portions de texte par programmation. En automatisant les tâches répétitives, vous pouvez considérablement améliorer votre productivité.
 Prêt à aller plus loin ? Explorez les autres fonctionnalités d'Aspose.Slides en consultant la documentation et en expérimentant différentes fonctionnalités !
 ## Section FAQ
-**Q : Comment installer Aspose.Slides pour Java à l’aide de Maven ?**
-A : Ajoutez l’extrait de dépendance fourni dans la section de configuration à votre `pom.xml`.
-**Q : Puis-je traiter le texte de tous les types de diapositives ?**
-R : Oui, utilisez les vérifications et méthodes appropriées pour gérer différents contenus de diapositives.
-**Q : Qu'est-ce qu'un NotesSlide ?**
-A : Un type spécial de diapositive contenant des notes du présentateur pour une diapositive principale.
-**Q : Comment puis-je résoudre les erreurs lors du traitement des présentations ?**
-A : Vérifiez les chemins d’accès aux fichiers, assurez-vous que la bibliothèque est correctement configurée et vérifiez les structures des diapositives.
-**Q : Existe-t-il des optimisations de performances pour la gestion de présentations volumineuses ?**
-R : Oui, gérez efficacement la mémoire et ajustez les paramètres JVM selon vos besoins.
+
+**Q: Comment installer Aspose.Slides pour Java à l’aide de Maven ?**  
+Ajoutez l’extrait de dépendance fourni dans la section de configuration à votre `pom.xml`.
+
+**Q: Puis-je traiter le texte de tous les types de diapositives ?**  
+Oui, utilisez les vérifications et méthodes appropriées pour gérer différents contenus de diapositives.
+
+**Q: Qu'est-ce qu'un NotesSlide ?**  
+Un type spécial de diapositive contenant des notes du présentateur pour une diapositive principale.
+
+**Q: Comment puis-je résoudre les erreurs lors du traitement des présentations ?**  
+Vérifiez les chemins d’accès aux fichiers, assurez-vous que la bibliothèque est correctement configurée et vérifiez les structures des diapositives.
+
+**Q: Existe-t-il des optimisations de performances pour la gestion de présentations volumineuses ?**  
+Oui, gérez efficacement la mémoire et ajustez les paramètres JVM selon vos besoins.
+
 ## Ressources
 - **Documentation**: [Référence Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/slides/java/)

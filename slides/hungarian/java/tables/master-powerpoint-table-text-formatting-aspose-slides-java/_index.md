@@ -140,13 +140,18 @@ Ezen funkciók kihasználásával automatizálhat különféle prezentációs fe
 Most már elsajátítottad a PowerPoint-táblázatokban található szöveg formázását az Aspose.Slides for Java segítségével. Ezen feladatok automatizálásával jelentősen növelheted a termelékenységedet és a prezentációd minőségét. Fedezd fel az Aspose.Slides további funkcióit is, hogy még hatékonyabb lehetőségeket használhass.
 A következő lépések magukban foglalhatják a különböző szövegformátumokkal való kísérletezést, vagy ennek a funkciónak az integrálását egy nagyobb alkalmazás-munkafolyamatba.
 ## GYIK szekció
-**1. kérdés: Melyik az Aspose.Slides által támogatott minimális Java verzió?**
-V1: Az optimális teljesítményhez és kompatibilitáshoz JDK 16 vagy újabb verzió szükséges.
-**2. kérdés: Formázhatok egyszerre több oszlopot?**
-A2: Igen, ismételje meg újra `someTable.getColumns()` hogy minden oszlopra külön-külön formázást alkalmazzon.
-**3. kérdés: Hogyan kezeljem a kivételeket a prezentáció betöltése során?**
-A3: Használjon try-catch blokkokat IOExceptions vagy adott Aspose.Slides kivételek kezelésére.
-**4. kérdés: Vannak-e korlátok a feldolgozható diák vagy táblázatok számára vonatkozóan?**
+
+**1. kérdés: Melyik az Aspose.Slides által támogatott minimális Java verzió?**  
+Az optimális teljesítményhez és kompatibilitáshoz JDK 16 vagy újabb verzió szükséges.
+
+**2. kérdés: Formázhatok egyszerre több oszlopot?**  
+Igen, ismételje meg újra `someTable.getColumns()` hogy minden oszlopra külön-külön formázást alkalmazzon.
+
+**3. kérdés: Hogyan kezeljem a kivételeket a prezentáció betöltése során?**  
+Használjon try-catch blokkokat IOExceptions vagy adott Aspose.Slides kivételek kezelésére.
+
+**4. kérdés: Vannak-e korlátok a feldolgozható diák vagy táblázatok számára vonatkozóan?**  
 4. válasz: Bár nincs kifejezetten korlátozva, a teljesítmény nagyon nagyméretű prezentációk esetén romolhat. Szükség esetén kisebb szegmensek feldolgozásával optimalizálható.
-**5. kérdés: Hogyan járulhatok hozzá az Aspose.Slides fejlesztéséhez?**
-A5: Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/slides/11) funkciók megbeszélésére vagy hibák bejelentésére.
+
+**5. kérdés: Hogyan járulhatok hozzá az Aspose.Slides fejlesztéséhez?**  
+Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/slides/11) funkciók megbeszélésére vagy hibák bejelentésére.

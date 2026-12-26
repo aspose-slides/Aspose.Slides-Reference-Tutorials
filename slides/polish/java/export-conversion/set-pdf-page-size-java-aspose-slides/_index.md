@@ -90,12 +90,16 @@ Podczas pracy nad dużymi prezentacjami należy wziąć pod uwagę poniższe wsk
 W tym samouczku dowiedziałeś się, jak ustawić rozmiar strony pliku PDF eksportowanego z prezentacji za pomocą Aspose.Slides dla Java. Ta funkcjonalność jest nieoceniona, jeśli chodzi o zapewnienie, że Twoje prezentacje spełniają określone wymagania dotyczące formatowania w różnych kontekstach. Aby lepiej poznać to, co Aspose.Slides może zaoferować, rozważ zanurzenie się w jego kompleksowym [dokumentacja](https://reference.aspose.com/slides/java/).
 Gotowy, aby to wypróbować? Wejdź na stronę Aspose i rozpocznij bezpłatny okres próbny już dziś!
 ## Sekcja FAQ
-**P1: Czy mogę eksportować prezentacje do formatów innych niż PDF za pomocą Aspose.Slides dla Java?**
+
+**P1: Czy mogę eksportować prezentacje do formatów innych niż PDF za pomocą Aspose.Slides dla Java?**  
 A1: Tak, Aspose.Slides obsługuje eksportowanie do wielu formatów, takich jak obrazy, pliki PowerPoint i inne.
-**P2: Jak radzić sobie z dużymi prezentacjami, nie napotykając problemów z pamięcią?**
+
+**P2: Jak radzić sobie z dużymi prezentacjami, nie napotykając problemów z pamięcią?**  
 A2: Zoptymalizuj swoje środowisko, dostosowując ustawienia JVM i zarządzając rozdzielczością w `PdfOptions`.
-**P3: Jakie są najlepsze praktyki korzystania z Aspose.Slides for Java w środowiskach produkcyjnych?**
+
+**P3: Jakie są najlepsze praktyki korzystania z Aspose.Slides for Java w środowiskach produkcyjnych?**  
 A3: Regularnie aktualizuj program do najnowszej wersji, prawidłowo zarządzaj licencjami i monitoruj wskaźniki wydajności.
+
 ## Zasoby
 - [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Pobierz Aspose.Slides](https://releases.aspose.com/slides/java/)

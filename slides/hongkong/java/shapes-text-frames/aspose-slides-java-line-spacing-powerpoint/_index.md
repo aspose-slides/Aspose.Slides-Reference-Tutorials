@@ -122,16 +122,22 @@ presentation.save("YOUR_OUTPUT_DIRECTORY/LineSpacing_out.pptx", SaveFormat.Pptx)
 ### 號召性用語
 嘗試在您的下一個專案中實施這些技術並體驗它帶來的不同！
 ## 常見問題部分
-**問題1：什麼是 Aspose.Slides for Java？**
-A1：它是一個綜合庫，允許 Java 開發人員以程式設計方式建立、操作和轉換 PowerPoint 簡報。
-**問題 2：如何在簡報中處理不同的文字框架形狀？**
-A2：在存取形狀之前檢查其類型 `TextFrame` 以避免錯誤。使用 `if (shape instanceof AutoShape)` 進行驗證。
-**Q3：我可以一次調整多段的行距嗎？**
-A3：是的，循環遍歷文字方塊中的所有段落並根據需要應用相同的格式調整。
-**Q4：調整行距時常見問題有哪些？**
-A4：常見問題包括形狀類型不正確或檔案路徑配置錯誤。確保正確的導入和路徑配置以避免這些錯誤。
-**問題5：如何解決使用 Aspose.Slides for Java 時的效能問題？**
-A5：監控記憶體使用情況，優化一次載入的投影片數量，並確保您在相容的 JDK 版本上運行。
+
+**什麼是 Aspose.Slides for Java？**  
+A: 它是一個綜合庫，允許 Java 開發人員以程式設計方式建立、操作和轉換 PowerPoint 簡報。
+
+**如何在簡報中處理不同的文字框架形狀？**  
+A: 在存取形狀之前檢查其類型 `TextFrame` 以避免錯誤。使用 `if (shape instanceof AutoShape)` 進行驗證。
+
+**我可以一次調整多段的行距嗎？**  
+A: 是的，循環遍歷文字方塊中的所有段落並根據需要應用相同的格式調整。
+
+**調整行距時常見問題有哪些？**  
+A: 常見問題包括形狀類型不正確或檔案路徑配置錯誤。確保正確的導入和路徑配置以避免這些錯誤。
+
+**如何解決使用 Aspose.Slides for Java 時的效能問題？**  
+A: 監控記憶體使用情況，優化一次載入的投影片數量，並確保您在相容的 JDK 版本上運行。
+
 ## 資源
 - **文件**：查看詳細指南和 API 參考 [Aspose.Slides文檔](https://reference。aspose.com/slides/java/).
 - **下載**：從取得最新的庫版本 [Aspose.Slides 發布](https://releases。aspose.com/slides/java/).

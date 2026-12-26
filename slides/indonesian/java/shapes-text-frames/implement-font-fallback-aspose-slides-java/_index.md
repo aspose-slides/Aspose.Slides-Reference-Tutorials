@@ -97,16 +97,22 @@ Saat bekerja dengan Aspose.Slides, pertimbangkan hal berikut untuk kinerja optim
 ## Kesimpulan
 Anda telah mempelajari cara menetapkan aturan fallback font kustom menggunakan Aspose.Slides untuk Java, yang meningkatkan konsistensi dan kualitas presentasi Anda, terutama dalam konteks multibahasa. Untuk lebih mengeksplorasi Aspose.Slides, pertimbangkan untuk mempelajari fitur tambahan seperti manipulasi slide atau integrasi bagan. Bereksperimenlah dengan berbagai pengaturan untuk melihat pengaruhnya pada tampilan presentasi Anda.
 ## Bagian FAQ
-**Q1: Bagaimana jika font cadangan tidak tersedia di sistem saya?**
+
+**Q1: Bagaimana jika font cadangan tidak tersedia di sistem saya?**  
 A1: Pastikan font yang ditentukan telah terinstal. Atau, pilih pengganti yang lebih umum tersedia.
-**Q2: Bagaimana cara memperbarui Aspose.Slides ke versi yang lebih baru?**
+
+**Q2: Bagaimana cara memperbarui Aspose.Slides ke versi yang lebih baru?**  
 A2: Ubah konfigurasi Maven atau Gradle Anda untuk menunjuk ke versi terbaru dari [Situs resmi Aspose](https://releases.aspose.com/slides/java/).
-**Q3: Dapatkah saya menggunakan ini dengan pustaka Java lainnya?**
+
+**Q3: Dapatkah saya menggunakan ini dengan pustaka Java lainnya?**  
 A3: Ya, Aspose.Slides berfungsi dengan baik bersama framework Java lainnya. Pastikan kompatibilitas dengan meninjau dokumentasi pustaka.
-**Q4: Apakah ada batasan pada aturan fallback font?**
+
+**Q4: Apakah ada batasan pada aturan fallback font?**  
 A4: Aturan penggantian font dibatasi oleh font yang terinstal di sistem Anda dan dukungan Unicode-nya.
-**Q5: Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**
+
+**Q5: Bagaimana cara saya menangani perizinan untuk penggunaan komersial?**  
 A5: Untuk aplikasi komersial, beli lisensi dari [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan terperinci di [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Unduh**:Dapatkan versi terbaru dari [Rilis Aspose.Slides](https://releases.aspose.com/slides/java/).

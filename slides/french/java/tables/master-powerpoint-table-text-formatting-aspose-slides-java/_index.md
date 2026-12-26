@@ -140,13 +140,18 @@ En tirant parti de ces fonctionnalités, vous pouvez automatiser diverses tâche
 Vous maîtrisez désormais la mise en forme de texte dans les tableaux PowerPoint grâce à Aspose.Slides pour Java. En automatisant ces tâches, vous pouvez améliorer considérablement votre productivité et la qualité de vos présentations. Explorez les autres fonctionnalités d'Aspose.Slides pour accéder à des fonctionnalités encore plus puissantes.
 Les prochaines étapes pourraient inclure l’expérimentation de différents formats de texte ou l’intégration de cette fonctionnalité dans un flux de travail d’application plus vaste.
 ## Section FAQ
-**Q1 : Quelle est la version Java minimale prise en charge par Aspose.Slides ?**
-A1 : JDK 16 ou version ultérieure est requis pour des performances et une compatibilité optimales.
-**Q2 : Puis-je formater plusieurs colonnes à la fois ?**
-A2 : Oui, itérer sur `someTable.getColumns()` pour appliquer la mise en forme à chaque colonne individuellement.
-**Q3 : Comment gérer les exceptions lors du chargement d’une présentation ?**
-A3 : Utilisez des blocs try-catch pour gérer les IOExceptions ou des exceptions Aspose.Slides spécifiques.
-**Q4 : Existe-t-il des limites quant au nombre de diapositives ou de tableaux pouvant être traités ?**
-A4 : Bien que cela ne soit pas explicitement limité, les performances peuvent se dégrader avec des présentations très volumineuses. Optimisez en traitant des segments plus petits si nécessaire.
-**Q5 : Comment puis-je contribuer à l’amélioration d’Aspose.Slides ?**
-A5 : Rejoignez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour discuter des fonctionnalités ou signaler des bugs.
+
+**Q1: Quelle est la version Java minimale prise en charge par Aspose.Slides ?**  
+A1: JDK 16 ou version ultérieure est requis pour des performances et une compatibilité optimales.
+
+**Q2: Puis-je formater plusieurs colonnes à la fois ?**  
+A2: Oui, itérer sur `someTable.getColumns()` pour appliquer la mise en forme à chaque colonne individuellement.
+
+**Q3: Comment gérer les exceptions lors du chargement d’une présentation ?**  
+A3: Utilisez des blocs try-catch pour gérer les IOExceptions ou des exceptions Aspose.Slides spécifiques.
+
+**Q4: Existe-t-il des limites quant au nombre de diapositives ou de tableaux pouvant être traités ?**  
+A4: Bien que cela ne soit pas explicitement limité, les performances peuvent se dégrader avec des présentations très volumineuses. Optimisez en traitant des segments plus petits si nécessaire.
+
+**Q5: Comment puis-je contribuer à l’amélioration d’Aspose.Slides ?**  
+A5: Rejoignez le [Forum Aspose](https://forum.aspose.com/c/slides/11) pour discuter des fonctionnalités ou signaler des bugs.

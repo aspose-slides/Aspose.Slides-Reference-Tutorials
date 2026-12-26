@@ -104,16 +104,22 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các côn
 - Thử nghiệm các tính năng bổ sung như chuyển tiếp slide hoặc hoạt ảnh trong khi vẫn kiểm soát được mức sử dụng tài nguyên.
 - Hãy cân nhắc tích hợp giải pháp này vào các ứng dụng lớn hơn đòi hỏi xử lý tài liệu hiệu quả.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1. Aspose.Slides for .NET xử lý các tệp lớn khác với các thư viện khác như thế nào?**
+
+**Câu hỏi 1. Aspose.Slides for .NET xử lý các tệp lớn khác với các thư viện khác như thế nào?**  
 A1. Aspose.Slides sử dụng `BlobManagementOptions` Và `LoadOptions` để kiểm soát việc sử dụng bộ nhớ bằng cách khóa các bài thuyết trình mà không tải toàn bộ chúng vào bộ nhớ.
-**Câu hỏi 2. Tôi có thể sử dụng giải pháp này với hệ thống lưu trữ đám mây không?**
+
+**Câu hỏi 2. Tôi có thể sử dụng giải pháp này với hệ thống lưu trữ đám mây không?**  
 A2. Có, bạn có thể tích hợp Aspose.Slides trong các ứng dụng tương tác với các giải pháp lưu trữ đám mây như Azure Blob Storage hoặc AWS S3.
-**Câu hỏi 3. Một số vấn đề thường gặp khi mở bài thuyết trình lớn là gì?**
+
+**Câu hỏi 3. Một số vấn đề thường gặp khi mở bài thuyết trình lớn là gì?**  
 A3. Các vấn đề phổ biến bao gồm sử dụng bộ nhớ quá mức và hiệu suất chậm, có thể được giảm thiểu bằng cách cấu hình `BlobManagementOptions`.
-**Câu hỏi 4. Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**
+
+**Câu hỏi 4. Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Slides?**  
 A4. Bạn có thể yêu cầu cấp giấy phép tạm thời từ trang web chính thức của Aspose để truy cập đầy đủ tính năng mà không bị hạn chế.
-**Câu hỏi 5. Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Slides không?**
+
+**Câu hỏi 5. Tôi có được hỗ trợ nếu gặp sự cố với Aspose.Slides không?**  
 A5. Có, bạn có thể tìm thấy sự hỗ trợ thông qua diễn đàn cộng đồng của Aspose hoặc liên hệ với bộ phận dịch vụ khách hàng của họ để được trợ giúp.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Bản phát hành Aspose Slides](https://releases.aspose.com/slides/net/)

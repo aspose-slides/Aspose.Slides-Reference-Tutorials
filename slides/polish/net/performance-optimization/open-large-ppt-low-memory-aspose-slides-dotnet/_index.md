@@ -104,16 +104,22 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia do obsługi bard
 - Eksperymentuj z dodatkowymi funkcjami, takimi jak przejścia slajdów i animacje, jednocześnie kontrolując wykorzystanie zasobów.
 - Warto rozważyć integrację tego rozwiązania w ramach większych aplikacji wymagających wydajnego przetwarzania dokumentów.
 ## Sekcja FAQ
-**P1. Czym Aspose.Slides dla .NET różni się od innych bibliotek w kwestii obsługi dużych plików?**
+
+**P1. Czym Aspose.Slides dla .NET różni się od innych bibliotek w kwestii obsługi dużych plików?**  
 A1. Aspose.Slides używa `BlobManagementOptions` I `LoadOptions` kontrolować użycie pamięci, blokując prezentacje bez konieczności ich całkowitego ładowania do pamięci.
-**P2. Czy mogę używać tego rozwiązania z systemami pamięci masowej w chmurze?**
+
+**P2. Czy mogę używać tego rozwiązania z systemami pamięci masowej w chmurze?**  
 A2. Tak, możesz zintegrować Aspose.Slides z aplikacjami, które współpracują z rozwiązaniami do przechowywania danych w chmurze, takimi jak Azure Blob Storage lub AWS S3.
-**P3. Jakie są najczęstsze problemy występujące przy otwieraniu dużych prezentacji?**
+
+**P3. Jakie są najczęstsze problemy występujące przy otwieraniu dużych prezentacji?**  
 A3. Do typowych problemów należą nadmierne wykorzystanie pamięci i wolne działanie, które można złagodzić, konfigurując `BlobManagementOptions`.
-**P4. Jak uzyskać tymczasową licencję na Aspose.Slides?**
+
+**P4. Jak uzyskać tymczasową licencję na Aspose.Slides?**  
 A4. Możesz poprosić o tymczasową licencję na oficjalnej stronie Aspose, aby uzyskać dostęp do pełnych funkcji bez ograniczeń.
-**P5. Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Slides?**
+
+**P5. Czy istnieje pomoc techniczna, jeśli napotkam problemy z Aspose.Slides?**  
 A5. Tak, możesz znaleźć wsparcie na forach społeczności Aspose lub skontaktować się z ich obsługą klienta, aby uzyskać pomoc.
+
 ## Zasoby
 - **Dokumentacja**: [Aspose Slides .NET Referencje](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Wydania slajdów Aspose](https://releases.aspose.com/slides/net/)

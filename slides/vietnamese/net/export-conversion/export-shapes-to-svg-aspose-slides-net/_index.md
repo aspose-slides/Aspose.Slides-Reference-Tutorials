@@ -139,16 +139,21 @@ Bây giờ bạn đã biết cách xuất hình dạng từ slide PowerPoint san
 Triển khai giải pháp này vào dự án của bạn ngay hôm nay để cải thiện cách xử lý nội dung đồ họa!
 
 ## Phần Câu hỏi thường gặp
-**1. Tôi có thể xuất nhiều hình dạng cùng một lúc không?**
-   - Vâng, lặp lại `slide.Shapes` bộ sưu tập để xuất từng hình dạng riêng lẻ.
-**2. Phải làm sao nếu tệp SVG của tôi không hiển thị đúng?**
-   - Xác minh rằng mã SVG đã xuất là hợp lệ và tương thích với ứng dụng xem của bạn.
-**3. Aspose.Slides có phù hợp để sử dụng cho mục đích thương mại không?**
-   - Chắc chắn rồi! Giấy phép đã mua cho phép triển khai thương mại đầy đủ.
-**4. Làm thế nào tôi có thể tối ưu hóa hiệu suất khi xử lý các bài thuyết trình lớn?**
-   - Quản lý bộ nhớ hiệu quả và phân bổ tài nguyên là chìa khóa; sử dụng `using` tuyên bố một cách hiệu quả.
-**5. Tôi có thể xuất sang các định dạng khác ngoài SVG không?**
-   - Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh và tài liệu để xuất nội dung.
+
+**1. Tôi có thể xuất nhiều hình dạng cùng một lúc không?**  
+Vâng, lặp lại `slide.Shapes` bộ sưu tập để xuất từng hình dạng riêng lẻ.
+
+**2. Phải làm sao nếu tệp SVG của tôi không hiển thị đúng?**  
+Xác minh rằng mã SVG đã xuất là hợp lệ và tương thích với ứng dụng xem của bạn.
+
+**3. Aspose.Slides có phù hợp để sử dụng cho mục đích thương mại không?**  
+Chắc chắn rồi! Giấy phép đã mua cho phép triển khai thương mại đầy đủ.
+
+**4. Làm thế nào tôi có thể tối ưu hóa hiệu suất khi xử lý các bài thuyết trình lớn?**  
+Quản lý bộ nhớ hiệu quả và phân bổ tài nguyên là chìa khóa; sử dụng `using` tuyên bố một cách hiệu quả.
+
+**5. Tôi có thể xuất sang các định dạng khác ngoài SVG không?**  
+Có, Aspose.Slides hỗ trợ nhiều định dạng hình ảnh và tài liệu để xuất nội dung.
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/slides/net/).

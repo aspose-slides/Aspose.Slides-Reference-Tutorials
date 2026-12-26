@@ -95,16 +95,22 @@ pres.Save(outputDir + "/Output.html", SaveFormat.Html, opt);
 - 探索 Aspose.Slides 的其他功能以實現高級文件操作。
 準備好嘗試了嗎？立即開始轉換您的簡報！
 ## 常見問題部分
-**問題 1：我可以使用此方法轉換沒有註解的投影片嗎？**
+
+**我可以使用此方法轉換沒有註解的投影片嗎？**  
 是的，只需調整 `NotesPosition` 或省略註解配置 `HtmlOptions`。
-**問題 2：如何有效率地處理大型簡報？**
+
+**如何有效率地處理大型簡報？**  
 考慮將簡報分解成更小的部分並按順序處理它們。
-**Q3：轉換過程中常見的錯誤有哪些？**
+
+**轉換過程中常見的錯誤有哪些？**  
 常見問題包括檔案路徑不正確和權限不足。確保您的設定正確以避免這些問題。
-**Q4：是否可以進一步客製化 HTML 輸出？**
+
+**是否可以進一步客製化 HTML 輸出？**  
 是的，Aspose.Slides 為生成的 HTML 提供了廣泛的自訂選項。
-**Q5：如何了解有關 Aspose.Slides 功能的更多資訊？**
+
+**如何了解有關 Aspose.Slides 功能的更多資訊？**  
 參觀他們的 [文件](https://reference.aspose.com/slides/net/) 以獲得全面的指南和 API 參考。
+
 ## 資源
 - **文件**： [Aspose.Slides .NET 文檔](https://reference.aspose.com/slides/net/)
 - **下載**： [最新發布](https://releases.aspose.com/slides/net/)

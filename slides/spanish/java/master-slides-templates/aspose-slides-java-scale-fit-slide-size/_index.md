@@ -107,16 +107,22 @@ Siguiendo esta guía, aprendió a ajustar el tamaño de las diapositivas con la 
 ### Próximos pasos
 Explora otras funciones de Aspose.Slides, como añadir animaciones o convertir presentaciones a diferentes formatos. ¡Implementa estas soluciones en tu próximo proyecto!
 ## Sección de preguntas frecuentes
-**P1: ¿Qué pasa si el tamaño de la diapositiva todavía aparece distorsionado después de aplicar Ajuste de escala?**
+
+**P1: ¿Qué pasa si el tamaño de la diapositiva todavía aparece distorsionado después de aplicar Ajuste de escala?**  
 A1: Asegúrate de usar la escala y las dimensiones correctas. Revisa el código para detectar posibles errores tipográficos.
-**P2: ¿Puedo configurar diferentes tamaños para cada diapositiva individualmente?**
+
+**P2: ¿Puedo configurar diferentes tamaños para cada diapositiva individualmente?**  
 A2: Sí, iterando sobre cada diapositiva y estableciendo su tamaño independientemente dentro de un bucle.
-**P3: ¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**
+
+**P3: ¿Cómo puedo manejar presentaciones grandes de manera eficiente con Aspose.Slides?**  
 A3: Procesar diapositivas en lotes y desechar los objetos que ya no se necesitan para optimizar el uso de la memoria.
-**P4: ¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar la presentación?**
+
+**P4: ¿Hay alguna forma de obtener una vista previa de los cambios antes de guardar la presentación?**  
 A4: Utilice las capacidades de renderizado de Aspose para generar imágenes o miniaturas para vistas previas.
-**P5: ¿Puedo integrar esta función en aplicaciones Java existentes sin problemas?**
+
+**P5: ¿Puedo integrar esta función en aplicaciones Java existentes sin problemas?**  
 A5: Sí, siempre que haya configurado correctamente su proyecto con Aspose.Slides y sus dependencias.
+
 ## Recursos
 - **Documentación**:Explora guías completas en [Documentación de Aspose](https://reference.aspose.com/slides/java/).
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/slides/java/).

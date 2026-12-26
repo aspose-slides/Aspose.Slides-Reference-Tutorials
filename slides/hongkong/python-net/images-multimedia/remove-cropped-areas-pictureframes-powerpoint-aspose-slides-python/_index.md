@@ -89,16 +89,22 @@ pres.save(out_file_path, slides.export.SaveFormat.PPTX)
 ## 結論
 現在，您已經掌握如何使用 Aspose.Slides for Python 從 PowerPoint 中的 PictureFrames 中刪除裁切區域。探索該程式庫的附加功能並將此功能整合到更大的專案中。今天就嘗試實施這個解決方案吧！
 ## 常見問題部分
-**Q1：如果我的形狀不是 PictureFrame 怎麼辦？**
-A1：確保在呼叫之前正確識別形狀為 PictureFrames `delete_picture_cropped_areas`。
-**問題 2：如何在 PowerPoint 中處理不同的影像格式？**
-A2：Aspose.Slides支援各種影像格式；查閱文件以了解支援的類型和轉換方法。
-**問題 3：我可以對多張投影片自動執行此程序嗎？**
-A3：是的，循環遍歷每張投影片上的所有形狀，以根據需要套用裁切刪除。
-**Q4：與原生 PowerPoint 功能相比，使用 Aspose.Slides 有哪些好處？**
-A4：Aspose.Slides 提供了超越 PowerPoint 原生選項的廣泛的自動化和客製化程式功能。
-**問題 5：如何解決腳本中的錯誤？**
-A5：使用 Python 的偵錯工具並參考 Aspose 文件來有效解決錯誤訊息。
+
+**如果我的形狀不是 PictureFrame 怎麼辦？**  
+A: 確保在呼叫之前正確識別形狀為 PictureFrames `delete_picture_cropped_areas`。
+
+**如何在 PowerPoint 中處理不同的影像格式？**  
+A: Aspose.Slides支援各種影像格式；查閱文件以了解支援的類型和轉換方法。
+
+**我可以對多張投影片自動執行此程序嗎？**  
+A: 是的，循環遍歷每張投影片上的所有形狀，以根據需要套用裁切刪除。
+
+**與原生 PowerPoint 功能相比，使用 Aspose.Slides 有哪些好處？**  
+A: Aspose.Slides 提供了超越 PowerPoint 原生選項的廣泛的自動化和客製化程式功能。
+
+**如何解決腳本中的錯誤？**  
+A: 使用 Python 的偵錯工具並參考 Aspose 文件來有效解決錯誤訊息。
+
 ## 資源
 - [文件](https://reference.aspose.com/slides/python-net/)
 - [下載庫](https://releases.aspose.com/slides/python-net/)

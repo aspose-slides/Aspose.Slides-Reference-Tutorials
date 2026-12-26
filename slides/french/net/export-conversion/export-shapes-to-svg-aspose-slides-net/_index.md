@@ -139,16 +139,21 @@ Vous savez désormais comment exporter des formes de diapositives PowerPoint au 
 Implémentez cette solution dans vos projets dès aujourd’hui pour améliorer votre gestion du contenu graphique !
 
 ## Section FAQ
-**1. Puis-je exporter plusieurs formes à la fois ?**
-   - Oui, itérer sur le `slide.Shapes` collection pour exporter chaque forme individuellement.
-**2. Que faire si mon fichier SVG ne s'affiche pas correctement ?**
-   - Vérifiez que le code SVG exporté est valide et compatible avec votre application de visualisation.
-**3. Aspose.Slides est-il adapté à un usage commercial ?**
-   - Absolument ! Une licence achetée permet un déploiement commercial complet.
-**4. Comment puis-je optimiser les performances lors de présentations volumineuses ?**
-   - Une gestion efficace de la mémoire et l'élimination des ressources sont essentielles ; utilisez les `using` déclaration efficace.
-**5. Puis-je exporter vers d'autres formats que SVG ?**
-   - Oui, Aspose.Slides prend en charge divers formats d'image et de document pour l'exportation de contenu.
+
+**1. Puis-je exporter plusieurs formes à la fois ?**  
+Oui, itérer sur le `slide.Shapes` collection pour exporter chaque forme individuellement.
+
+**2. Que faire si mon fichier SVG ne s'affiche pas correctement ?**  
+Vérifiez que le code SVG exporté est valide et compatible avec votre application de visualisation.
+
+**3. Aspose.Slides est-il adapté à un usage commercial ?**  
+Absolument ! Une licence achetée permet un déploiement commercial complet.
+
+**4. Comment puis-je optimiser les performances lors de présentations volumineuses ?**  
+Une gestion efficace de la mémoire et l'élimination des ressources sont essentielles ; utilisez les `using` déclaration efficace.
+
+**5. Puis-je exporter vers d'autres formats que SVG ?**  
+Oui, Aspose.Slides prend en charge divers formats d'image et de document pour l'exportation de contenu.
 
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose](https://reference.aspose.com/slides/net/).

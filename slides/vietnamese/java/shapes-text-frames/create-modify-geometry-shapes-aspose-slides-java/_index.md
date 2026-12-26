@@ -114,14 +114,19 @@ Việc thực hiện các biện pháp tốt nhất này sẽ giúp duy trì ho�
 Trong hướng dẫn này, bạn đã học cách tạo bài thuyết trình mới và thêm hoặc sửa đổi hình dạng hình học bằng Aspose.Slides for Java. Bằng cách thực hiện các bước nêu trên, bạn có thể nâng cao bài thuyết trình của mình theo chương trình với các thiết kế tinh vi.
 Để khám phá thêm khả năng của Aspose.Slides, hãy thử nghiệm với các loại hình dạng và cấu hình khác nhau. Nếu bạn có thắc mắc hoặc cần hỗ trợ thêm, hãy xem các tài nguyên được cung cấp bên dưới.
 ## Phần Câu hỏi thường gặp
-**1. Làm thế nào để thêm các hình dạng khác ngoài hình chữ nhật?**
+
+**1. Làm thế nào để thêm các hình dạng khác ngoài hình chữ nhật?**  
 Bạn có thể sử dụng nhiều loại `ShapeType` hằng số như `Ellipse`, `Triangle`v.v. để tạo ra các hình học khác nhau.
-**2. Phải làm sao nếu tệp thuyết trình của tôi không lưu đúng cách?**
+
+**2. Phải làm sao nếu tệp thuyết trình của tôi không lưu đúng cách?**  
 Đảm bảo bạn có quyền ghi vào thư mục đầu ra và kiểm tra xem có bất kỳ ngoại lệ nào trong quá trình lưu không.
-**3. Tôi có thể chỉnh sửa các slide hoặc hình dạng hiện có trong bài thuyết trình đã tải không?**
+
+**3. Tôi có thể chỉnh sửa các slide hoặc hình dạng hiện có trong bài thuyết trình đã tải không?**  
 Có, truy cập các slide thông qua mục lục và thao tác các thuộc tính của chúng tương tự như cách tạo slide mới.
-**4. Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**
+
+**4. Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả?**  
 Hãy cân nhắc xử lý các slide theo từng đợt và sử dụng các biện pháp tiết kiệm bộ nhớ như đã mô tả trong phần hiệu suất.
-**5. Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**
+
+**5. Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Slides cho Java ở đâu?**  
 Thăm nom [Tài liệu Aspose](https://reference.aspose.com/slides/java/) để có hướng dẫn toàn diện và mã mẫu.
 Chúng tôi hy vọng bạn thấy hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!

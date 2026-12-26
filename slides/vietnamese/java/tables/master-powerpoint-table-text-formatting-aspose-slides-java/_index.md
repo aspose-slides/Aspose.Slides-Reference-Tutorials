@@ -140,13 +140,18 @@ Tận dụng các tính năng này, bạn có thể tự động hóa nhiều t�
 Bây giờ bạn đã thành thạo định dạng văn bản trong các bảng PowerPoint bằng Aspose.Slides for Java. Bằng cách tự động hóa các tác vụ này, bạn có thể cải thiện đáng kể năng suất và chất lượng trình bày của mình. Tiếp tục khám phá các tính năng khác của Aspose.Slides để mở khóa các khả năng mạnh mẽ hơn nữa.
 Các bước tiếp theo có thể bao gồm thử nghiệm với các định dạng văn bản khác nhau hoặc tích hợp chức năng này vào quy trình làm việc của ứng dụng lớn hơn.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Phiên bản Java tối thiểu được Aspose.Slides hỗ trợ là bao nhiêu?**
-A1: Cần có JDK 16 trở lên để có hiệu suất và khả năng tương thích tối ưu.
-**Câu hỏi 2: Tôi có thể định dạng nhiều cột cùng một lúc không?**
-A2: Có, lặp lại `someTable.getColumns()` để áp dụng định dạng cho từng cột riêng lẻ.
-**Câu hỏi 3: Tôi xử lý các ngoại lệ trong quá trình tải bản trình bày như thế nào?**
-A3: Sử dụng các khối try-catch để quản lý IOException hoặc các ngoại lệ Aspose.Slides cụ thể.
-**Câu hỏi 4: Có giới hạn về số lượng slide hoặc bảng có thể xử lý không?**
-A4: Mặc dù không bị giới hạn rõ ràng, hiệu suất có thể giảm khi trình bày rất lớn. Tối ưu hóa bằng cách xử lý các phân đoạn nhỏ hơn nếu cần.
-**Câu hỏi 5: Làm thế nào tôi có thể góp phần cải thiện Aspose.Slides?**
-A5: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để thảo luận về các tính năng hoặc báo cáo lỗi.
+
+**Câu hỏi 1: Phiên bản Java tối thiểu được Aspose.Slides hỗ trợ là bao nhiêu?**  
+A: Cần có JDK 16 trở lên để có hiệu suất và khả năng tương thích tối ưu.
+
+**Câu hỏi 2: Tôi có thể định dạng nhiều cột cùng một lúc không?**  
+A: Có, lặp lại `someTable.getColumns()` để áp dụng định dạng cho từng cột riêng lẻ.
+
+**Câu hỏi 3: Tôi xử lý các ngoại lệ trong quá trình tải bản trình bày như thế nào?**  
+A: Sử dụng các khối try-catch để quản lý IOException hoặc các ngoại lệ Aspose.Slides cụ thể.
+
+**Câu hỏi 4: Có giới hạn về số lượng slide hoặc bảng có thể xử lý không?**  
+A: Mặc dù không bị giới hạn rõ ràng, hiệu suất có thể giảm khi trình bày rất lớn. Tối ưu hóa bằng cách xử lý các phân đoạn nhỏ hơn nếu cần.
+
+**Câu hỏi 5: Làm thế nào tôi có thể góp phần cải thiện Aspose.Slides?**  
+A: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) để thảo luận về các tính năng hoặc báo cáo lỗi.

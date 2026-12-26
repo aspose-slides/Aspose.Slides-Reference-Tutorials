@@ -115,16 +115,22 @@ Artık Aspose.Slides for Python kullanarak PowerPoint sunumlarını notlar ve yo
 - Çeşitli sunum stilleri için farklı düzen yapılandırmalarını deneyin.
 Bu çözümü bir sonraki projenizde uygulamayı neden denemiyorsunuz? Deneyimlerinizi paylaşın ve sohbete katılın [destek forumu](https://forum.aspose.com/c/slides/11).
 ## SSS Bölümü
-**1. Aspose.Slides kullanarak not içermeyen sunumları dönüştürebilir miyim?**
+
+**1. Aspose.Slides kullanarak not içermeyen sunumları dönüştürebilir miyim?**  
 Evet, sadece şunu atlayın: `notes_comments_layouting` yapılandırma.
-**2. "BOTTOM_TRUNCATED" ötesinde nota pozisyonlarını özelleştirmek mümkün müdür?**
+
+**2. "BOTTOM_TRUNCATED" ötesinde nota pozisyonlarını özelleştirmek mümkün müdür?**  
 Şu anda seçenekler sınırlıdır; daha fazla kontrol için HTML dönüştürme sonrasında manuel ayarlamalar yapmayı düşünün.
-**3. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
+
+**3. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
 Aspose.Slides'ın bellek yönetimi özelliklerini kullanın ve giriş dosyalarını optimize edin.
-**4. Bu özelliği mevcut Python uygulamalarına entegre edebilir miyim?**
+
+**4. Bu özelliği mevcut Python uygulamalarına entegre edebilir miyim?**  
 Kesinlikle! Kütüphane herhangi bir Python uygulama çerçevesi içerisinde çalışmak üzere tasarlanmıştır.
-**5. Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**
+
+**5. Aspose.Slides'ı çalıştırmak için sistem gereksinimleri nelerdir?**  
 Standart kütüphanelere sahip Python 3.6+; büyük dosyalar için yeterli belleğe sahip olduğunuzdan emin olun.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytlar Referansı](https://reference.aspose.com/slides/python-net/)
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/slides/python-net/)

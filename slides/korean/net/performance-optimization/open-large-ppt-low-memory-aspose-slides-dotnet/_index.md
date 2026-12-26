@@ -104,16 +104,22 @@ Aspose.Slides를 사용할 때 성능을 최적화하려면 다음이 필요합�
 - 리소스 사용량을 확인하면서 슬라이드 전환이나 애니메이션과 같은 추가 기능을 실험해 보세요.
 - 효율적인 문서 처리가 필요한 대규모 애플리케이션에 이 솔루션을 통합하는 것을 고려하세요.
 ## FAQ 섹션
-**Q1. Aspose.Slides for .NET은 다른 라이브러리와 어떻게 다르게 대용량 파일을 처리합니까?**
+
+**Q1. Aspose.Slides for .NET은 다른 라이브러리와 어떻게 다르게 대용량 파일을 처리합니까?**  
 A1. Aspose.Slides 사용 `BlobManagementOptions` 그리고 `LoadOptions` 프레젠테이션을 메모리에 전부 로드하지 않고 잠가두어 메모리 사용량을 제어합니다.
-**Q2. 이 솔루션을 클라우드 기반 스토리지 시스템과 함께 사용할 수 있나요?**
+
+**Q2. 이 솔루션을 클라우드 기반 스토리지 시스템과 함께 사용할 수 있나요?**  
 A2. 네, Azure Blob Storage나 AWS S3와 같은 클라우드 스토리지 솔루션과 상호 작용하는 애플리케이션에 Aspose.Slides를 통합할 수 있습니다.
-**Q3. 대용량 프레젠테이션을 열 때 흔히 발생하는 문제는 무엇인가요?**
+
+**Q3. 대용량 프레젠테이션을 열 때 흔히 발생하는 문제는 무엇인가요?**  
 A3. 일반적인 문제로는 과도한 메모리 사용 및 성능 저하가 있으며, 이는 구성을 통해 완화할 수 있습니다. `BlobManagementOptions`.
-**Q4. Aspose.Slides의 임시 라이선스는 어떻게 받을 수 있나요?**
+
+**Q4. Aspose.Slides의 임시 라이선스는 어떻게 받을 수 있나요?**  
 A4. Aspose 공식 웹사이트에서 임시 라이선스를 요청하시면 제한 없이 모든 기능을 이용하실 수 있습니다.
-**Q5. Aspose.Slides 사용 중 문제가 발생하면 지원을 받을 수 있나요?**
+
+**Q5. Aspose.Slides 사용 중 문제가 발생하면 지원을 받을 수 있나요?**  
 A5. 네, Aspose 커뮤니티 포럼을 통해 지원을 받으시거나 고객 서비스에 문의하실 수 있습니다.
+
 ## 자원
 - **선적 서류 비치**: [Aspose Slides .NET 참조](https://reference.aspose.com/slides/net/)
 - **다운로드**: [Aspose Slides 릴리스](https://releases.aspose.com/slides/net/)

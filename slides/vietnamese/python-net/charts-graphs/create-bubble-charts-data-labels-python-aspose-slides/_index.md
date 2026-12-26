@@ -118,13 +118,18 @@ Bây giờ bạn đã biết cách tạo biểu đồ bong bóng với nhãn d�
 - Khám phá thêm các tùy chọn tùy chỉnh trong [Tài liệu Aspose](https://reference.aspose.com/slides/python-net/).
 Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án của bạn và nâng cao khả năng trực quan hóa dữ liệu!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Slides dành cho Python là gì?**
+
+**Câu hỏi 1: Aspose.Slides dành cho Python là gì?**  
 A: Đây là thư viện cho phép các nhà phát triển thao tác các bài thuyết trình PowerPoint theo chương trình.
-**Câu hỏi 2: Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**
+
+**Câu hỏi 2: Tôi có thể sử dụng Aspose.Slides với các ngôn ngữ lập trình khác không?**  
 A: Có, nó hỗ trợ .NET, Java và nhiều hơn nữa. Kiểm tra [đây](https://reference.aspose.com/slides/).
-**Câu hỏi 3: Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**
+
+**Câu hỏi 3: Làm thế nào để tôi có được giấy phép tạm thời để truy cập đầy đủ tính năng?**  
 A: Nộp đơn qua [trang mua hàng](https://purchase.aspose.com/temporary-license/).
-**Câu hỏi 4: Có thể tạo những loại biểu đồ nào bằng Aspose.Slides?**
+
+**Câu hỏi 4: Có thể tạo những loại biểu đồ nào bằng Aspose.Slides?**  
 A: Ứng dụng này hỗ trợ nhiều loại biểu đồ, bao gồm biểu đồ bong bóng, biểu đồ thanh, biểu đồ đường và nhiều loại khác.
-**Câu hỏi 5: Làm thế nào để cập nhật nhãn dữ liệu hiện có trong biểu đồ?**
+
+**Câu hỏi 5: Làm thế nào để cập nhật nhãn dữ liệu hiện có trong biểu đồ?**  
 A: Sửa đổi `value_from_cell` thuộc tính để trỏ tới các giá trị ô mới như minh họa ở trên.

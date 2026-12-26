@@ -225,16 +225,16 @@ Vérifiez que l'index que vous utilisez correspond à l'ordre des séries ; ra
 
 **Où trouver plus d'exemples Aspose.Slides ?**  
 Explorez la [Aspose Documentation](https://reference.aspose.com/slides/java/) pour des guides complets et des références API.  
-
 **Questions supplémentaires**
-**Q : Le changement de couleur de la police de la légende affecte-t-il les fichiers PDF exportés ?**  
-R : Non, le changement de couleur est conservé dans tous les formats d'exportation pris en charge par Aspose.Slides, y compris PDF et PPTX.  
 
-**Q : Puis‑je utiliser un dégradé au lieu d'une couleur unie ?**  
-R : Oui – définissez `FillType.Gradient` et configurez les arrêts du dégradé via `getGradientStyle()`.  
+**Le changement de couleur de la police de la légende affecte-t-il les fichiers PDF exportés ?**  
+Non, le changement de couleur est conservé dans tous les formats d'exportation pris en charge par Aspose.Slides, y compris PDF et PPTX.  
 
-**Q : Combien d'entrées de légende un graphique peut‑il contenir ?**  
-R : Un graphique peut contenir jusqu'à 256 entrées de légende, limité uniquement par le nombre de séries de données que vous ajoutez.  
+**Puis‑je utiliser un dégradé au lieu d'une couleur unie ?**  
+Oui – définissez `FillType.Gradient` et configurez les arrêts du dégradé via `getGradientStyle()`.  
+
+**Combien d'entrées de légende un graphique peut‑il contenir ?**  
+Un graphique peut contenir jusqu'à 256 entrées de légende, limité uniquement par le nombre de séries de données que vous ajoutez.  
 
 ## Ressources
 - **Documentation :** Guide complet sur l'utilisation des fonctionnalités d'Aspose.Slides ([Link](https://reference.aspose.com/slides/java/)).  

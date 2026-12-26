@@ -107,16 +107,22 @@ En suivant ce guide, vous avez appris à définir la taille des diapositives ave
 ### Prochaines étapes
 Découvrez d'autres fonctionnalités d'Aspose.Slides, comme l'ajout d'animations ou la conversion de présentations vers différents formats. Mettez ces solutions en œuvre dans votre prochain projet !
 ## Section FAQ
-**Q1 : Que se passe-t-il si la taille de la diapositive apparaît toujours déformée après l’application de l’ajustement à l’échelle ?**
-A1 : Assurez-vous d'utiliser le type d'échelle et les dimensions corrects. Vérifiez votre code pour détecter d'éventuelles fautes de frappe.
-**Q2 : Puis-je définir des tailles différentes pour chaque diapositive individuellement ?**
-A2 : Oui, en parcourant chaque diapositive et en définissant sa taille indépendamment dans une boucle.
-**Q3 : Comment gérer efficacement les grandes présentations avec Aspose.Slides ?**
-A3 : Traitez les diapositives par lots et supprimez les objets qui ne sont plus nécessaires pour optimiser l'utilisation de la mémoire.
-**Q4 : Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer la présentation ?**
-A4 : Utilisez les capacités de rendu d’Aspose pour générer des images ou des miniatures pour les aperçus.
-**Q5 : Puis-je intégrer cette fonctionnalité de manière transparente dans des applications Java existantes ?**
-A5 : Oui, à condition d'avoir correctement configuré votre projet avec Aspose.Slides et ses dépendances.
+
+**Q1: Que se passe-t-il si la taille de la diapositive apparaît toujours déformée après l’application de l’ajustement à l’échelle ?**  
+A1: Assurez-vous d'utiliser le type d'échelle et les dimensions corrects. Vérifiez votre code pour détecter d'éventuelles fautes de frappe.
+
+**Q2: Puis-je définir des tailles différentes pour chaque diapositive individuellement ?**  
+A2: Oui, en parcourant chaque diapositive et en définissant sa taille indépendamment dans une boucle.
+
+**Q3: Comment gérer efficacement les grandes présentations avec Aspose.Slides ?**  
+A3: Traitez les diapositives par lots et supprimez les objets qui ne sont plus nécessaires pour optimiser l'utilisation de la mémoire.
+
+**Q4: Existe-t-il un moyen de prévisualiser les modifications avant d’enregistrer la présentation ?**  
+A4: Utilisez les capacités de rendu d’Aspose pour générer des images ou des miniatures pour les aperçus.
+
+**Q5: Puis-je intégrer cette fonctionnalité de manière transparente dans des applications Java existantes ?**  
+A5: Oui, à condition d'avoir correctement configuré votre projet avec Aspose.Slides et ses dépendances.
+
 ## Ressources
 - **Documentation**: Explorez des guides complets sur [Documentation Aspose](https://reference.aspose.com/slides/java/).
 - **Télécharger**: Obtenez la dernière version de [Sorties d'Aspose](https://releases.aspose.com/slides/java/).

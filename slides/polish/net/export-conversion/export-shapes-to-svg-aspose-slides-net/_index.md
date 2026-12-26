@@ -139,16 +139,21 @@ Teraz wiesz, jak eksportować kształty ze slajdów programu PowerPoint do forma
 Wdróż to rozwiązanie w swoich projektach już dziś, aby usprawnić obsługę treści graficznych!
 
 ## Sekcja FAQ
-**1. Czy mogę eksportować wiele kształtów jednocześnie?**
-   - Tak, powtórz `slide.Shapes` kolekcja umożliwiająca eksportowanie każdego kształtu osobno.
-**2. Co zrobić, jeśli mój plik SVG nie wyświetla się prawidłowo?**
-   - Sprawdź, czy wyeksportowany kod SVG jest prawidłowy i kompatybilny z aplikacją, w której go przeglądasz.
-**3. Czy Aspose.Slides nadaje się do użytku komercyjnego?**
-   - Oczywiście! Zakupiona licencja umożliwia pełne wdrożenie komercyjne.
-**4. Jak mogę zoptymalizować wydajność podczas obsługi dużych prezentacji?**
-   - Kluczowe znaczenie ma efektywne zarządzanie pamięcią i usuwanie zasobów; wykorzystaj `using` oświadczenie skutecznie.
-**5. Czy mogę eksportować do innych formatów niż SVG?**
-   - Tak, Aspose.Slides obsługuje różne formaty obrazów i dokumentów umożliwiające eksportowanie treści.
+
+**1. Czy mogę eksportować wiele kształtów jednocześnie?**  
+Tak, powtórz `slide.Shapes` kolekcja umożliwiająca eksportowanie każdego kształtu osobno.
+
+**2. Co zrobić, jeśli mój plik SVG nie wyświetla się prawidłowo?**  
+Sprawdź, czy wyeksportowany kod SVG jest prawidłowy i kompatybilny z aplikacją, w której go przeglądasz.
+
+**3. Czy Aspose.Slides nadaje się do użytku komercyjnego?**  
+Oczywiście! Zakupiona licencja umożliwia pełne wdrożenie komercyjne.
+
+**4. Jak mogę zoptymalizować wydajność podczas obsługi dużych prezentacji?**  
+Kluczowe znaczenie ma efektywne zarządzanie pamięcią i usuwanie zasobów; wykorzystaj `using` oświadczenie skutecznie.
+
+**5. Czy mogę eksportować do innych formatów niż SVG?**  
+Tak, Aspose.Slides obsługuje różne formaty obrazów i dokumentów umożliwiające eksportowanie treści.
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj kompleksowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/slides/net/).

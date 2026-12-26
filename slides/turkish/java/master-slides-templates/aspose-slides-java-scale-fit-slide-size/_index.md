@@ -107,16 +107,22 @@ Bu kılavuzu takip ederek, Aspose.Slides for Java kullanarak Scale Fit seçeneğ
 ### Sonraki Adımlar
 Animasyon ekleme veya sunumları farklı formatlara dönüştürme gibi Aspose.Slides'ın diğer özelliklerini keşfedin. Bu çözümleri bir sonraki projenizde uygulayın!
 ## SSS Bölümü
-**S1: Scale Fit uygulandıktan sonra slayt boyutu hala bozuk görünüyorsa ne olur?**
-A1: Doğru ölçek türünü ve boyutlarını kullandığınızdan emin olun. Kodunuzu herhangi bir yazım hatası açısından iki kez kontrol edin.
-**S2: Her slayt için ayrı ayrı farklı boyutlar ayarlayabilir miyim?**
-C2: Evet, her slayt üzerinde yineleme yaparak ve boyutunu bir döngü içinde bağımsız olarak ayarlayarak.
-**S3: Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
-A3: Bellek kullanımını optimize etmek için slaytları gruplar halinde işleyin ve artık ihtiyaç duyulmayan nesneleri atın.
-**S4: Sunuyu kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**
-C4: Önizlemeler için görseller veya küçük resimler oluşturmak amacıyla Aspose'un oluşturma yeteneklerini kullanın.
-**S5: Bu özelliği mevcut Java uygulamalarına sorunsuz bir şekilde entegre edebilir miyim?**
-C5: Evet, projenizi Aspose.Slides ve bağımlılıklarıyla doğru şekilde yapılandırdığınız sürece.
+
+**S1: Scale Fit uygulandıktan sonra slayt boyutu hala bozuk görünüyorsa ne olur?**  
+Doğru ölçek türünü ve boyutlarını kullandığınızdan emin olun. Kodunuzu herhangi bir yazım hatası açısından iki kez kontrol edin.
+
+**S2: Her slayt için ayrı ayrı farklı boyutlar ayarlayabilir miyim?**  
+Evet, her slayt üzerinde yineleme yaparak ve boyutunu bir döngü içinde bağımsız olarak ayarlayarak.
+
+**S3: Aspose.Slides ile büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
+Bellek kullanımını optimize etmek için slaytları gruplar halinde işleyin ve artık ihtiyaç duyulmayan nesneleri atın.
+
+**S4: Sunuyu kaydetmeden önce değişiklikleri önizlemenin bir yolu var mı?**  
+Önizlemeler için görseller veya küçük resimler oluşturmak amacıyla Aspose'un oluşturma yeteneklerini kullanın.
+
+**S5: Bu özelliği mevcut Java uygulamalarına sorunsuz bir şekilde entegre edebilir miyim?**  
+Evet, projenizi Aspose.Slides ve bağımlılıklarıyla doğru şekilde yapılandırdığınız sürece.
+
 ## Kaynaklar
 - **Belgeleme**: Kapsamlı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/slides/java/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/slides/java/).

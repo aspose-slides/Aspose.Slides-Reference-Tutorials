@@ -139,16 +139,21 @@ Je hebt geleerd hoe je OLE-objecten uit PPTX-presentaties naar PDF's exporteert 
 Volgende stappen kunnen bestaan uit het integreren van deze functionaliteit in een grotere toepassing of het verkennen van andere exportformaten die Aspose.Slides ondersteunt.
 
 ## FAQ-sectie
-**1. Kan ik Aspose.Slides voor Java gebruiken zonder licentie?**
-   - Ja, maar de uitvoer bevat evaluatiewatermerken. Om deze te verwijderen, hebt u een tijdelijke of gekochte licentie nodig.
-**2. Ondersteunt deze methode alle OLE-objecttypen?**
-   - Het ondersteunt de meest voorkomende typen, zoals Excel-sheets en Word-documenten die zijn ingesloten in PowerPoint-bestanden.
-**3. Hoe kan ik grote presentaties efficiënt verzorgen?**
-   - Overweeg om de presentatie op te splitsen in kleinere delen voor verwerking of om het geheugengebruik te optimaliseren, zoals hierboven beschreven.
-**4. Is er een limiet aan het aantal OLE-objecten dat kan worden geëxporteerd?**
-   - Aspose.Slides kent geen specifieke limiet, maar de prestaties kunnen afnemen bij een zeer groot aantal complexe objecten.
-**5. Kan deze functie gecodeerde PPTX-bestanden verwerken?**
-   - Ja, zolang u in eerste instantie beschikt over de decoderingssleutel of het wachtwoord om het bestand te openen.
+
+**1. Kan ik Aspose.Slides voor Java gebruiken zonder licentie?**  
+Ja, maar de uitvoer bevat evaluatiewatermerken. Om deze te verwijderen, hebt u een tijdelijke of gekochte licentie nodig.
+
+**2. Ondersteunt deze methode alle OLE-objecttypen?**  
+Het ondersteunt de meest voorkomende typen, zoals Excel-sheets en Word-documenten die zijn ingesloten in PowerPoint-bestanden.
+
+**3. Hoe kan ik grote presentaties efficiënt verzorgen?**  
+Overweeg om de presentatie op te splitsen in kleinere delen voor verwerking of om het geheugengebruik te optimaliseren, zoals hierboven beschreven.
+
+**4. Is er een limiet aan het aantal OLE-objecten dat kan worden geëxporteerd?**  
+Aspose.Slides kent geen specifieke limiet, maar de prestaties kunnen afnemen bij een zeer groot aantal complexe objecten.
+
+**5. Kan deze functie gecodeerde PPTX-bestanden verwerken?**  
+Ja, zolang u in eerste instantie beschikt over de decoderingssleutel of het wachtwoord om het bestand te openen.
 
 ## Bronnen
 - **Documentatie**: Voor uitgebreide begeleiding, bezoek [Aspose.Slides-documentatie](https://reference.aspose.com/slides/java/).

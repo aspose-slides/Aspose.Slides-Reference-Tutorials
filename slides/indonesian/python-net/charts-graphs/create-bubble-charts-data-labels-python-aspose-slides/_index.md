@@ -118,13 +118,18 @@ Kini Anda tahu cara membuat bagan gelembung dengan label data menggunakan Aspose
 - Jelajahi opsi penyesuaian lebih lanjut di [Dokumentasi Aspose](https://reference.aspose.com/slides/python-net/).
 Siap untuk mencobanya? Terapkan solusi ini dalam proyek Anda dan tingkatkan kemampuan visualisasi data Anda!
 ## Bagian FAQ
-**Q1: Apa itu Aspose.Slides untuk Python?**
-A: Ini adalah pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
-**Q2: Dapatkah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**
-A: Ya, mendukung .NET, Java, dan lainnya. Periksa [Di Sini](https://reference.aspose.com/slides/).
-**Q3: Bagaimana cara memperoleh lisensi sementara untuk akses fitur lengkap?**
-A: Daftar melalui [halaman pembelian](https://purchase.aspose.com/temporary-license/).
-**Q4: Jenis bagan apa yang dapat dibuat dengan Aspose.Slides?**
-A: Mendukung berbagai grafik, termasuk gelembung, batang, garis, dan banyak lagi.
-**Q5: Bagaimana cara memperbarui label data yang ada pada bagan?**
-A: Ubahlah `value_from_cell` properti untuk menunjuk ke nilai sel baru seperti yang ditunjukkan di atas.
+
+**Q1: Apa itu Aspose.Slides untuk Python?**  
+A1: Ini adalah pustaka yang memungkinkan pengembang untuk memanipulasi presentasi PowerPoint secara terprogram.
+
+**Q2: Dapatkah saya menggunakan Aspose.Slides dengan bahasa pemrograman lain?**  
+A2: Ya, mendukung .NET, Java, dan lainnya. Periksa [Di Sini](https://reference.aspose.com/slides/).
+
+**Q3: Bagaimana cara memperoleh lisensi sementara untuk akses fitur lengkap?**  
+A3: Daftar melalui [halaman pembelian](https://purchase.aspose.com/temporary-license/).
+
+**Q4: Jenis bagan apa yang dapat dibuat dengan Aspose.Slides?**  
+A4: Mendukung berbagai grafik, termasuk gelembung, batang, garis, dan banyak lagi.
+
+**Q5: Bagaimana cara memperbarui label data yang ada pada bagan?**  
+A5: Ubahlah `value_from_cell` properti untuk menunjuk ke nilai sel baru seperti yang ditunjukkan di atas.

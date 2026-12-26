@@ -118,13 +118,18 @@ Agora você sabe como criar gráficos de bolhas com rótulos de dados usando o A
 - Explore mais opções de personalização no [Documentação Aspose](https://reference.aspose.com/slides/python-net/).
 Pronto para experimentar? Implemente esta solução em seus projetos e aprimore seus recursos de visualização de dados!
 ## Seção de perguntas frequentes
-**T1: O que é Aspose.Slides para Python?**
-R: É uma biblioteca que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente.
-**P2: Posso usar o Aspose.Slides com outras linguagens de programação?**
-R: Sim, ele suporta .NET, Java e muito mais. Verifique [aqui](https://reference.aspose.com/slides/).
-**P3: Como obtenho uma licença temporária para acesso a todos os recursos?**
-A: Inscreva-se através do [página de compra](https://purchase.aspose.com/temporary-license/).
-**T4: Que tipos de gráficos podem ser criados com o Aspose.Slides?**
-R: Ele suporta vários gráficos, incluindo bolhas, barras, linhas e muito mais.
-**P5: Como atualizo rótulos de dados existentes em um gráfico?**
-A: Modifique o `value_from_cell` propriedade para apontar para novos valores de célula, conforme demonstrado acima.
+
+**O que é Aspose.Slides para Python?**  
+É uma biblioteca que permite aos desenvolvedores manipular apresentações do PowerPoint programaticamente.
+
+**Posso usar o Aspose.Slides com outras linguagens de programação?**  
+Sim, ele suporta .NET, Java e muito mais. Verifique [aqui](https://reference.aspose.com/slides/).
+
+**Como obtenho uma licença temporária para acesso a todos os recursos?**  
+Inscreva-se através do [página de compra](https://purchase.aspose.com/temporary-license/).
+
+**Que tipos de gráficos podem ser criados com o Aspose.Slides?**  
+Ele suporta vários gráficos, incluindo bolhas, barras, linhas e muito mais.
+
+**Como atualizo rótulos de dados existentes em um gráfico?**  
+Modifique o `value_from_cell` propriedade para apontar para novos valores de célula, conforme demonstrado acima.

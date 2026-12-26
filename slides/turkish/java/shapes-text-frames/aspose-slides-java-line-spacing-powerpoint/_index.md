@@ -122,16 +122,22 @@ Sunum becerilerinizi daha da geliştirmek için animasyon ekleme veya birden faz
 ### Harekete Geçirici Mesaj
 Bu teknikleri bir sonraki projenizde uygulamaya çalışın ve yarattığı farkı görün!
 ## SSS Bölümü
-**S1: Java için Aspose.Slides nedir?**
-C1: Java geliştiricilerinin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan kapsamlı bir kütüphanedir.
-**S2: Sunumumda farklı metin çerçevesi şekillerini nasıl işleyebilirim?**
-A2: Şekil türüne erişmeden önce şeklin türünü kontrol edin. `TextFrame` Hatalardan kaçınmak için kullanın `if (shape instanceof AutoShape)` doğrulama için.
-**S3: Birden fazla paragrafın satır aralığını aynı anda ayarlayabilir miyim?**
-C3: Evet, metin çerçevesindeki tüm paragrafları dolaşın ve gerektiği gibi aynı biçimlendirme ayarlamalarını uygulayın.
-**S4: Satır aralığını ayarlamada karşılaşılan yaygın sorunlar nelerdir?**
-A4: Yaygın sorunlar arasında yanlış şekil türleri veya yanlış yapılandırılmış dosya yolları bulunur. Bu hatalardan kaçınmak için doğru içe aktarma ve yol yapılandırmalarını sağlayın.
-**S5: Java için Aspose.Slides kullanırken performans sorunlarını nasıl giderebilirim?**
-C5: Bellek kullanımını izleyin, aynı anda yüklenen slayt sayısını optimize edin ve uyumlu bir JDK sürümü kullandığınızdan emin olun.
+
+**S1: Java için Aspose.Slides nedir?**  
+Java geliştiricilerinin PowerPoint sunumlarını programlı bir şekilde oluşturmalarına, düzenlemelerine ve dönüştürmelerine olanak tanıyan kapsamlı bir kütüphanedir.
+
+**S2: Sunumumda farklı metin çerçevesi şekillerini nasıl işleyebilirim?**  
+Şekil türüne erişmeden önce şeklin türünü kontrol edin. `TextFrame` Hatalardan kaçınmak için kullanın `if (shape instanceof AutoShape)` doğrulama için.
+
+**S3: Birden fazla paragrafın satır aralığını aynı anda ayarlayabilir miyim?**  
+Evet, metin çerçevesindeki tüm paragrafları dolaşın ve gerektiği gibi aynı biçimlendirme ayarlamalarını uygulayın.
+
+**S4: Satır aralığını ayarlamada karşılaşılan yaygın sorunlar nelerdir?**  
+Yaygın sorunlar arasında yanlış şekil türleri veya yanlış yapılandırılmış dosya yolları bulunur. Bu hatalardan kaçınmak için doğru içe aktarma ve yol yapılandırmalarını sağlayın.
+
+**S5: Java için Aspose.Slides kullanırken performans sorunlarını nasıl giderebilirim?**  
+Bellek kullanımını izleyin, aynı anda yüklenen slayt sayısını optimize edin ve uyumlu bir JDK sürümü kullandığınızdan emin olun.
+
 ## Kaynaklar
 - **Belgeleme**Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).
 - **İndirmek**: En son kütüphane sürümlerini şu adresten edinin: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/).

@@ -107,16 +107,22 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đặt kích 
 ### Các bước tiếp theo
 Khám phá các tính năng khác của Aspose.Slides như thêm hoạt ảnh hoặc chuyển đổi bản trình bày sang các định dạng khác nhau. Triển khai các giải pháp này trong dự án tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Phải làm sao nếu kích thước slide vẫn bị méo sau khi áp dụng Scale Fit?**
-A1: Đảm bảo bạn đang sử dụng đúng loại tỷ lệ và kích thước. Kiểm tra lại mã của bạn xem có lỗi đánh máy nào không.
-**Câu hỏi 2: Tôi có thể thiết lập kích thước khác nhau cho từng slide riêng lẻ không?**
-A2: Có, bằng cách lặp lại từng slide và thiết lập kích thước của slide đó một cách độc lập trong một vòng lặp.
-**Câu hỏi 3: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**
-A3: Xử lý các slide theo từng đợt và loại bỏ các đối tượng không còn cần thiết để tối ưu hóa việc sử dụng bộ nhớ.
-**Câu hỏi 4: Có cách nào để xem trước những thay đổi trước khi lưu bản trình bày không?**
-A4: Sử dụng khả năng kết xuất của Aspose để tạo hình ảnh hoặc hình thu nhỏ để xem trước.
-**Câu hỏi 5: Tôi có thể tích hợp tính năng này vào các ứng dụng Java hiện có một cách liền mạch không?**
-A5: Có, miễn là bạn đã cấu hình đúng dự án của mình với Aspose.Slides và các thành phần phụ thuộc của nó.
+
+**Câu hỏi 1: Phải làm sao nếu kích thước slide vẫn bị méo sau khi áp dụng Scale Fit?**  
+A: Đảm bảo bạn đang sử dụng đúng loại tỷ lệ và kích thước. Kiểm tra lại mã của bạn xem có lỗi đánh máy nào không.
+
+**Câu hỏi 2: Tôi có thể thiết lập kích thước khác nhau cho từng slide riêng lẻ không?**  
+A: Có, bằng cách lặp lại từng slide và thiết lập kích thước của slide đó một cách độc lập trong một vòng lặp.
+
+**Câu hỏi 3: Làm thế nào để xử lý các bài thuyết trình lớn một cách hiệu quả bằng Aspose.Slides?**  
+A: Xử lý các slide theo từng đợt và loại bỏ các đối tượng không còn cần thiết để tối ưu hóa việc sử dụng bộ nhớ.
+
+**Câu hỏi 4: Có cách nào để xem trước những thay đổi trước khi lưu bản trình bày không?**  
+A: Sử dụng khả năng kết xuất của Aspose để tạo hình ảnh hoặc hình thu nhỏ để xem trước.
+
+**Câu hỏi 5: Tôi có thể tích hợp tính năng này vào các ứng dụng Java hiện có một cách liền mạch không?**  
+A: Có, miễn là bạn đã cấu hình đúng dự án của mình với Aspose.Slides và các thành phần phụ thuộc của nó.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu Aspose](https://reference.aspose.com/slides/java/).
 - **Tải về**: Nhận bản phát hành mới nhất từ [Aspose phát hành](https://releases.aspose.com/slides/java/).

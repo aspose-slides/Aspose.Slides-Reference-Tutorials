@@ -122,16 +122,22 @@ Explorez des fonctionnalités supplémentaires d'Aspose.Slides, telles que l'ajo
 ### Appel à l'action
 Essayez de mettre en œuvre ces techniques dans votre prochain projet et constatez la différence que cela fait !
 ## Section FAQ
-**Q1 : Qu'est-ce qu'Aspose.Slides pour Java ?**
-A1 : Il s’agit d’une bibliothèque complète qui permet aux développeurs Java de créer, de manipuler et de convertir des présentations PowerPoint par programmation.
-**Q2 : Comment puis-je gérer différentes formes de cadre de texte dans ma présentation ?**
-A2 : Vérifiez le type de forme avant d'y accéder `TextFrame` pour éviter les erreurs. Utilisez `if (shape instanceof AutoShape)` pour validation.
-**Q3 : Puis-je ajuster l’espacement des lignes pour plusieurs paragraphes à la fois ?**
-A3 : Oui, parcourez tous les paragraphes d’un cadre de texte et appliquez les mêmes ajustements de formatage si nécessaire.
-**Q4 : Quels sont les problèmes courants liés au réglage de l’espacement des lignes ?**
-A4 : Les problèmes courants incluent des types de formes incorrects ou des chemins de fichiers mal configurés. Assurez-vous que les importations et les configurations de chemin sont correctes pour éviter ces erreurs.
-**Q5 : Comment résoudre les problèmes de performances lors de l’utilisation d’Aspose.Slides pour Java ?**
-A5 : Surveillez l’utilisation de la mémoire, optimisez le nombre de diapositives chargées simultanément et assurez-vous que vous utilisez une version JDK compatible.
+
+**Q1: Qu'est-ce qu'Aspose.Slides pour Java ?**  
+A1: Il s’agit d’une bibliothèque complète qui permet aux développeurs Java de créer, de manipuler et de convertir des présentations PowerPoint par programmation.
+
+**Q2: Comment puis-je gérer différentes formes de cadre de texte dans ma présentation ?**  
+A2: Vérifiez le type de forme avant d'y accéder `TextFrame` pour éviter les erreurs. Utilisez `if (shape instanceof AutoShape)` pour validation.
+
+**Q3: Puis-je ajuster l’espacement des lignes pour plusieurs paragraphes à la fois ?**  
+A3: Oui, parcourez tous les paragraphes d’un cadre de texte et appliquez les mêmes ajustements de formatage si nécessaire.
+
+**Q4: Quels sont les problèmes courants liés au réglage de l’espacement des lignes ?**  
+A4: Les problèmes courants incluent des types de formes incorrects ou des chemins de fichiers mal configurés. Assurez-vous que les importations et les configurations de chemin sont correctes pour éviter ces erreurs.
+
+**Q5: Comment résoudre les problèmes de performances lors de l’utilisation d’Aspose.Slides pour Java ?**  
+A5: Surveillez l’utilisation de la mémoire, optimisez le nombre de diapositives chargées simultanément et assurez-vous que vous utilisez une version JDK compatible.
+
 ## Ressources
 - **Documentation**Explorez des guides détaillés et des références API sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Télécharger**: Obtenez les dernières versions de la bibliothèque à partir de [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/java/).

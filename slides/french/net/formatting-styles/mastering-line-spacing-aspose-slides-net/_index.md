@@ -119,16 +119,22 @@ Ce tutoriel explique comment ajuster l'interligne dans les diapositives PowerPoi
 ### Prochaines étapes
 Découvrez les fonctionnalités supplémentaires d'Aspose.Slides, telles que la mise en forme du texte, les transitions entre diapositives et l'intégration multimédia, pour améliorer vos présentations. Testez la solution dans vos projets et explorez toutes les fonctionnalités d'Aspose.Slides .NET !
 ## Section FAQ
-**Q1 : Puis-je ajuster l’espacement des lignes pour toutes les diapositives à la fois ?**
+
+**Q1: Puis-je ajuster l’espacement des lignes pour toutes les diapositives à la fois ?**  
 Oui, parcourez chaque diapositive et appliquez une mise en forme similaire à celle démontrée ci-dessus.
-**Q2 : Que faire si mon texte ne s'affiche pas après l'enregistrement ?**
+
+**Q2: Que faire si mon texte ne s'affiche pas après l'enregistrement ?**  
 Assurez-vous que les formes sont correctement référencées et contiennent du texte. Vérifiez également les variables de chemin dans votre code.
-**Q3 : Comment gérer plusieurs paragraphes avec des exigences d’espacement différentes ?**
+
+**Q3: Comment gérer plusieurs paragraphes avec des exigences d’espacement différentes ?**  
 Parcourez chaque paragraphe dans un `TextFrame` d'appliquer des règles de formatage spécifiques individuellement.
-**Q4 : Aspose.Slides pour .NET est-il compatible avec toutes les versions de PowerPoint ?**
+
+**Q4: Aspose.Slides pour .NET est-il compatible avec toutes les versions de PowerPoint ?**  
 Aspose.Slides prend en charge plusieurs formats PowerPoint, notamment PPT et PPTX. Consultez la section [documentation](https://reference.aspose.com/slides/net/) pour plus de détails sur la compatibilité.
-**Q5 : Où puis-je trouver plus de ressources sur Aspose.Slides .NET ?**
+
+**Q5: Où puis-je trouver plus de ressources sur Aspose.Slides .NET ?**  
 Visitez le site officiel [Documentation Aspose](https://reference.aspose.com/slides/net/) et [Forum d'assistance](https://forum.aspose.com/c/slides/11) pour des guides supplémentaires, des exemples et un soutien communautaire.
+
 ## Ressources
 - **Documentation**: Explorez la documentation détaillée de l'API sur [Référence Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Télécharger**: Accédez à la dernière version d'Aspose.Slides pour .NET depuis NuGet ou [Sorties d'Aspose](https://releases.aspose.com/slides/net/).

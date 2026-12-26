@@ -98,16 +98,22 @@ Tudásod további bővítéséhez tekintsd át a hivatalos dokumentációt, és 
 ### Következő lépések
 Érdemes mélyebben belemerülni az Aspose.Slides-be, hogy felfedezhesd az olyan fejlett funkciókat, mint az animációs effektek vagy a diaátmenetek.
 ## GYIK szekció
-**1. kérdés: Mi az `KeepTextFlat`, és miért kellene használnom?**
+
+**1. kérdés: Mi az `KeepTextFlat`, és miért kellene használnom?**  
 *`KeepTextFlat` segít megőrizni a szövegformázás egységességét a prezentációk exportálásakor, így ideális megoldást jelent a különböző platformok közötti egységességet igénylő forgatókönyvekhez.*
-**2. kérdés: Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**
+
+**2. kérdés: Hatékonyan tudja-e kezelni az Aspose.Slides a nagyméretű prezentációkat?**  
 *Igen, a diák egyenkénti feldolgozásával és a megfelelő erőforrás-gazdálkodás biztosításával optimalizálhatja a teljesítményt még nagy fájlok esetén is.*
-**3. kérdés: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**
+
+**3. kérdés: Hogyan integrálhatom az Aspose.Slides-t más rendszerekkel?**  
 *Az Aspose.Slides egy robusztus API-t kínál, amely integrálható különféle rendszerekkel, például adatbázisokkal vagy webszolgáltatásokkal a prezentációs munkafolyamatok automatizálása érdekében.*
-**4. kérdés: Milyen előnyei vannak az Aspose.Slides használatának a hagyományos PowerPoint manipulációs módszerekkel szemben?**
+
+**4. kérdés: Milyen előnyei vannak az Aspose.Slides használatának a hagyományos PowerPoint manipulációs módszerekkel szemben?**  
 *Lehetővé teszi a programozott vezérlést és automatizálást, csökkentve a manuális erőfeszítést és javítva a prezentációk közötti konzisztenciát.*
-**5. kérdés: Hol találok további forrásokat az Aspose.Slides-hez?**
+
+**5. kérdés: Hol találok további forrásokat az Aspose.Slides-hez?**  
 *Lásd a következőt: [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és böngészd át a közösségi fórumokat támogatásért és tippekért.*
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose Slides .NET referencia](https://reference.aspose.com/slides/net/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/slides/net/)

@@ -86,16 +86,22 @@ L'optimisation des performances est essentielle lorsque vous travaillez avec de 
 ## Conclusion
 Vous devriez maintenant savoir comment convertir des présentations PowerPoint en HTML avec Aspose.Slides pour Java. Cet outil puissant vous permet de conserver les notes du présentateur dans vos documents web, améliorant ainsi leur valeur informative. Pour approfondir vos connaissances, n'hésitez pas à tester les fonctionnalités et intégrations supplémentaires offertes par Aspose.Slides.
 ## Section FAQ
-**Q1 : Quel est le principal avantage de la conversion de PPTX en HTML à l’aide d’Aspose.Slides ?**
-A1 : Il vous permet de conserver les notes du conférencier dans des formats adaptés au Web tout en garantissant une compatibilité élevée entre différents navigateurs.
-**Q2 : Puis-je utiliser cette méthode pour des présentations avec des animations complexes ?**
-A2 : Bien que les effets d’animation de base soient pris en charge, les animations complexes peuvent ne pas s’afficher parfaitement en HTML.
-**Q3 : Comment gérer des présentations volumineuses sans rencontrer de problèmes de mémoire ?**
-A3 : Éliminer le `Presentation` objet après avoir enregistré et optimisé vos paramètres d'environnement Java pour gérer efficacement les ressources.
-**Q4 : Est-il possible de personnaliser les dispositions des notes au-delà de l'option BottomFull ?**
-A4 : Oui, Aspose.Slides propose diverses options de mise en page que vous pouvez explorer dans leur documentation.
-**Q5 : Que dois-je faire si mes fichiers HTML convertis sont différents des diapositives d'origine ?**
-A5 : Vérifiez votre `HtmlOptions` paramètres et assurez-vous que toutes les configurations correspondent au format de sortie souhaité.
+
+**Q1: Quel est le principal avantage de la conversion de PPTX en HTML à l’aide d’Aspose.Slides ?**  
+A1: Il vous permet de conserver les notes du conférencier dans des formats adaptés au Web tout en garantissant une compatibilité élevée entre différents navigateurs.
+
+**Q2: Puis-je utiliser cette méthode pour des présentations avec des animations complexes ?**  
+A2: Bien que les effets d’animation de base soient pris en charge, les animations complexes peuvent ne pas s’afficher parfaitement en HTML.
+
+**Q3: Comment gérer des présentations volumineuses sans rencontrer de problèmes de mémoire ?**  
+A3: Éliminer le `Presentation` objet après avoir enregistré et optimisé vos paramètres d'environnement Java pour gérer efficacement les ressources.
+
+**Q4: Est-il possible de personnaliser les dispositions des notes au-delà de l'option BottomFull ?**  
+A4: Oui, Aspose.Slides propose diverses options de mise en page que vous pouvez explorer dans leur documentation.
+
+**Q5: Que dois-je faire si mes fichiers HTML convertis sont différents des diapositives d'origine ?**  
+A5: Vérifiez votre `HtmlOptions` paramètres et assurez-vous que toutes les configurations correspondent au format de sortie souhaité.
+
 ## Ressources
 - **Documentation:** [Référence Aspose.Slides pour Java](https://reference.aspose.com/slides/java/)
 - **Télécharger:** [Téléchargements des dernières versions](https://releases.aspose.com/slides/java/)

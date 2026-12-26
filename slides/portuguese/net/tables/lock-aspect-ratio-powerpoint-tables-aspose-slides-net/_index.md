@@ -85,16 +85,22 @@ Ao trabalhar com o Aspose.Slides, tenha estas dicas em mente:
 Ao dominar como bloquear e desbloquear a proporção de tela de tabelas usando o Aspose.Slides, você pode garantir que suas apresentações do PowerPoint mantenham a integridade de design pretendida. Este guia oferece uma abordagem passo a passo para implementar esse recurso em C#.
 Para explorar mais os recursos do Aspose.Slides, considere consultar sua extensa documentação ou experimentar recursos adicionais, como transições de slides e animações.
 ## Seção de perguntas frequentes
-**T1: Como instalo o Aspose.Slides para .NET?**
-R1: Use os métodos de instalação fornecidos via .NET CLI, Gerenciador de Pacotes ou NuGet UI para integrá-lo ao seu projeto.
-**P2: Posso bloquear a proporção de outras formas além de tabelas?**
-R2: Sim, esse recurso se aplica a todos os tipos de formas suportados no PowerPoint.
-**P3: O que devo fazer se minha tabela não estiver sendo redimensionada conforme o esperado?**
-A3: Verifique se a tabela está identificada corretamente e se não há elementos conflitantes do slide afetando-a.
-**T4: Como posso gerenciar licenças para o Aspose.Slides?**
-R4: Comece com um teste gratuito ou obtenha uma licença temporária da Aspose. Para uso a longo prazo, considere comprar uma licença.
-**P5: Existem práticas recomendadas de desempenho para usar o Aspose.Slides em aplicativos .NET?**
-A5: Otimize processando apenas os elementos necessários e garanta um gerenciamento de memória eficiente por meio de padrões de descarte adequados.
+
+**Como instalo o Aspose.Slides para .NET?**  
+Use os métodos de instalação fornecidos via .NET CLI, Gerenciador de Pacotes ou NuGet UI para integrá-lo ao seu projeto.
+
+**Posso bloquear a proporção de outras formas além de tabelas?**  
+Sim, esse recurso se aplica a todos os tipos de formas suportados no PowerPoint.
+
+**O que devo fazer se minha tabela não estiver sendo redimensionada conforme o esperado?**  
+Verifique se a tabela está identificada corretamente e se não há elementos conflitantes do slide afetando-a.
+
+**Como posso gerenciar licenças para o Aspose.Slides?**  
+Comece com um teste gratuito ou obtenha uma licença temporária da Aspose. Para uso a longo prazo, considere comprar uma licença.
+
+**Existem práticas recomendadas de desempenho para usar o Aspose.Slides em aplicativos .NET?**  
+Otimize processando apenas os elementos necessários e garanta um gerenciamento de memória eficiente por meio de padrões de descarte adequados.
+
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Download**: [Lançamentos do Aspose.Slides](https://releases.aspose.com/slides/net/)

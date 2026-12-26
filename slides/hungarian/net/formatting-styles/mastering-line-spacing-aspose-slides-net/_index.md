@@ -119,16 +119,22 @@ Ez az oktatóanyag bemutatta, hogyan állíthatod be a sorközt a PowerPoint di�
 ### Következő lépések
 Fedezze fel az Aspose.Slides további funkcióit, mint például a szövegformázást, a diaátmeneteket és a multimédia-beágyazást, hogy még jobban kihasználhassa prezentációit. Próbálja ki a megoldást projektjeiben, és fedezze fel az Aspose.Slides .NET teljes képességeit!
 ## GYIK szekció
-**1. kérdés: Beállíthatom egyszerre az összes dián a sorközt?**
+
+**1. kérdés: Beállíthatom egyszerre az összes dián a sorközt?**  
 Igen, menj végig minden dián, és alkalmazz hasonló formázást, mint fentebb bemutattuk.
-**2. kérdés: Mi van, ha a szövegem nem jelenik meg mentés után?**
+
+**2. kérdés: Mi van, ha a szövegem nem jelenik meg mentés után?**  
 Győződjön meg arról, hogy az alakzatokra helyesen vannak hivatkozva, és hogy azok tartalmaznak szöveget. Ellenőrizze az elérési út változóit is a kódban.
-**3. kérdés: Hogyan kezelhetek több, eltérő térközkövetelményekkel rendelkező bekezdést?**
+
+**3. kérdés: Hogyan kezelhetek több, eltérő térközkövetelményekkel rendelkező bekezdést?**  
 Iteráld végig az egyes bekezdéseket egy `TextFrame` hogy adott formázási szabályokat egyenként alkalmazzon.
-**4. kérdés: Az Aspose.Slides for .NET kompatibilis a PowerPoint összes verziójával?**
+
+**4. kérdés: Az Aspose.Slides for .NET kompatibilis a PowerPoint összes verziójával?**  
 Az Aspose.Slides számos PowerPoint formátumot támogat, beleértve a PPT-t és a PPTX-et is. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a kompatibilitási részletekért.
-**5. kérdés: Hol találok további forrásokat az Aspose.Slides .NET-en?**
+
+**5. kérdés: Hol találok további forrásokat az Aspose.Slides .NET-en?**  
 Látogassa meg a hivatalos [Aspose dokumentáció](https://reference.aspose.com/slides/net/) és [Támogatási fórum](https://forum.aspose.com/c/slides/11) további útmutatókért, példákért és közösségi támogatásért.
+
 ## Erőforrás
 - **Dokumentáció**Részletes API dokumentáció itt: [Aspose.Slides .NET referencia](https://reference.aspose.com/slides/net/).
 - **Letöltés**: Az Aspose.Slides legújabb .NET verziójának elérése a NuGetből vagy [Aspose kiadások](https://releases.aspose.com/slides/net/).

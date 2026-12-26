@@ -97,16 +97,22 @@ Khi làm việc với Aspose.Slides, hãy cân nhắc những điều sau để 
 ## Phần kết luận
 Bạn đã học cách thiết lập các quy tắc dự phòng phông chữ tùy chỉnh bằng Aspose.Slides for Java, nâng cao tính nhất quán và chất lượng của bài thuyết trình, đặc biệt là trong các ngữ cảnh đa ngôn ngữ. Để khám phá thêm về Aspose.Slides, hãy cân nhắc tìm hiểu thêm các tính năng bổ sung như thao tác slide hoặc tích hợp biểu đồ. Thử nghiệm với các cài đặt khác nhau để xem hiệu ứng của chúng đối với giao diện bài thuyết trình của bạn.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Nếu hệ thống của tôi không có phông chữ dự phòng thì sao?**
-A1: Đảm bảo các phông chữ được chỉ định đã được cài đặt. Hoặc, hãy chọn các phông chữ thay thế phổ biến hơn.
-**Câu hỏi 2: Làm thế nào để cập nhật Aspose.Slides lên phiên bản mới hơn?**
-A2: Sửa đổi cấu hình Maven hoặc Gradle của bạn để trỏ đến phiên bản mới nhất từ [Trang web chính thức của Aspose](https://releases.aspose.com/slides/java/).
-**Câu hỏi 3: Tôi có thể sử dụng nó với các thư viện Java khác không?**
-A3: Có, Aspose.Slides hoạt động tốt cùng với các khung Java khác. Đảm bảo khả năng tương thích bằng cách xem xét tài liệu thư viện.
-**Câu hỏi 4: Có giới hạn nào đối với quy tắc dự phòng phông chữ không?**
-A4: Quy tắc dự phòng phông chữ bị giới hạn bởi các phông chữ được cài đặt trên hệ thống của bạn và khả năng hỗ trợ Unicode của chúng.
-**Câu hỏi 5: Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**
-A5: Đối với các ứng dụng thương mại, hãy mua giấy phép từ [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
+
+**Câu hỏi 1: Nếu hệ thống của tôi không có phông chữ dự phòng thì sao?**  
+A: Đảm bảo các phông chữ được chỉ định đã được cài đặt. Hoặc, hãy chọn các phông chữ thay thế phổ biến hơn.
+
+**Câu hỏi 2: Làm thế nào để cập nhật Aspose.Slides lên phiên bản mới hơn?**  
+A: Sửa đổi cấu hình Maven hoặc Gradle của bạn để trỏ đến phiên bản mới nhất từ [Trang web chính thức của Aspose](https://releases.aspose.com/slides/java/).
+
+**Câu hỏi 3: Tôi có thể sử dụng nó với các thư viện Java khác không?**  
+A: Có, Aspose.Slides hoạt động tốt cùng với các khung Java khác. Đảm bảo khả năng tương thích bằng cách xem xét tài liệu thư viện.
+
+**Câu hỏi 4: Có giới hạn nào đối với quy tắc dự phòng phông chữ không?**  
+A: Quy tắc dự phòng phông chữ bị giới hạn bởi các phông chữ được cài đặt trên hệ thống của bạn và khả năng hỗ trợ Unicode của chúng.
+
+**Câu hỏi 5: Tôi phải xử lý việc cấp phép sử dụng cho mục đích thương mại như thế nào?**  
+A: Đối với các ứng dụng thương mại, hãy mua giấy phép từ [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Tải về**: Nhận phiên bản mới nhất từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).

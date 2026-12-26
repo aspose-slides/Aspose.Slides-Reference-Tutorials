@@ -119,16 +119,22 @@ W tym samouczku opisano, jak dostosować odstępy między wierszami w slajdach p
 ### Następne kroki
 Poznaj dodatkowe funkcje Aspose.Slides, takie jak formatowanie tekstu, przejścia slajdów i osadzanie multimediów, aby jeszcze bardziej ulepszyć swoje prezentacje. Wypróbuj rozwiązanie w swoich projektach i odkryj pełne możliwości Aspose.Slides .NET!
 ## Sekcja FAQ
-**P1: Czy mogę dostosować odstępy między wierszami dla wszystkich slajdów jednocześnie?**
+
+**P1: Czy mogę dostosować odstępy między wierszami dla wszystkich slajdów jednocześnie?**  
 Tak, powtórz każdy slajd i zastosuj podobne formatowanie, jak pokazano powyżej.
-**P2: Co zrobić, jeśli po zapisaniu mój tekst się nie wyświetla?**
+
+**P2: Co zrobić, jeśli po zapisaniu mój tekst się nie wyświetla?**  
 Upewnij się, że kształty są poprawnie referencjonowane i zawierają tekst. Sprawdź również zmienne ścieżki w swoim kodzie.
-**P3: Jak radzić sobie z wieloma akapitami o różnych wymaganiach dotyczących odstępów?**
+
+**P3: Jak radzić sobie z wieloma akapitami o różnych wymaganiach dotyczących odstępów?**  
 Przejrzyj każdy akapit w ramach `TextFrame` aby zastosować określone reguły formatowania indywidualnie.
-**P4: Czy Aspose.Slides dla .NET jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**
+
+**P4: Czy Aspose.Slides dla .NET jest kompatybilny ze wszystkimi wersjami programu PowerPoint?**  
 Aspose.Slides obsługuje różne formaty PowerPoint, w tym PPT i PPTX. Sprawdź [dokumentacja](https://reference.aspose.com/slides/net/) Aby uzyskać szczegóły dotyczące zgodności.
-**P5: Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides .NET?**
+
+**P5: Gdzie mogę znaleźć więcej materiałów na temat Aspose.Slides .NET?**  
 Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.com/slides/net/) I [Forum wsparcia](https://forum.aspose.com/c/slides/11) aby uzyskać dodatkowe przewodniki, przykłady i wsparcie społeczności.
+
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółową dokumentację API na stronie [Aspose.Slides .NET Dokumentacja](https://reference.aspose.com/slides/net/).
 - **Pobierać**:Uzyskaj dostęp do najnowszej wersji Aspose.Slides dla .NET z NuGet lub [Wydania Aspose](https://releases.aspose.com/slides/net/).

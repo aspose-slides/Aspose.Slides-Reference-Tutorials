@@ -102,16 +102,22 @@ Kövesd ezeket a Java memóriakezelési gyakorlatokat az Aspose.Slides segítsé
 Ebben az oktatóanyagban megtanultad, hogyan állíthatod be és használhatod az Aspose.Slides Java-alapú verzióját prezentációk betöltéséhez és szövegrészek programozott feldolgozásához. Az ismétlődő feladatok automatizálásával jelentősen növelheted a termelékenységedet.
 Készen állsz a továbblépésre? Fedezd fel az Aspose.Slides további funkcióit a dokumentáció elolvasásával és a különböző funkciók kipróbálásával!
 ## GYIK szekció
-**K: Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**
-A: Adja hozzá a beállítási részben megadott függőségi kódrészletet a `pom.xml`.
-**K: Feldolgozhatok szöveget minden diatípusról?**
-V: Igen, használja a megfelelő ellenőrzéseket és módszereket a különböző diák tartalmának kezelésére.
-**K: Mi az a NotesSlide?**
-A: Egy speciális diatípus, amely egy fő diához tartozó előadói jegyzeteket tartalmaz.
-**K: Hogyan javíthatom ki a prezentációk feldolgozása során fellépő hibákat?**
-A: Ellenőrizze a fájlelérési utakat, gondoskodjon a könyvtár megfelelő beállításáról, és ellenőrizze a tárgylemezek szerkezetét.
-**K: Vannak teljesítményoptimalizálási megoldások a nagyméretű prezentációk kezeléséhez?**
-V: Igen, hatékonyan kezelje a memóriát, és szükség szerint módosítsa a JVM beállításait.
+
+**K: Hogyan telepíthetem az Aspose.Slides-t Java-hoz Maven használatával?**  
+Adja hozzá a beállítási részben megadott függőségi kódrészletet a `pom.xml`.
+
+**K: Feldolgozhatok szöveget minden diatípusról?**  
+Igen, használja a megfelelő ellenőrzéseket és módszereket a különböző diák tartalmának kezelésére.
+
+**K: Mi az a NotesSlide?**  
+Egy speciális diatípus, amely egy fő diához tartozó előadói jegyzeteket tartalmaz.
+
+**K: Hogyan javíthatom ki a prezentációk feldolgozása során fellépő hibákat?**  
+Ellenőrizze a fájlelérési utakat, gondoskodjon a könyvtár megfelelő beállításáról, és ellenőrizze a tárgylemezek szerkezetét.
+
+**K: Vannak teljesítményoptimalizálási megoldások a nagyméretű prezentációk kezeléséhez?**  
+Igen, hatékonyan kezelje a memóriát, és szükség szerint módosítsa a JVM beállításait.
+
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Slides Java referencia](https://reference.aspose.com/slides/java/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/slides/java/)

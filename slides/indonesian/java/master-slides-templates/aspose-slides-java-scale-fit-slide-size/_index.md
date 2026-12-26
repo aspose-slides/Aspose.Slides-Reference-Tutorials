@@ -107,16 +107,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur ukuran slide 
 ### Langkah Berikutnya
 Jelajahi fitur-fitur Aspose.Slides lainnya seperti menambahkan animasi atau mengonversi presentasi ke berbagai format. Terapkan solusi ini di proyek Anda berikutnya!
 ## Bagian FAQ
-**Q1: Bagaimana jika ukuran slide masih tampak terdistorsi setelah menerapkan Scale Fit?**
+
+**Q1: Bagaimana jika ukuran slide masih tampak terdistorsi setelah menerapkan Scale Fit?**  
 A1: Pastikan Anda menggunakan jenis skala dan dimensi yang benar. Periksa kembali kode Anda untuk mengetahui kesalahan ketik apa pun.
-**Q2: Dapatkah saya mengatur ukuran yang berbeda untuk setiap slide secara individual?**
+
+**Q2: Dapatkah saya mengatur ukuran yang berbeda untuk setiap slide secara individual?**  
 A2: Ya, dengan mengulangi setiap slide dan mengatur ukurannya secara independen dalam satu loop.
-**Q3: Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**
+
+**Q3: Bagaimana cara menangani presentasi besar secara efisien dengan Aspose.Slides?**  
 A3: Proses slide secara bertahap dan buang objek yang tidak lagi diperlukan untuk mengoptimalkan penggunaan memori.
-**Q4: Apakah ada cara untuk melihat perubahan sebelum menyimpan presentasi?**
+
+**Q4: Apakah ada cara untuk melihat perubahan sebelum menyimpan presentasi?**  
 A4: Gunakan kemampuan rendering Aspose untuk menghasilkan gambar atau gambar mini untuk pratinjau.
-**Q5: Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi Java yang ada dengan mulus?**
+
+**Q5: Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi Java yang ada dengan mulus?**  
 A5: Ya, selama Anda telah mengonfigurasi proyek Anda dengan benar dengan Aspose.Slides dan dependensinya.
+
 ## Sumber daya
 - **Dokumentasi**:Jelajahi panduan lengkap di [Dokumentasi Aspose](https://reference.aspose.com/slides/java/).
 - **Unduh**:Dapatkan rilis terbaru dari [Rilis Aspose](https://releases.aspose.com/slides/java/).

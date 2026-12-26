@@ -139,16 +139,21 @@ Sie wissen nun, wie Sie mit Aspose.Slides für .NET Formen aus PowerPoint-Folien
 Implementieren Sie diese Lösung noch heute in Ihren Projekten, um Ihren Umgang mit grafischen Inhalten zu verbessern!
 
 ## FAQ-Bereich
-**1. Kann ich mehrere Formen gleichzeitig exportieren?**
-   - Ja, iterieren Sie über die `slide.Shapes` Sammlung, um jede Form einzeln zu exportieren.
-**2. Was ist, wenn meine SVG-Datei nicht richtig angezeigt wird?**
-   - Überprüfen Sie, ob der exportierte SVG-Code gültig und mit Ihrer Anzeigeanwendung kompatibel ist.
-**3. Ist Aspose.Slides für die kommerzielle Nutzung geeignet?**
-   - Absolut! Eine erworbene Lizenz ermöglicht den vollständigen kommerziellen Einsatz.
-**4. Wie kann ich die Leistung bei der Verarbeitung großer Präsentationen optimieren?**
-   - Effiziente Speicherverwaltung und Ressourcenverfügung sind entscheidend; nutzen Sie die `using` Aussage wirksam.
-**5. Kann ich neben SVG auch in andere Formate exportieren?**
-   - Ja, Aspose.Slides unterstützt verschiedene Bild- und Dokumentformate zum Exportieren von Inhalten.
+
+**1. Kann ich mehrere Formen gleichzeitig exportieren?**  
+Ja, iterieren Sie über die `slide.Shapes` Sammlung, um jede Form einzeln zu exportieren.
+
+**2. Was ist, wenn meine SVG-Datei nicht richtig angezeigt wird?**  
+Überprüfen Sie, ob der exportierte SVG-Code gültig und mit Ihrer Anzeigeanwendung kompatibel ist.
+
+**3. Ist Aspose.Slides für die kommerzielle Nutzung geeignet?**  
+Absolut! Eine erworbene Lizenz ermöglicht den vollständigen kommerziellen Einsatz.
+
+**4. Wie kann ich die Leistung bei der Verarbeitung großer Präsentationen optimieren?**  
+Effiziente Speicherverwaltung und Ressourcenverfügung sind entscheidend; nutzen Sie die `using` Aussage wirksam.
+
+**5. Kann ich neben SVG auch in andere Formate exportieren?**  
+Ja, Aspose.Slides unterstützt verschiedene Bild- und Dokumentformate zum Exportieren von Inhalten.
 
 ## Ressourcen
 - **Dokumentation**: Entdecken Sie umfassende Anleitungen unter [Aspose-Dokumentation](https://reference.aspose.com/slides/net/).

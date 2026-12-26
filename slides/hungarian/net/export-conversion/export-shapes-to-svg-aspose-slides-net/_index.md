@@ -139,16 +139,21 @@ Most már tudja, hogyan exportálhat alakzatokat PowerPoint diákból SVG formá
 Alkalmazd ezt a megoldást még ma a projektjeidben, hogy javítsd a grafikus tartalmak kezelését!
 
 ## GYIK szekció
-**1. Exportálhatok egyszerre több alakzatot?**
-   - Igen, ismételje meg a `slide.Shapes` gyűjtemény az egyes alakzatok egyenkénti exportálásához.
-**2. Mi van, ha az SVG fájlom nem jelenik meg megfelelően?**
-   - Ellenőrizze, hogy az exportált SVG-kód érvényes-e és kompatibilis-e a megtekintőalkalmazással.
-**3. Alkalmas az Aspose.Slides kereskedelmi használatra?**
-   - Természetesen! A megvásárolt licenc teljes körű kereskedelmi telepítést tesz lehetővé.
-**4. Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk kezelésekor?**
-   - A hatékony memóriakezelés és az erőforrás-elhelyezés kulcsfontosságú; használd ki a `using` hatékonyan.
-**5. Exportálhatok az SVG-n kívül más formátumba is?**
-   - Igen, az Aspose.Slides különféle kép- és dokumentumformátumokat támogat a tartalom exportálásához.
+
+**1. Exportálhatok egyszerre több alakzatot?**  
+Igen, ismételje meg a `slide.Shapes` gyűjtemény az egyes alakzatok egyenkénti exportálásához.
+
+**2. Mi van, ha az SVG fájlom nem jelenik meg megfelelően?**  
+Ellenőrizze, hogy az exportált SVG-kód érvényes-e és kompatibilis-e a megtekintőalkalmazással.
+
+**3. Alkalmas az Aspose.Slides kereskedelmi használatra?**  
+Természetesen! A megvásárolt licenc teljes körű kereskedelmi telepítést tesz lehetővé.
+
+**4. Hogyan optimalizálhatom a teljesítményt nagyméretű prezentációk kezelésekor?**  
+A hatékony memóriakezelés és az erőforrás-elhelyezés kulcsfontosságú; használd ki a `using` hatékonyan.
+
+**5. Exportálhatok az SVG-n kívül más formátumba is?**  
+Igen, az Aspose.Slides különféle kép- és dokumentumformátumokat támogat a tartalom exportálásához.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/).

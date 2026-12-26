@@ -139,16 +139,21 @@ Nauczyłeś się, jak eksportować obiekty OLE z prezentacji PPTX do plików PDF
 Kolejne kroki mogą obejmować integrację tej funkcjonalności z większą aplikacją lub zbadanie innych formatów eksportu obsługiwanych przez Aspose.Slides.
 
 ## Sekcja FAQ
-**1. Czy mogę używać Aspose.Slides dla Java bez licencji?**
-   - Tak, ale wynik będzie miał znaki wodne oceny. Uzyskaj tymczasową lub zakupioną licencję, aby je usunąć.
-**2. Czy ta metoda obsługuje wszystkie typy obiektów OLE?**
-   - Obsługuje najpopularniejsze typy dokumentów, takie jak arkusze Excela i dokumenty Word osadzone w plikach PowerPoint.
-**3. Jak mogę sprawnie prowadzić duże prezentacje?**
-   - Rozważ podzielenie prezentacji na mniejsze części w celu przetworzenia lub zoptymalizowania wykorzystania pamięci, jak opisano powyżej.
-**4. Czy istnieje ograniczenie liczby obiektów OLE, które można wyeksportować?**
-   - Aspose.Slides nie narzuca żadnych konkretnych ograniczeń, ale wydajność może się pogorszyć przy bardzo dużej liczbie złożonych obiektów.
-**5. Czy ta funkcja obsługuje zaszyfrowane pliki PPTX?**
-   - Tak, pod warunkiem, że masz dostęp do klucza deszyfrującego lub hasła potrzebnego do początkowego otwarcia pliku.
+
+**1. Czy mogę używać Aspose.Slides dla Java bez licencji?**  
+Tak, ale wynik będzie miał znaki wodne oceny. Uzyskaj tymczasową lub zakupioną licencję, aby je usunąć.
+
+**2. Czy ta metoda obsługuje wszystkie typy obiektów OLE?**  
+Obsługuje najpopularniejsze typy dokumentów, takie jak arkusze Excela i dokumenty Word osadzone w plikach PowerPoint.
+
+**3. Jak mogę sprawnie prowadzić duże prezentacje?**  
+Rozważ podzielenie prezentacji na mniejsze części w celu przetworzenia lub zoptymalizowania wykorzystania pamięci, jak opisano powyżej.
+
+**4. Czy istnieje ograniczenie liczby obiektów OLE, które można wyeksportować?**  
+Aspose.Slides nie narzuca żadnych konkretnych ograniczeń, ale wydajność może się pogorszyć przy bardzo dużej liczbie złożonych obiektów.
+
+**5. Czy ta funkcja obsługuje zaszyfrowane pliki PPTX?**  
+Tak, pod warunkiem, że masz dostęp do klucza deszyfrującego lub hasła potrzebnego do początkowego otwarcia pliku.
 
 ## Zasoby
 - **Dokumentacja**:Aby uzyskać kompleksowe wskazówki, odwiedź stronę [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/java/).

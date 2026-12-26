@@ -89,16 +89,22 @@ pres.save(out_file_path, slides.export.SaveFormat.PPTX)
 ## 결론
 이제 Aspose.Slides for Python을 사용하여 PowerPoint의 PictureFrames에서 잘린 영역을 제거하는 방법을 익혔습니다. 라이브러리의 추가 기능을 살펴보고 이 기능을 대규모 프로젝트에 통합해 보세요. 지금 바로 이 솔루션을 구현해 보세요!
 ## FAQ 섹션
-**질문 1: 내 모양이 액자가 아닌 경우는 어떻게 되나요?**
+
+**질문 1: 내 모양이 액자가 아닌 경우는 어떻게 되나요?**  
 A1: 호출하기 전에 모양을 PictureFrame으로 올바르게 식별했는지 확인하세요. `delete_picture_cropped_areas`.
-**질문 2: PowerPoint에서 다양한 이미지 형식을 어떻게 처리하나요?**
+
+**질문 2: PowerPoint에서 다양한 이미지 형식을 어떻게 처리하나요?**  
 A2: Aspose.Slides는 다양한 이미지 형식을 지원합니다. 지원되는 형식과 변환 방법은 설명서를 참조하세요.
-**질문 3: 여러 슬라이드에 대해 이 과정을 자동화할 수 있나요?**
+
+**질문 3: 여러 슬라이드에 대해 이 과정을 자동화할 수 있나요?**  
 A3: 네, 각 슬라이드의 모든 모양을 반복하여 필요에 따라 자르기 제거를 적용합니다.
-**질문 4: PowerPoint의 기본 기능보다 Aspose.Slides를 사용하면 어떤 이점이 있나요?**
+
+**질문 4: PowerPoint의 기본 기능보다 Aspose.Slides를 사용하면 어떤 이점이 있나요?**  
 A4: Aspose.Slides는 PowerPoint의 기본 옵션을 넘어 자동화 및 사용자 정의를 위한 광범위한 프로그래밍 기능을 제공합니다.
-**질문 5: 스크립트의 오류를 해결하려면 어떻게 해야 하나요?**
+
+**질문 5: 스크립트의 오류를 해결하려면 어떻게 해야 하나요?**  
 A5: Python 디버깅 도구를 사용하고 Aspose 설명서를 참조하여 오류 메시지를 효과적으로 해결하세요.
+
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/slides/python-net/)
 - [라이브러리 다운로드](https://releases.aspose.com/slides/python-net/)

@@ -86,16 +86,22 @@ Otimizar o desempenho é fundamental ao trabalhar com apresentações grandes:
 ## Conclusão
 Agora, você já deve ter uma compreensão clara de como converter apresentações do PowerPoint para HTML usando o Aspose.Slides para Java. Esta ferramenta poderosa permite que você preserve as anotações do orador em seus documentos da web, aprimorando seu valor informativo. Para explorar mais a fundo, considere experimentar os recursos e integrações adicionais oferecidos pelo Aspose.Slides.
 ## Seção de perguntas frequentes
-**P1: Qual é a principal vantagem de converter PPTX para HTML usando o Aspose.Slides?**
-R1: Ele permite que você mantenha as notas do palestrante em formatos adequados para a web, ao mesmo tempo em que garante alta compatibilidade entre diferentes navegadores.
-**P2: Posso usar esse método para apresentações com animações complexas?**
-R2: Embora efeitos de animação básicos sejam suportados, animações complexas podem não ser renderizadas perfeitamente em HTML.
-**T3: Como lidar com apresentações grandes sem ter problemas de memória?**
-A3: Descarte o `Presentation` objeto após salvar e otimizar as configurações do ambiente Java para gerenciar recursos de forma eficaz.
-**Q4: É possível personalizar os layouts das notas além da opção BottomFull?**
-R4: Sim, o Aspose.Slides oferece várias opções de layout que você pode explorar na documentação.
-**P5: O que devo fazer se meus arquivos HTML convertidos parecerem diferentes dos slides originais?**
-A5: Verifique seu `HtmlOptions` configurações e certifique-se de que todas as configurações estejam alinhadas com o formato de saída desejado.
+
+**Qual é a principal vantagem de converter PPTX para HTML usando o Aspose.Slides?**  
+Ele permite que você mantenha as notas do palestrante em formatos adequados para a web, ao mesmo tempo em que garante alta compatibilidade entre diferentes navegadores.
+
+**Posso usar esse método para apresentações com animações complexas?**  
+Embora efeitos de animação básicos sejam suportados, animações complexas podem não ser renderizadas perfeitamente em HTML.
+
+**Como lidar com apresentações grandes sem ter problemas de memória?**  
+Descarte o `Presentation` objeto após salvar e otimizar as configurações do ambiente Java para gerenciar recursos de forma eficaz.
+
+**É possível personalizar os layouts das notas além da opção BottomFull?**  
+Sim, o Aspose.Slides oferece várias opções de layout que você pode explorar na documentação.
+
+**O que devo fazer se meus arquivos HTML convertidos parecerem diferentes dos slides originais?**  
+Verifique seu `HtmlOptions` configurações e certifique-se de que todas as configurações estejam alinhadas com o formato de saída desejado.
+
 ## Recursos
 - **Documentação:** [Aspose.Slides para Referência Java](https://reference.aspose.com/slides/java/)
 - **Download:** [Downloads dos últimos lançamentos](https://releases.aspose.com/slides/java/)

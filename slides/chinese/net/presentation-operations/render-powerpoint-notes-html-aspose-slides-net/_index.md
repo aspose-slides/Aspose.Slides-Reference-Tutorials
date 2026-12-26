@@ -95,16 +95,22 @@ pres.Save(outputDir + "/Output.html", SaveFormat.Html, opt);
 - 探索 Aspose.Slides 的其他功能以实现高级文档操作。
 准备好尝试了吗？立即开始转换您的演示文稿！
 ## 常见问题解答部分
-**问题 1：我可以使用此方法转换没有注释的幻灯片吗？**
+
+**我可以使用此方法转换没有注释的幻灯片吗？**  
 是的，只需调整 `NotesPosition` 或省略注释配置 `HtmlOptions`。
-**问题 2：如何高效地处理大型演示文稿？**
+
+**如何高效地处理大型演示文稿？**  
 考虑将演示文稿分解成更小的部分并按顺序处理它们。
-**Q3：转换过程中常见的错误有哪些？**
+
+**转换过程中常见的错误有哪些？**  
 常见问题包括文件路径不正确和权限不足。请确保您的设置正确，以避免这些问题。
-**Q4：是否可以进一步定制 HTML 输出？**
+
+**是否可以进一步定制 HTML 输出？**  
 是的，Aspose.Slides 为生成的 HTML 提供了广泛的自定义选项。
-**Q5：如何了解有关 Aspose.Slides 功能的更多信息？**
+
+**如何了解有关 Aspose.Slides 功能的更多信息？**  
 参观他们的 [文档](https://reference.aspose.com/slides/net/) 以获得全面的指南和 API 参考。
+
 ## 资源
 - **文档**： [Aspose.Slides .NET 文档](https://reference.aspose.com/slides/net/)
 - **下载**： [最新发布](https://releases.aspose.com/slides/net/)

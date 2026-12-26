@@ -139,16 +139,21 @@ Je weet nu hoe je vormen uit PowerPoint-dia's naar SVG-formaat kunt exporteren m
 Implementeer deze oplossing vandaag nog in uw projecten en verbeter de manier waarop u met grafische content omgaat!
 
 ## FAQ-sectie
-**1. Kan ik meerdere vormen tegelijk exporteren?**
-   - Ja, herhaal de `slide.Shapes` verzameling om elke vorm afzonderlijk te exporteren.
-**2. Wat moet ik doen als mijn SVG-bestand niet correct wordt weergegeven?**
-   - Controleer of de geëxporteerde SVG-code geldig en compatibel is met uw weergavetoepassing.
-**3. Is Aspose.Slides geschikt voor commercieel gebruik?**
-   - Absoluut! Een gekochte licentie staat volledige commerciële implementatie toe.
-**4. Hoe kan ik de prestaties optimaliseren bij grote presentaties?**
-   - Efficiënt geheugenbeheer en efficiënte verwijdering van bronnen zijn essentieel; maak gebruik van de `using` verklaring effectief.
-**5. Kan ik exporteren naar andere formaten dan SVG?**
-   - Ja, Aspose.Slides ondersteunt verschillende afbeelding- en documentformaten voor het exporteren van inhoud.
+
+**1. Kan ik meerdere vormen tegelijk exporteren?**  
+Ja, herhaal de `slide.Shapes` verzameling om elke vorm afzonderlijk te exporteren.
+
+**2. Wat moet ik doen als mijn SVG-bestand niet correct wordt weergegeven?**  
+Controleer of de geëxporteerde SVG-code geldig en compatibel is met uw weergavetoepassing.
+
+**3. Is Aspose.Slides geschikt voor commercieel gebruik?**  
+Absoluut! Een gekochte licentie staat volledige commerciële implementatie toe.
+
+**4. Hoe kan ik de prestaties optimaliseren bij grote presentaties?**  
+Efficiënt geheugenbeheer en efficiënte verwijdering van bronnen zijn essentieel; maak gebruik van de `using` verklaring effectief.
+
+**5. Kan ik exporteren naar andere formaten dan SVG?**  
+Ja, Aspose.Slides ondersteunt verschillende afbeelding- en documentformaten voor het exporteren van inhoud.
 
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/net/).

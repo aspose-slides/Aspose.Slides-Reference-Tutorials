@@ -86,16 +86,22 @@ Büyük sunumlarla çalışırken performansı optimize etmek çok önemlidir:
 ## Çözüm
 Artık Aspose.Slides for Java kullanarak PowerPoint sunumlarını HTML'ye nasıl dönüştüreceğiniz konusunda net bir anlayışa sahip olmalısınız. Bu güçlü araç, web belgelerinizde konuşmacı notlarını korumanıza ve bilgi değerlerini artırmanıza olanak tanır. Daha fazla araştırma için Aspose.Slides tarafından sunulan ek özellikler ve entegrasyonlarla denemeler yapmayı düşünün.
 ## SSS Bölümü
-**S1: PPTX'i Aspose.Slides kullanarak HTML'e dönüştürmenin temel avantajı nedir?**
-C1: Farklı tarayıcılar arasında yüksek uyumluluk sağlayarak konuşmacı notlarını web dostu formatlarda saklamanıza olanak tanır.
-**S2: Karmaşık animasyonların olduğu sunumlarda bu yöntemi kullanabilir miyim?**
-C2: Temel animasyon efektleri desteklense de, karmaşık animasyonlar HTML'de mükemmel şekilde oluşturulamayabilir.
-**S3: Bellek sorunları yaşamadan büyük sunumları nasıl yönetebilirim?**
-A3: Şunları bertaraf edin: `Presentation` Nesneyi kaydettikten sonra Java ortam ayarlarınızı optimize edin ve kaynaklarınızı etkili bir şekilde yönetin.
-**S4: Not düzenlerini BottomFull seçeneğinden daha fazla özelleştirmek mümkün müdür?**
-C4: Evet, Aspose.Slides belgelerinde inceleyebileceğiniz çeşitli düzen seçenekleri sunar.
-**S5: Dönüştürülen HTML dosyalarım orijinal slaytlardan farklı görünüyorsa ne yapmalıyım?**
-A5: Kontrol edin `HtmlOptions` Ayarlarınızı yapın ve tüm yapılandırmaların istediğiniz çıktı biçimine uygun olduğundan emin olun.
+
+**S1: PPTX'i Aspose.Slides kullanarak HTML'e dönüştürmenin temel avantajı nedir?**  
+Farklı tarayıcılar arasında yüksek uyumluluk sağlayarak konuşmacı notlarını web dostu formatlarda saklamanıza olanak tanır.
+
+**S2: Karmaşık animasyonların olduğu sunumlarda bu yöntemi kullanabilir miyim?**  
+Temel animasyon efektleri desteklense de, karmaşık animasyonlar HTML'de mükemmel şekilde oluşturulamayabilir.
+
+**S3: Bellek sorunları yaşamadan büyük sunumları nasıl yönetebilirim?**  
+Şunları bertaraf edin: `Presentation` Nesneyi kaydettikten sonra Java ortam ayarlarınızı optimize edin ve kaynaklarınızı etkili bir şekilde yönetin.
+
+**S4: Not düzenlerini BottomFull seçeneğinden daha fazla özelleştirmek mümkün müdür?**  
+Evet, Aspose.Slides belgelerinde inceleyebileceğiniz çeşitli düzen seçenekleri sunar.
+
+**S5: Dönüştürülen HTML dosyalarım orijinal slaytlardan farklı görünüyorsa ne yapmalıyım?**  
+Kontrol edin `HtmlOptions` Ayarlarınızı yapın ve tüm yapılandırmaların istediğiniz çıktı biçimine uygun olduğundan emin olun.
+
 ## Kaynaklar
 - **Belgeler:** [Java Referansı için Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **İndirmek:** [Son Sürüm İndirmeleri](https://releases.aspose.com/slides/java/)

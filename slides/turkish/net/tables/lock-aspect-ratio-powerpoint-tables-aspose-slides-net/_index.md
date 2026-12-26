@@ -85,16 +85,22 @@ Aspose.Slides ile çalışırken şu ipuçlarını aklınızda bulundurun:
 Aspose.Slides kullanarak tabloların en boy oranını nasıl kilitleyeceğinizi ve kilidini nasıl açacağınızı öğrenerek, PowerPoint sunumlarınızın amaçlanan tasarım bütünlüğünü korumasını sağlayabilirsiniz. Bu kılavuz, bu özelliği C#'ta uygulamak için adım adım bir yaklaşım sağlamıştır.
 Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için kapsamlı belgelerini incelemeyi veya slayt geçişleri ve animasyonlar gibi ek özellikleri denemeyi düşünebilirsiniz.
 ## SSS Bölümü
-**S1: Aspose.Slides for .NET'i nasıl yüklerim?**
-C1: Projenize entegre etmek için .NET CLI, Paket Yöneticisi veya NuGet UI aracılığıyla sağlanan kurulum yöntemlerini kullanın.
-**S2: Tablolar dışındaki şekillerin en boy oranını kilitleyebilir miyim?**
-C2: Evet, bu özellik PowerPoint'te desteklenen tüm şekil türleri için geçerlidir.
-**S3: Tablom beklendiği gibi yeniden boyutlandırılmıyorsa ne yapmalıyım?**
-C3: Tablonun doğru bir şekilde tanımlandığını ve çakışan slayt öğelerinin tabloyu etkilemediğini kontrol edin.
-**S4: Aspose.Slides için lisansları nasıl yönetebilirim?**
-A4: Ücretsiz denemeyle başlayın veya Aspose'dan geçici bir lisans edinin. Uzun vadeli kullanım için bir lisans satın almayı düşünün.
-**S5: Aspose.Slides'ı .NET uygulamalarında kullanmak için en iyi performans uygulamaları var mı?**
-C5: Sadece gerekli öğeleri işleyerek optimizasyon yapın ve uygun imha desenleriyle verimli bellek yönetimini sağlayın.
+
+**S1: Aspose.Slides for .NET'i nasıl yüklerim?**  
+Projenize entegre etmek için .NET CLI, Paket Yöneticisi veya NuGet UI aracılığıyla sağlanan kurulum yöntemlerini kullanın.
+
+**S2: Tablolar dışındaki şekillerin en boy oranını kilitleyebilir miyim?**  
+Evet, bu özellik PowerPoint'te desteklenen tüm şekil türleri için geçerlidir.
+
+**S3: Tablom beklendiği gibi yeniden boyutlandırılmıyorsa ne yapmalıyım?**  
+Tablonun doğru bir şekilde tanımlandığını ve çakışan slayt öğelerinin tabloyu etkilemediğini kontrol edin.
+
+**S4: Aspose.Slides için lisansları nasıl yönetebilirim?**  
+Ücretsiz denemeyle başlayın veya Aspose'dan geçici bir lisans edinin. Uzun vadeli kullanım için bir lisans satın almayı düşünün.
+
+**S5: Aspose.Slides'ı .NET uygulamalarında kullanmak için en iyi performans uygulamaları var mı?**  
+Sadece gerekli öğeleri işleyerek optimizasyon yapın ve uygun imha desenleriyle verimli bellek yönetimini sağlayın.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/net/)

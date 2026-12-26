@@ -144,16 +144,21 @@ You now know how to export shapes from PowerPoint slides into SVG format using A
 Implement this solution in your projects today to enhance how you handle graphical content!
 
 ## FAQ Section
-**1. Can I export multiple shapes at once?**
-   - Yes, iterate over the `slide.Shapes` collection to export each shape individually.
-**2. What if my SVG file isn’t displaying correctly?**
-   - Verify that the exported SVG code is valid and compatible with your viewing application.
-**3. Is Aspose.Slides suitable for commercial use?**
-   - Absolutely! A purchased license allows full commercial deployment.
-**4. How can I optimize performance when dealing with large presentations?**
-   - Efficient memory management and resource disposal are key; utilize the `using` statement effectively.
-**5. Can I export to other formats besides SVG?**
-   - Yes, Aspose.Slides supports various image and document formats for exporting content.
+
+**1. Can I export multiple shapes at once?**  
+Yes, iterate over the `slide.Shapes` collection to export each shape individually.
+
+**2. What if my SVG file isn’t displaying correctly?**  
+Verify that the exported SVG code is valid and compatible with your viewing application.
+
+**3. Is Aspose.Slides suitable for commercial use?**  
+Absolutely! A purchased license allows full commercial deployment.
+
+**4. How can I optimize performance when dealing with large presentations?**  
+Efficient memory management and resource disposal are key; utilize the `using` statement effectively.
+
+**5. Can I export to other formats besides SVG?**  
+Yes, Aspose.Slides supports various image and document formats for exporting content.
 
 ## Resources
 - **Documentation**: Explore comprehensive guides at [Aspose Documentation](https://reference.aspose.com/slides/net/).

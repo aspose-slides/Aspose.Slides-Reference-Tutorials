@@ -105,16 +105,21 @@ Most már megtanultad, hogyan lehet hangot kinyerni egy PowerPoint dia idővonal
 Az Aspose.Slides képességeinek további felfedezéséhez vagy a .NET fejlesztés mélyebb megismeréséhez érdemes kipróbálni a könyvtár más funkcióit. Kezdje azzal, hogy integrálja ezt a megoldást a projektjeibe még ma!
 
 ## GYIK szekció
-**K: Hogyan biztosíthatom a kompatibilitást a régebbi PowerPoint verziókkal?**
-A: A kibontott hangfájlok kompatibilitásának ellenőrzése érdekében tesztelje a különböző PowerPoint-verziókban.
-**K: Milyen korlátai vannak az Aspose.Slides for .NET használatának?**
-V: Bár hatékonyak, előfordulhat, hogy egyes speciális PowerPoint-funkciók nem teljesen támogatottak. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
-**K: Ki tudom vonni a hangot egy prezentáció összes diájából?**
-V: Igen, ismételje meg az egyes diákon, és alkalmazza a kinyerési folyamatot a fent bemutatottakhoz hasonlóan.
-**K: Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**
-A: A fájlokat kisebb szegmensekben dolgozza fel, vagy optimalizálja a kódját a memóriahasználat hatékony kezelése érdekében.
-**K: Hol találok támogatást, ha problémákba ütközöm?**
-V: A [Aspose Fórum](https://forum.aspose.com/c/slides/11) nagyszerű forrás a hibaelhárításhoz és a közösségi tanácsadáshoz.
+
+**K: Hogyan biztosíthatom a kompatibilitást a régebbi PowerPoint verziókkal?**  
+A kibontott hangfájlok kompatibilitásának ellenőrzése érdekében tesztelje a különböző PowerPoint-verziókban.
+
+**K: Milyen korlátai vannak az Aspose.Slides for .NET használatának?**  
+Bár hatékonyak, előfordulhat, hogy egyes speciális PowerPoint-funkciók nem teljesen támogatottak. Ellenőrizze a [dokumentáció](https://reference.aspose.com/slides/net/) a részletekért.
+
+**K: Ki tudom vonni a hangot egy prezentáció összes diájából?**  
+Igen, ismételje meg az egyes diákon, és alkalmazza a kinyerési folyamatot a fent bemutatottakhoz hasonlóan.
+
+**K: Hogyan kezelhetem hatékonyan a nagyméretű PowerPoint fájlokat?**  
+A fájlokat kisebb szegmensekben dolgozza fel, vagy optimalizálja a kódját a memóriahasználat hatékony kezelése érdekében.
+
+**K: Hol találok támogatást, ha problémákba ütközöm?**  
+A [Aspose Fórum](https://forum.aspose.com/c/slides/11) nagyszerű forrás a hibaelhárításhoz és a közösségi tanácsadáshoz.
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutató a következő címen: [Aspose dokumentáció](https://reference.aspose.com/slides/net/)

@@ -105,15 +105,20 @@ Bây giờ bạn đã biết cách trích xuất âm thanh từ dòng thời gia
 Để khám phá thêm các khả năng của Aspose.Slides hoặc tìm hiểu sâu hơn về phát triển .NET, hãy cân nhắc thử nghiệm các tính năng khác của thư viện. Bắt đầu bằng cách tích hợp giải pháp này vào các dự án của bạn ngay hôm nay!
 
 ## Phần Câu hỏi thường gặp
-**H: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản PowerPoint cũ hơn?**
+
+**H: Làm thế nào để đảm bảo khả năng tương thích với các phiên bản PowerPoint cũ hơn?**  
 A: Kiểm tra các tệp âm thanh được trích xuất trên nhiều phiên bản PowerPoint khác nhau để xác nhận khả năng tương thích.
-**H: Những hạn chế của Aspose.Slides dành cho .NET là gì?**
+
+**H: Những hạn chế của Aspose.Slides dành cho .NET là gì?**  
 A: Mặc dù mạnh mẽ, một số tính năng nâng cao của PowerPoint có thể không được hỗ trợ đầy đủ. Kiểm tra [tài liệu](https://reference.aspose.com/slides/net/) để biết thêm chi tiết.
-**H: Tôi có thể trích xuất âm thanh từ tất cả các slide trong bài thuyết trình không?**
+
+**H: Tôi có thể trích xuất âm thanh từ tất cả các slide trong bài thuyết trình không?**  
 A: Có, hãy lặp lại từng slide và áp dụng quy trình trích xuất tương tự như những gì đã trình bày ở trên.
-**H: Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**
+
+**H: Làm thế nào để xử lý các tập tin PowerPoint lớn một cách hiệu quả?**  
 A: Xử lý tệp thành các phân đoạn nhỏ hơn hoặc tối ưu hóa mã của bạn để quản lý việc sử dụng bộ nhớ hiệu quả.
-**H: Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
+
+**H: Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**  
 A: Cái [Diễn đàn Aspose](https://forum.aspose.com/c/slides/11) là nguồn tài nguyên tuyệt vời để khắc phục sự cố và tư vấn cộng đồng.
 
 ## Tài nguyên

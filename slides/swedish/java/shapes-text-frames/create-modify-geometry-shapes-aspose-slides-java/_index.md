@@ -114,14 +114,19 @@ Att följa dessa bästa metoder hjälper till att upprätthålla smidig drift oc
 I den här handledningen har du lärt dig hur du skapar en ny presentation och lägger till eller ändrar geometriska former med hjälp av Aspose.Slides för Java. Genom att implementera stegen som beskrivs ovan kan du förbättra dina presentationer programmatiskt med sofistikerade designer.
 För att utforska Aspose.Slides möjligheter ytterligare kan du experimentera med olika formtyper och konfigurationer. Om du har frågor eller behöver ytterligare support kan du kolla in resurserna nedan.
 ## FAQ-sektion
-**1. Hur lägger jag till andra former förutom rektanglar?**
+
+**1. Hur lägger jag till andra former förutom rektanglar?**  
 Du kan använda olika `ShapeType` konstanter som `Ellipse`, `Triangle`, etc., för att skapa olika geometrier.
-**2. Vad händer om min presentationsfil inte sparas korrekt?**
+
+**2. Vad händer om min presentationsfil inte sparas korrekt?**  
 Se till att du har skrivbehörighet för utdatakatalogen och kontrollera om det finns några undantag under sparningsåtgärderna.
-**3. Kan jag ändra befintliga bilder eller former i en laddad presentation?**
+
+**3. Kan jag ändra befintliga bilder eller former i en laddad presentation?**  
 Ja, du kan komma åt bilder via deras index och manipulera deras egenskaper på samma sätt som nya bilder skapas.
-**4. Hur hanterar jag stora presentationer effektivt?**
+
+**4. Hur hanterar jag stora presentationer effektivt?**  
 Överväg att bearbeta bilder i omgångar och använd minneseffektiva metoder enligt beskrivningen i prestandaavsnittet.
-**5. Var kan jag hitta fler exempel på hur man använder Aspose.Slides för Java?**
+
+**5. Var kan jag hitta fler exempel på hur man använder Aspose.Slides för Java?**  
 Besök [Aspose-dokumentation](https://reference.aspose.com/slides/java/) för omfattande guider och exempelkod.
 Vi hoppas att du tyckte att den här handledningen var hjälpsam. Lycka till med kodningen!

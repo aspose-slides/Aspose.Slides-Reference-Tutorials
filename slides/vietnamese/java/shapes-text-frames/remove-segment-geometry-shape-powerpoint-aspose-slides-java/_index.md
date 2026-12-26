@@ -102,16 +102,22 @@ Khi làm việc với Aspose.Slides for Java, hãy ghi nhớ những mẹo về 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác các hình dạng hình học trong các bài thuyết trình PowerPoint bằng Aspose.Slides for Java. Khả năng này cho phép kiểm soát chính xác các thiết kế slide của bạn và có thể là một công cụ mạnh mẽ trong việc tạo các bài thuyết trình trông chuyên nghiệp.
 Để khám phá thêm, hãy cân nhắc tìm hiểu các tính năng thao tác hình dạng khác do Aspose.Slides cung cấp. Hãy thử triển khai giải pháp này trong dự án tiếp theo của bạn!
 ## Phần Câu hỏi thường gặp
-**H: Aspose.Slides for Java là gì?**
+
+**H: Aspose.Slides for Java là gì?**  
 A: Đây là thư viện cho phép các nhà phát triển tạo và thao tác các bài thuyết trình PowerPoint theo chương trình bằng Java.
-**H: Tôi có thể xóa nhiều phân đoạn cùng lúc không?**
+
+**H: Tôi có thể xóa nhiều phân đoạn cùng lúc không?**  
 A: Vâng, bạn có thể gọi `removeAt()` trong một vòng lặp cho mỗi chỉ mục phân đoạn mà bạn muốn xóa.
-**H: Làm thế nào để bắt đầu sử dụng Aspose.Slides cho Java?**
+
+**H: Làm thế nào để bắt đầu sử dụng Aspose.Slides cho Java?**  
 A: Bắt đầu bằng cách thiết lập như hiển thị ở trên, sử dụng Maven hoặc Gradle hoặc tải trực tiếp từ trang web chính thức.
-**H: Có hỗ trợ các định dạng tệp khác ngoài PPTX không?**
+
+**H: Có hỗ trợ các định dạng tệp khác ngoài PPTX không?**  
 A: Có, Aspose.Slides hỗ trợ nhiều định dạng trình bày khác nhau bao gồm PDF và xuất hình ảnh.
-**H: Tôi có thể sử dụng Aspose.Slides cho Java trong một dự án thương mại không?**
+
+**H: Tôi có thể sử dụng Aspose.Slides cho Java trong một dự án thương mại không?**  
 A: Hoàn toàn được. Hãy mua hoặc xin giấy phép tạm thời để đảm bảo đầy đủ chức năng cho dự án của bạn.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Java API Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Tải về**: [Bản phát hành Aspose.Slides mới nhất](https://releases.aspose.com/slides/java/)

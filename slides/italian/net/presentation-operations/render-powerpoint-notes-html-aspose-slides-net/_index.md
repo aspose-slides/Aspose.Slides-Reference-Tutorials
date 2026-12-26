@@ -95,16 +95,22 @@ Seguendo questa guida, hai imparato a convertire le note di PowerPoint in HTML u
 - Esplora altre funzionalità di Aspose.Slides per la manipolazione avanzata dei documenti.
 Pronti a provarlo? Iniziate a convertire le vostre presentazioni oggi stesso!
 ## Sezione FAQ
-**D1: Posso convertire diapositive senza note utilizzando questo metodo?**
+
+**D1: Posso convertire diapositive senza note utilizzando questo metodo?**  
 Sì, basta regolare il `NotesPosition` o omettere la configurazione delle note in `HtmlOptions`.
-**D2: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
+
+**D2: Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
 Si consiglia di suddividere la presentazione in parti più piccole ed elaborarle in sequenza.
-**D3: Quali sono alcuni errori comuni durante la conversione?**
+
+**D3: Quali sono alcuni errori comuni durante la conversione?**  
 Problemi comuni includono percorsi di file errati e permessi insufficienti. Assicurati che la configurazione sia corretta per evitarli.
-**D4: È possibile personalizzare ulteriormente l'output HTML?**
+
+**D4: È possibile personalizzare ulteriormente l'output HTML?**  
 Sì, Aspose.Slides offre ampie possibilità di personalizzazione per l'HTML risultante.
-**D5: Come posso saperne di più sulle funzionalità di Aspose.Slides?**
+
+**D5: Come posso saperne di più sulle funzionalità di Aspose.Slides?**  
 Visita il loro [documentazione](https://reference.aspose.com/slides/net/) per guide complete e riferimenti API.
+
 ## Risorse
 - **Documentazione**: [Documentazione .NET di Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Scaricamento**: [Ultime uscite](https://releases.aspose.com/slides/net/)

@@ -114,14 +114,19 @@ Seguendo queste buone pratiche, potrai garantire il corretto funzionamento e l'u
 In questo tutorial, hai imparato come creare una nuova presentazione e aggiungere o modificare forme geometriche utilizzando Aspose.Slides per Java. Implementando i passaggi descritti sopra, puoi migliorare le tue presentazioni a livello di codice con design sofisticati.
 Per esplorare ulteriormente le funzionalità di Aspose.Slides, prova a sperimentare diversi tipi di forme e configurazioni. Per domande o ulteriore supporto, consulta le risorse fornite di seguito.
 ## Sezione FAQ
-**1. Come posso aggiungere altre forme oltre ai rettangoli?**
+
+**1. Come posso aggiungere altre forme oltre ai rettangoli?**  
 Puoi utilizzare vari `ShapeType` costanti come `Ellipse`, `Triangle`, ecc., per creare geometrie diverse.
-**2. Cosa succede se il file della mia presentazione non viene salvato correttamente?**
+
+**2. Cosa succede se il file della mia presentazione non viene salvato correttamente?**  
 Assicuratevi di avere i permessi di scrittura per la directory di output e controllate eventuali eccezioni durante le operazioni di salvataggio.
-**3. Posso modificare diapositive o forme esistenti in una presentazione caricata?**
+
+**3. Posso modificare diapositive o forme esistenti in una presentazione caricata?**  
 Sì, è possibile accedere alle diapositive tramite il loro indice e manipolarne le proprietà in modo simile a come si creano quelle nuove.
-**4. Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**
+
+**4. Come posso gestire in modo efficiente le presentazioni di grandi dimensioni?**  
 Si consiglia di elaborare le diapositive in batch e di utilizzare pratiche che consentano di utilizzare molta memoria, come descritto nella sezione sulle prestazioni.
-**5. Dove posso trovare altri esempi di utilizzo di Aspose.Slides per Java?**
+
+**5. Dove posso trovare altri esempi di utilizzo di Aspose.Slides per Java?**  
 Visita [Documentazione di Aspose](https://reference.aspose.com/slides/java/) per guide complete e codici di esempio.
 Speriamo che questo tutorial ti sia stato utile. Buona programmazione!

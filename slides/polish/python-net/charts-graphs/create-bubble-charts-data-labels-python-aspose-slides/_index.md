@@ -118,13 +118,18 @@ Teraz wiesz, jak tworzyć wykresy bąbelkowe z etykietami danych za pomocą Aspo
 - Odkryj więcej opcji dostosowywania w [Dokumentacja Aspose](https://reference.aspose.com/slides/python-net/).
 Gotowy, aby to wypróbować? Wdróż to rozwiązanie w swoich projektach i zwiększ swoje możliwości wizualizacji danych!
 ## Sekcja FAQ
-**P1: Czym jest Aspose.Slides dla języka Python?**
-A: Jest to biblioteka umożliwiająca programistom programistyczne modyfikowanie prezentacji PowerPoint.
-**P2: Czy mogę używać Aspose.Slides z innymi językami programowania?**
-A: Tak, obsługuje .NET, Java i inne. Sprawdź [Tutaj](https://reference.aspose.com/slides/).
-**P3: Jak uzyskać tymczasową licencję zapewniającą pełny dostęp do funkcji?**
-A: Złóż wniosek za pośrednictwem [strona zakupu](https://purchase.aspose.com/temporary-license/).
-**P4: Jakie typy wykresów można tworzyć za pomocą Aspose.Slides?**
-A: Obsługuje różne wykresy, w tym bąbelkowe, słupkowe, liniowe i inne.
-**P5: Jak zaktualizować istniejące etykiety danych na wykresie?**
-A: Modyfikuj `value_from_cell` właściwość wskazująca na nowe wartości komórek, jak pokazano powyżej.
+
+**P1: Czym jest Aspose.Slides dla języka Python?**  
+A1: Jest to biblioteka umożliwiająca programistom programistyczne modyfikowanie prezentacji PowerPoint.
+
+**P2: Czy mogę używać Aspose.Slides z innymi językami programowania?**  
+A2: Tak, obsługuje .NET, Java i inne. Sprawdź [Tutaj](https://reference.aspose.com/slides/).
+
+**P3: Jak uzyskać tymczasową licencję zapewniającą pełny dostęp do funkcji?**  
+A3: Złóż wniosek za pośrednictwem [strona zakupu](https://purchase.aspose.com/temporary-license/).
+
+**P4: Jakie typy wykresów można tworzyć za pomocą Aspose.Slides?**  
+A4: Obsługuje różne wykresy, w tym bąbelkowe, słupkowe, liniowe i inne.
+
+**P5: Jak zaktualizować istniejące etykiety danych na wykresie?**  
+A5: Modyfikuj `value_from_cell` właściwość wskazująca na nowe wartości komórek, jak pokazano powyżej.

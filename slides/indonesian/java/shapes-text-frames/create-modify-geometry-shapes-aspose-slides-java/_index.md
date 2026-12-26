@@ -114,14 +114,19 @@ Mengikuti praktik terbaik ini akan membantu menjaga kelancaran operasi dan peman
 Dalam tutorial ini, Anda telah mempelajari cara membuat presentasi baru dan menambahkan atau memodifikasi bentuk geometri menggunakan Aspose.Slides untuk Java. Dengan menerapkan langkah-langkah yang diuraikan di atas, Anda dapat menyempurnakan presentasi Anda secara terprogram dengan desain yang canggih.
 Untuk lebih mengeksplorasi kemampuan Aspose.Slides, cobalah bereksperimen dengan berbagai jenis dan konfigurasi bentuk. Jika Anda memiliki pertanyaan atau memerlukan dukungan tambahan, lihat sumber daya yang disediakan di bawah ini.
 ## Bagian FAQ
-**1. Bagaimana cara menambahkan bentuk lain selain persegi panjang?**
+
+**1. Bagaimana cara menambahkan bentuk lain selain persegi panjang?**  
 Anda dapat menggunakan berbagai `ShapeType` konstanta seperti `Ellipse`Bahasa Indonesia: `Triangle`, dll., untuk membuat geometri yang berbeda.
-**2. Bagaimana jika file presentasi saya tidak tersimpan dengan benar?**
+
+**2. Bagaimana jika file presentasi saya tidak tersimpan dengan benar?**  
 Pastikan Anda memiliki izin menulis untuk direktori keluaran dan periksa setiap pengecualian selama operasi penyimpanan.
-**3. Dapatkah saya memodifikasi slide atau bentuk yang ada dalam presentasi yang dimuat?**
+
+**3. Dapatkah saya memodifikasi slide atau bentuk yang ada dalam presentasi yang dimuat?**  
 Ya, akses slide melalui indeksnya dan manipulasi propertinya serupa dengan cara membuat slide baru.
-**4. Bagaimana cara menangani presentasi besar secara efisien?**
+
+**4. Bagaimana cara menangani presentasi besar secara efisien?**  
 Pertimbangkan untuk memproses slide secara berkelompok dan manfaatkan praktik hemat memori seperti dijelaskan di bagian kinerja.
-**5. Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides untuk Java?**
+
+**5. Di mana saya dapat menemukan lebih banyak contoh penggunaan Aspose.Slides untuk Java?**  
 Mengunjungi [Dokumentasi Aspose](https://reference.aspose.com/slides/java/) untuk panduan lengkap dan contoh kode.
 Kami harap tutorial ini bermanfaat bagi Anda. Selamat membuat kode!

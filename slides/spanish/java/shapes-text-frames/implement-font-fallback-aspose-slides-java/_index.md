@@ -97,16 +97,22 @@ Al trabajar con Aspose.Slides, tenga en cuenta lo siguiente para obtener un rend
 ## Conclusión
 Has aprendido a configurar reglas de reserva de fuentes personalizadas con Aspose.Slides para Java, lo que mejora la consistencia y la calidad de tus presentaciones, especialmente en contextos multilingües. Para explorar Aspose.Slides en profundidad, considera explorar funciones adicionales como la manipulación de diapositivas o la integración de gráficos. Experimenta con diferentes configuraciones para ver cómo afectan la apariencia de tu presentación.
 ## Sección de preguntas frecuentes
-**P1: ¿Qué pasa si no hay una fuente alternativa disponible en mi sistema?**
-A1: Asegúrese de que las fuentes especificadas estén instaladas. Como alternativa, elija alternativas más comunes.
-**P2: ¿Cómo actualizo Aspose.Slides a una versión más nueva?**
-A2: Modifique su configuración de Maven o Gradle para que apunte a la última versión de [Sitio oficial de Aspose](https://releases.aspose.com/slides/java/).
-**P3: ¿Puedo usar esto con otras bibliotecas de Java?**
-A3: Sí, Aspose.Slides funciona bien con otros frameworks de Java. Para garantizar la compatibilidad, revise la documentación de la biblioteca.
-**P4: ¿Existen limitaciones para las reglas de respaldo de fuentes?**
-A4: Las reglas de respaldo de fuentes están limitadas por las fuentes instaladas en su sistema y su compatibilidad con Unicode.
-**Q5: ¿Cómo gestiono las licencias para uso comercial?**
-A5: Para aplicaciones comerciales, compre una licencia de [Página de compra de Aspose](https://purchase.aspose.com/buy).
+
+**¿Qué pasa si no hay una fuente alternativa disponible en mi sistema?**  
+A: Asegúrese de que las fuentes especificadas estén instaladas. Como alternativa, elija alternativas más comunes.
+
+**¿Cómo actualizo Aspose.Slides a una versión más nueva?**  
+A: Modifique su configuración de Maven o Gradle para que apunte a la última versión de [Sitio oficial de Aspose](https://releases.aspose.com/slides/java/).
+
+**¿Puedo usar esto con otras bibliotecas de Java?**  
+A: Sí, Aspose.Slides funciona bien con otros frameworks de Java. Para garantizar la compatibilidad, revise la documentación de la biblioteca.
+
+**¿Existen limitaciones para las reglas de respaldo de fuentes?**  
+A: Las reglas de respaldo de fuentes están limitadas por las fuentes instaladas en su sistema y su compatibilidad con Unicode.
+
+**¿Cómo gestiono las licencias para uso comercial?**  
+A: Para aplicaciones comerciales, compre una licencia de [Página de compra de Aspose](https://purchase.aspose.com/buy).
+
 ## Recursos
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose.Slides](https://releases.aspose.com/slides/java/).

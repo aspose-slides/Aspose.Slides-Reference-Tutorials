@@ -86,16 +86,22 @@ Tối ưu hóa hiệu suất là chìa khóa khi làm việc với các bài thu
 ## Phần kết luận
 Đến bây giờ, bạn hẳn đã hiểu rõ cách chuyển đổi bài thuyết trình PowerPoint sang HTML bằng Aspose.Slides for Java. Công cụ mạnh mẽ này cho phép bạn lưu giữ ghi chú của người nói trong tài liệu web của mình, nâng cao giá trị thông tin của chúng. Để khám phá thêm, hãy cân nhắc thử nghiệm các tính năng và tích hợp bổ sung do Aspose.Slides cung cấp.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Lợi ích chính của việc chuyển đổi PPTX sang HTML bằng Aspose.Slides là gì?**
-A1: Cho phép bạn lưu giữ ghi chú của diễn giả ở định dạng thân thiện với web đồng thời đảm bảo khả năng tương thích cao trên nhiều trình duyệt khác nhau.
-**Câu hỏi 2: Tôi có thể sử dụng phương pháp này cho các bài thuyết trình có hình ảnh động phức tạp không?**
-A2: Mặc dù các hiệu ứng hoạt hình cơ bản được hỗ trợ, nhưng các hoạt hình phức tạp có thể không hiển thị hoàn hảo trong HTML.
-**Câu hỏi 3: Làm thế nào để xử lý các bài thuyết trình lớn mà không gặp phải vấn đề về bộ nhớ?**
-A3: Vứt bỏ `Presentation` đối tượng sau khi lưu và tối ưu hóa cài đặt môi trường Java của bạn để quản lý tài nguyên hiệu quả.
-**Câu hỏi 4: Có thể tùy chỉnh bố cục ghi chú xa hơn tùy chọn BottomFull không?**
-A4: Có, Aspose.Slides cung cấp nhiều tùy chọn bố cục khác nhau mà bạn có thể khám phá trong tài liệu của họ.
-**Câu hỏi 5: Tôi phải làm gì nếu tệp HTML đã chuyển đổi của tôi trông khác so với slide gốc?**
-A5: Kiểm tra của bạn `HtmlOptions` cài đặt và đảm bảo tất cả cấu hình phù hợp với định dạng đầu ra mong muốn của bạn.
+
+**Câu hỏi 1: Lợi ích chính của việc chuyển đổi PPTX sang HTML bằng Aspose.Slides là gì?**  
+A: Cho phép bạn lưu giữ ghi chú của diễn giả ở định dạng thân thiện với web đồng thời đảm bảo khả năng tương thích cao trên nhiều trình duyệt khác nhau.
+
+**Câu hỏi 2: Tôi có thể sử dụng phương pháp này cho các bài thuyết trình có hình ảnh động phức tạp không?**  
+A: Mặc dù các hiệu ứng hoạt hình cơ bản được hỗ trợ, nhưng các hoạt hình phức tạp có thể không hiển thị hoàn hảo trong HTML.
+
+**Câu hỏi 3: Làm thế nào để xử lý các bài thuyết trình lớn mà không gặp phải vấn đề về bộ nhớ?**  
+A: Vứt bỏ `Presentation` đối tượng sau khi lưu và tối ưu hóa cài đặt môi trường Java của bạn để quản lý tài nguyên hiệu quả.
+
+**Câu hỏi 4: Có thể tùy chỉnh bố cục ghi chú xa hơn tùy chọn BottomFull không?**  
+A: Có, Aspose.Slides cung cấp nhiều tùy chọn bố cục khác nhau mà bạn có thể khám phá trong tài liệu của họ.
+
+**Câu hỏi 5: Tôi phải làm gì nếu tệp HTML đã chuyển đổi của tôi trông khác so với slide gốc?**  
+A: Kiểm tra của bạn `HtmlOptions` cài đặt và đảm bảo tất cả cấu hình phù hợp với định dạng đầu ra mong muốn của bạn.
+
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu tham khảo Aspose.Slides cho Java](https://reference.aspose.com/slides/java/)
 - **Tải xuống:** [Tải xuống bản phát hành mới nhất](https://releases.aspose.com/slides/java/)

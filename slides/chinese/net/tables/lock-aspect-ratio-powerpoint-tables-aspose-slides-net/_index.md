@@ -85,16 +85,22 @@ pres.Save(outputPath + "/pres-out.pptx", SaveFormat.Pptx);
 通过掌握如何使用 Aspose.Slides 锁定和解锁表格的纵横比，您可以确保您的 PowerPoint 演示文稿保持其预期的设计完整性。本指南提供了使用 C# 实现此功能的分步方法。
 为了进一步探索 Aspose.Slides 的功能，请考虑深入研究其广泛的文档或尝试幻灯片过渡和动画等附加功能。
 ## 常见问题解答部分
-**问题1：如何安装 Aspose.Slides for .NET？**
-A1：使用 .NET CLI、包管理器或 NuGet UI 提供的安装方法将其集成到您的项目中。
-**问题 2：我可以锁定表格以外形状的纵横比吗？**
-A2：是的，此功能适用于 PowerPoint 中所有支持的形状类型。
-**问题 3：如果我的表格没有按预期调整大小，我该怎么办？**
-A3：检查表格是否被正确识别，并且没有冲突的滑动元素影响它。
-**Q4：如何管理 Aspose.Slides 的许可证？**
-A4：请先从 Aspose 免费试用或获取临时许可证。如需长期使用，请考虑购买许可证。
-**Q5：在 .NET 应用程序中使用 Aspose.Slides 是否有最佳性能实践？**
-A5：通过仅处理必要的元素进行优化，并通过适当的处理模式确保高效的内存管理。
+
+**如何安装 Aspose.Slides for .NET？**  
+A: 使用 .NET CLI、包管理器或 NuGet UI 提供的安装方法将其集成到您的项目中。
+
+**我可以锁定表格以外形状的纵横比吗？**  
+A: 是的，此功能适用于 PowerPoint 中所有支持的形状类型。
+
+**如果我的表格没有按预期调整大小，我该怎么办？**  
+A: 检查表格是否被正确识别，并且没有冲突的滑动元素影响它。
+
+**如何管理 Aspose.Slides 的许可证？**  
+A: 请先从 Aspose 免费试用或获取临时许可证。如需长期使用，请考虑购买许可证。
+
+**在 .NET 应用程序中使用 Aspose.Slides 是否有最佳性能实践？**  
+A: 通过仅处理必要的元素进行优化，并通过适当的处理模式确保高效的内存管理。
+
 ## 资源
 - **文档**： [Aspose.Slides文档](https://reference.aspose.com/slides/net/)
 - **下载**： [Aspose.Slides 发布](https://releases.aspose.com/slides/net/)

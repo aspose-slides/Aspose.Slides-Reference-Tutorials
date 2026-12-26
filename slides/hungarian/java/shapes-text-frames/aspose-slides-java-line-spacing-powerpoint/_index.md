@@ -122,16 +122,22 @@ Fedezd fel az Aspose.Slides további funkcióit, például animációk hozzáad�
 ### Cselekvésre ösztönzés
 Próbáld ki ezeket a technikákat a következő projektedben, és tapasztald meg a különbséget!
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Slides Java-hoz?**
-A1: Ez egy átfogó könyvtár, amely lehetővé teszi a Java-fejlesztők számára PowerPoint-bemutatók programozott létrehozását, kezelését és konvertálását.
-**2. kérdés: Hogyan kezelhetem a különböző szövegkeret-alakzatokat a bemutatómban?**
-A2: Ellenőrizze az alakzat típusát, mielőtt hozzáférne hozzá `TextFrame` a hibák elkerülése érdekében. Használja `if (shape instanceof AutoShape)` érvényesítéshez.
-**3. kérdés: Beállíthatom egyszerre több bekezdés sorközét?**
-V3: Igen, a szövegkeret összes bekezdésén végighaladva szükség szerint alkalmazza a formázási beállításokat.
-**4. kérdés: Milyen gyakori problémák merülhetnek fel a sorköz beállításával kapcsolatban?**
+
+**1. kérdés: Mi az Aspose.Slides Java-hoz?**  
+Ez egy átfogó könyvtár, amely lehetővé teszi a Java-fejlesztők számára PowerPoint-bemutatók programozott létrehozását, kezelését és konvertálását.
+
+**2. kérdés: Hogyan kezelhetem a különböző szövegkeret-alakzatokat a bemutatómban?**  
+Ellenőrizze az alakzat típusát, mielőtt hozzáférne hozzá `TextFrame` a hibák elkerülése érdekében. Használja `if (shape instanceof AutoShape)` érvényesítéshez.
+
+**3. kérdés: Beállíthatom egyszerre több bekezdés sorközét?**  
+Igen, a szövegkeret összes bekezdésén végighaladva szükség szerint alkalmazza a formázási beállításokat.
+
+**4. kérdés: Milyen gyakori problémák merülhetnek fel a sorköz beállításával kapcsolatban?**  
 4. válasz: Gyakori problémák lehetnek a helytelen alakzattípusok vagy a helytelenül konfigurált fájlelérési utak. A hibák elkerülése érdekében gondoskodjon a helyes importálásról és elérési út konfigurációról.
-**5. kérdés: Hogyan oldhatom meg a teljesítményproblémákat az Aspose.Slides Java-ban történő használatakor?**
-V5: Figyelje a memóriahasználatot, optimalizálja az egyszerre betöltött diák számát, és győződjön meg arról, hogy kompatibilis JDK-verziót használ.
+
+**5. kérdés: Hogyan oldhatom meg a teljesítményproblémákat az Aspose.Slides Java-ban történő használatakor?**  
+Figyelje a memóriahasználatot, optimalizálja az egyszerre betöltött diák számát, és győződjön meg arról, hogy kompatibilis JDK-verziót használ.
+
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose.Slides dokumentáció](https://reference.aspose.com/slides/java/).
 - **Letöltés**: Szerezd meg a legújabb könyvtárverziókat innen: [Aspose.Slides kiadások](https://releases.aspose.com/slides/java/).

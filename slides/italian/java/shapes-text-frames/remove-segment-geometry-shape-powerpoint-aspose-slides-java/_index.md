@@ -102,16 +102,22 @@ Quando si lavora con Aspose.Slides per Java, tenere a mente questi suggerimenti 
 Seguendo questa guida, hai imparato a manipolare forme geometriche nelle presentazioni di PowerPoint utilizzando Aspose.Slides per Java. Questa funzionalità consente un controllo preciso sulla progettazione delle diapositive e può rivelarsi un potente strumento per creare presentazioni dall'aspetto professionale.
 Per ulteriori approfondimenti, valuta l'opportunità di approfondire le altre funzionalità di manipolazione delle forme offerte da Aspose.Slides. Prova a implementare questa soluzione nel tuo prossimo progetto!
 ## Sezione FAQ
-**D: Che cos'è Aspose.Slides per Java?**
-R: È una libreria che consente agli sviluppatori di creare e manipolare presentazioni PowerPoint a livello di programmazione utilizzando Java.
-**D: Posso rimuovere più segmenti contemporaneamente?**
-A: Sì, puoi chiamare `removeAt()` in un ciclo per ogni indice di segmento che vuoi rimuovere.
-**D: Come posso iniziare a usare Aspose.Slides per Java?**
-A: Inizia configurandolo come mostrato sopra, utilizzando Maven o Gradle, oppure scaricandolo direttamente dal sito ufficiale.
-**D: Oltre a PPTX, sono supportati anche altri formati di file?**
-R: Sì, Aspose.Slides supporta vari formati di presentazione, tra cui PDF ed esportazioni di immagini.
-**D: Posso utilizzare Aspose.Slides per Java in un progetto commerciale?**
-R: Assolutamente sì. Acquista o ottieni una licenza temporanea per garantire la piena funzionalità dei tuoi progetti.
+
+**D: Che cos'è Aspose.Slides per Java?**  
+È una libreria che consente agli sviluppatori di creare e manipolare presentazioni PowerPoint a livello di programmazione utilizzando Java.
+
+**D: Posso rimuovere più segmenti contemporaneamente?**  
+Sì, puoi chiamare `removeAt()` in un ciclo per ogni indice di segmento che vuoi rimuovere.
+
+**D: Come posso iniziare a usare Aspose.Slides per Java?**  
+Inizia configurandolo come mostrato sopra, utilizzando Maven o Gradle, oppure scaricandolo direttamente dal sito ufficiale.
+
+**D: Oltre a PPTX, sono supportati anche altri formati di file?**  
+Sì, Aspose.Slides supporta vari formati di presentazione, tra cui PDF ed esportazioni di immagini.
+
+**D: Posso utilizzare Aspose.Slides per Java in un progetto commerciale?**  
+Assolutamente sì. Acquista o ottieni una licenza temporanea per garantire la piena funzionalità dei tuoi progetti.
+
 ## Risorse
 - **Documentazione**: [Riferimento API Java Aspose.Slides](https://reference.aspose.com/slides/java/)
 - **Scaricamento**: [Ultime versioni di Aspose.Slides](https://releases.aspose.com/slides/java/)

@@ -139,16 +139,21 @@ Vous avez appris à exporter des objets OLE de présentations PPTX vers des PDF 
 Les prochaines étapes pourraient impliquer l’intégration de cette fonctionnalité dans une application plus grande ou l’exploration d’autres formats d’exportation pris en charge par Aspose.Slides.
 
 ## Section FAQ
-**1. Puis-je utiliser Aspose.Slides pour Java sans licence ?**
-   - Oui, mais le résultat comportera des filigranes d'évaluation. Pour les supprimer, procurez-vous une licence temporaire ou payante.
-**2. Cette méthode prend-elle en charge tous les types d’objets OLE ?**
-   - Il prend en charge les types les plus courants tels que les feuilles Excel et les documents Word intégrés dans des fichiers PowerPoint.
-**3. Comment puis-je gérer efficacement de grandes présentations ?**
-   - Envisagez de diviser la présentation en parties plus petites pour le traitement ou l’optimisation de l’utilisation de la mémoire comme décrit ci-dessus.
-**4. Existe-t-il une limite au nombre d’objets OLE pouvant être exportés ?**
-   - Aucune limite spécifique n'est imposée par Aspose.Slides, mais les performances peuvent se dégrader avec un très grand nombre d'objets complexes.
-**5. Cette fonctionnalité peut-elle gérer les fichiers PPTX cryptés ?**
-   - Oui, à condition que vous ayez accès à la clé de décryptage ou au mot de passe pour ouvrir le fichier initialement.
+
+**1. Puis-je utiliser Aspose.Slides pour Java sans licence ?**  
+Oui, mais le résultat comportera des filigranes d'évaluation. Pour les supprimer, procurez-vous une licence temporaire ou payante.
+
+**2. Cette méthode prend-elle en charge tous les types d’objets OLE ?**  
+Il prend en charge les types les plus courants tels que les feuilles Excel et les documents Word intégrés dans des fichiers PowerPoint.
+
+**3. Comment puis-je gérer efficacement de grandes présentations ?**  
+Envisagez de diviser la présentation en parties plus petites pour le traitement ou l’optimisation de l’utilisation de la mémoire comme décrit ci-dessus.
+
+**4. Existe-t-il une limite au nombre d’objets OLE pouvant être exportés ?**  
+Aucune limite spécifique n'est imposée par Aspose.Slides, mais les performances peuvent se dégrader avec un très grand nombre d'objets complexes.
+
+**5. Cette fonctionnalité peut-elle gérer les fichiers PPTX cryptés ?**  
+Oui, à condition que vous ayez accès à la clé de décryptage ou au mot de passe pour ouvrir le fichier initialement.
 
 ## Ressources
 - **Documentation**:Pour des conseils complets, visitez [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).

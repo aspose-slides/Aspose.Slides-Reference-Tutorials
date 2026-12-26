@@ -97,16 +97,22 @@ Lorsque vous travaillez avec Aspose.Slides, tenez compte des éléments suivants
 ## Conclusion
 Vous avez appris à définir des règles de polices de secours personnalisées avec Aspose.Slides pour Java, améliorant ainsi la cohérence et la qualité de vos présentations, notamment dans les contextes multilingues. Pour explorer davantage Aspose.Slides, envisagez d'explorer des fonctionnalités supplémentaires comme la manipulation de diapositives ou l'intégration de graphiques. Testez différents paramètres pour constater leur impact sur l'apparence de votre présentation.
 ## Section FAQ
-**Q1 : Que faire si une police de secours n’est pas disponible sur mon système ?**
-A1 : Assurez-vous que les polices spécifiées sont installées. Vous pouvez également choisir des polices plus courantes.
-**Q2 : Comment mettre à jour Aspose.Slides vers une version plus récente ?**
-A2 : Modifiez votre configuration Maven ou Gradle pour pointer vers la dernière version de [Site officiel d'Aspose](https://releases.aspose.com/slides/java/).
-**Q3 : Puis-je l’utiliser avec d’autres bibliothèques Java ?**
-A3 : Oui, Aspose.Slides fonctionne bien avec d'autres frameworks Java. Assurez-vous de la compatibilité en consultant la documentation de la bibliothèque.
-**Q4 : Existe-t-il des limites aux règles de secours des polices ?**
-A4 : Les règles de secours des polices sont limitées par les polices installées sur votre système et leur prise en charge Unicode.
-**Q5 : Comment gérer les licences pour une utilisation commerciale ?**
-A5 : Pour les applications commerciales, achetez une licence auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+
+**Q1: Que faire si une police de secours n’est pas disponible sur mon système ?**  
+A1: Assurez-vous que les polices spécifiées sont installées. Vous pouvez également choisir des polices plus courantes.
+
+**Q2: Comment mettre à jour Aspose.Slides vers une version plus récente ?**  
+A2: Modifiez votre configuration Maven ou Gradle pour pointer vers la dernière version de [Site officiel d'Aspose](https://releases.aspose.com/slides/java/).
+
+**Q3: Puis-je l’utiliser avec d’autres bibliothèques Java ?**  
+A3: Oui, Aspose.Slides fonctionne bien avec d'autres frameworks Java. Assurez-vous de la compatibilité en consultant la documentation de la bibliothèque.
+
+**Q4: Existe-t-il des limites aux règles de secours des polices ?**  
+A4: Les règles de secours des polices sont limitées par les polices installées sur votre système et leur prise en charge Unicode.
+
+**Q5: Comment gérer les licences pour une utilisation commerciale ?**  
+A5: Pour les applications commerciales, achetez une licence auprès de [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
+
 ## Ressources
 - **Documentation**: Explorez des guides détaillés sur [Documentation Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Télécharger**: Obtenez la dernière version à partir de [Communiqués de presse d'Aspose.Slides](https://releases.aspose.com/slides/java/).

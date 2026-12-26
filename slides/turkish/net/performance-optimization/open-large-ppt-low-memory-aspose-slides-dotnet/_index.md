@@ -104,16 +104,22 @@ Bu kılavuzu takip ederek, artık sisteminizin belleğine minimum etkiyle çok b
 - Kaynak kullanımını kontrol altında tutarken slayt geçişleri veya animasyonlar gibi ek özellikleri deneyin.
 - Verimli belge işleme gerektiren daha büyük uygulamalara bu çözümü entegre etmeyi düşünün.
 ## SSS Bölümü
-**S1. Aspose.Slides for .NET büyük dosyaları diğer kütüphanelerden farklı olarak nasıl işler?**
+
+**S1. Aspose.Slides for .NET büyük dosyaları diğer kütüphanelerden farklı olarak nasıl işler?**  
 A1. Aspose.Slides kullanımları `BlobManagementOptions` Ve `LoadOptions` Sunumları tamamen belleğe yüklemeden kilitli tutarak bellek kullanımını kontrol etmek.
-**S2. Bu çözümü bulut tabanlı depolama sistemleriyle birlikte kullanabilir miyim?**
+
+**S2. Bu çözümü bulut tabanlı depolama sistemleriyle birlikte kullanabilir miyim?**  
 A2. Evet, Aspose.Slides'ı Azure Blob Storage veya AWS S3 gibi bulut depolama çözümleriyle etkileşim kuran uygulamalara entegre edebilirsiniz.
-**S3. Büyük sunumları açarken karşılaşılan yaygın sorunlar nelerdir?**
+
+**S3. Büyük sunumları açarken karşılaşılan yaygın sorunlar nelerdir?**  
 A3. Yaygın sorunlar arasında aşırı bellek kullanımı ve yavaş performans bulunur ve bunlar yapılandırılarak hafifletilebilir `BlobManagementOptions`.
-**S4. Aspose.Slides için geçici lisansı nasıl alabilirim?**
+
+**S4. Aspose.Slides için geçici lisansı nasıl alabilirim?**  
 A4. Kısıtlama olmaksızın tüm özelliklere erişmek için resmi Aspose web sitesinden geçici lisans talebinde bulunabilirsiniz.
-**S5. Aspose.Slides ile ilgili sorunlarla karşılaşırsam destek alabilir miyim?**
+
+**S5. Aspose.Slides ile ilgili sorunlarla karşılaşırsam destek alabilir miyim?**  
 C5. Evet, Aspose'un topluluk forumları aracılığıyla destek alabilir veya yardım için müşteri hizmetleriyle iletişime geçebilirsiniz.
+
 ## Kaynaklar
 - **Belgeleme**: [Aspose Slaytları .NET Referansı](https://reference.aspose.com/slides/net/)
 - **İndirmek**: [Aspose Slaytları Sürümleri](https://releases.aspose.com/slides/net/)

@@ -123,13 +123,18 @@ You now know how to create bubble charts with data labels using Aspose.Slides fo
 - Explore further customization options in the [Aspose documentation](https://reference.aspose.com/slides/python-net/).
 Ready to try it out? Implement this solution in your projects and enhance your data visualization capabilities!
 ## FAQ Section
-**Q1: What is Aspose.Slides for Python?**
-A: It's a library allowing developers to manipulate PowerPoint presentations programmatically.
-**Q2: Can I use Aspose.Slides with other programming languages?**
-A: Yes, it supports .NET, Java, and more. Check [here](https://reference.aspose.com/slides/).
-**Q3: How do I obtain a temporary license for full feature access?**
-A: Apply via the [purchase page](https://purchase.aspose.com/temporary-license/).
-**Q4: What types of charts can be created with Aspose.Slides?**
-A: It supports various charts, including bubble, bar, line, and more.
-**Q5: How do I update existing data labels in a chart?**
-A: Modify the `value_from_cell` property to point to new cell values as demonstrated above.
+
+**Q1: What is Aspose.Slides for Python?**  
+A1: It's a library allowing developers to manipulate PowerPoint presentations programmatically.
+
+**Q2: Can I use Aspose.Slides with other programming languages?**  
+A2: Yes, it supports .NET, Java, and more. Check [here](https://reference.aspose.com/slides/).
+
+**Q3: How do I obtain a temporary license for full feature access?**  
+A3: Apply via the [purchase page](https://purchase.aspose.com/temporary-license/).
+
+**Q4: What types of charts can be created with Aspose.Slides?**  
+A4: It supports various charts, including bubble, bar, line, and more.
+
+**Q5: How do I update existing data labels in a chart?**  
+A5: Modify the `value_from_cell` property to point to new cell values as demonstrated above.

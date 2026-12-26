@@ -140,13 +140,18 @@ Aproveitando esses recursos, você pode automatizar diversas tarefas de apresent
 Agora você domina a formatação de texto em tabelas do PowerPoint usando o Aspose.Slides para Java. Ao automatizar essas tarefas, você pode aumentar significativamente sua produtividade e a qualidade de suas apresentações. Continue explorando outros recursos do Aspose.Slides para desbloquear recursos ainda mais poderosos.
 Os próximos passos podem incluir experimentar diferentes formatos de texto ou integrar essa funcionalidade a um fluxo de trabalho de aplicativo maior.
 ## Seção de perguntas frequentes
-**P1: Qual é a versão mínima do Java suportada pelo Aspose.Slides?**
-R1: O JDK 16 ou posterior é necessário para desempenho e compatibilidade ideais.
-**P2: Posso formatar várias colunas de uma vez?**
-A2: Sim, itere sobre `someTable.getColumns()` para aplicar formatação a cada coluna individualmente.
-**T3: Como lidar com exceções durante o carregamento da apresentação?**
-A3: Use blocos try-catch para gerenciar IOExceptions ou exceções específicas do Aspose.Slides.
-**Q4: Há limites quanto ao número de slides ou tabelas que podem ser processados?**
-R4: Embora não seja explicitamente limitado, o desempenho pode ser prejudicado com apresentações muito grandes. Otimize processando segmentos menores, se necessário.
-**P5: Como posso contribuir para melhorar o Aspose.Slides?**
-A5: Junte-se ao [Fórum Aspose](https://forum.aspose.com/c/slides/11) para discutir recursos ou relatar bugs.
+
+**Qual é a versão mínima do Java suportada pelo Aspose.Slides?**  
+O JDK 16 ou posterior é necessário para desempenho e compatibilidade ideais.
+
+**Posso formatar várias colunas de uma vez?**  
+Sim, itere sobre `someTable.getColumns()` para aplicar formatação a cada coluna individualmente.
+
+**Como lidar com exceções durante o carregamento da apresentação?**  
+Use blocos try-catch para gerenciar IOExceptions ou exceções específicas do Aspose.Slides.
+
+**Há limites quanto ao número de slides ou tabelas que podem ser processados?**  
+Embora não seja explicitamente limitado, o desempenho pode ser prejudicado com apresentações muito grandes. Otimize processando segmentos menores, se necessário.
+
+**Como posso contribuir para melhorar o Aspose.Slides?**  
+Junte-se ao [Fórum Aspose](https://forum.aspose.com/c/slides/11) para discutir recursos ou relatar bugs.

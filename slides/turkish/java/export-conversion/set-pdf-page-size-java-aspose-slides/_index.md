@@ -90,12 +90,16 @@ Büyük sunumlarla çalışırken şu ipuçlarını göz önünde bulundurun:
 Bu eğitimde, Aspose.Slides for Java kullanarak bir sunumdan dışa aktarılan bir PDF'nin sayfa boyutunun nasıl ayarlanacağını öğrendiniz. Bu işlevsellik, sunumlarınızın çeşitli bağlamlarda belirli biçimlendirme gereksinimlerine uymasını sağlamak için paha biçilmezdir. Aspose.Slides'ın neler sunabileceğini daha fazla keşfetmek için kapsamlı [belgeleme](https://reference.aspose.com/slides/java/).
 Denemeye hazır mısınız? Aspose web sitesine gidin ve bugün ücretsiz denemeye başlayın!
 ## SSS Bölümü
-**S1: Aspose.Slides for Java kullanarak sunumları PDF dışındaki formatlara aktarabilir miyim?**
-C1: Evet, Aspose.Slides resimler, PowerPoint dosyaları ve daha fazlası gibi birden fazla formata aktarımı destekler.
-**S2: Bellek sorunları yaşamadan büyük sunumları nasıl yönetebilirim?**
-A2: JVM ayarlarını düzenleyerek ve çözünürlüğü yöneterek ortamınızı optimize edin. `PdfOptions`.
-**S3: Üretim ortamlarında Aspose.Slides for Java'yı kullanmak için en iyi uygulamalar nelerdir?**
-C3: En son sürüme düzenli olarak güncelleyin, lisansları düzgün bir şekilde yönetin ve performans ölçümlerini izleyin.
+
+**S1: Aspose.Slides for Java kullanarak sunumları PDF dışındaki formatlara aktarabilir miyim?**  
+Evet, Aspose.Slides resimler, PowerPoint dosyaları ve daha fazlası gibi birden fazla formata aktarımı destekler.
+
+**S2: Bellek sorunları yaşamadan büyük sunumları nasıl yönetebilirim?**  
+JVM ayarlarını düzenleyerek ve çözünürlüğü yöneterek ortamınızı optimize edin. `PdfOptions`.
+
+**S3: Üretim ortamlarında Aspose.Slides for Java'yı kullanmak için en iyi uygulamalar nelerdir?**  
+En son sürüme düzenli olarak güncelleyin, lisansları düzgün bir şekilde yönetin ve performans ölçümlerini izleyin.
+
 ## Kaynaklar
 - [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/)
 - [Aspose.Slides'ı indirin](https://releases.aspose.com/slides/java/)

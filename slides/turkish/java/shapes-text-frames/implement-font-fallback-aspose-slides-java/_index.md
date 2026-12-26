@@ -97,16 +97,22 @@ Aspose.Slides ile çalışırken en iyi performansı elde etmek için aşağıda
 ## Çözüm
 Java için Aspose.Slides'ı kullanarak özel yazı tipi yedek kurallarını nasıl ayarlayacağınızı öğrendiniz, özellikle çok dilli bağlamlarda sunumlarınızın tutarlılığını ve kalitesini artırdınız. Aspose.Slides'ı daha fazla keşfetmek için slayt düzenleme veya grafik entegrasyonu gibi ek özelliklere dalmayı düşünün. Sunumunuzun görünümü üzerindeki etkilerini görmek için farklı ayarlarla denemeler yapın.
 ## SSS Bölümü
-**S1: Sistemimde yedek yazı tipi yoksa ne olur?**
-A1: Belirtilen yazı tiplerinin yüklendiğinden emin olun. Alternatif olarak, daha yaygın olarak bulunan ikameleri seçin.
-**S2: Aspose.Slides'ı daha yeni bir sürüme nasıl güncelleyebilirim?**
-A2: Maven veya Gradle yapılandırmanızı en son sürüme işaret edecek şekilde değiştirin [Aspose'un resmi sitesi](https://releases.aspose.com/slides/java/).
-**S3: Bunu diğer Java kütüphaneleriyle birlikte kullanabilir miyim?**
-A3: Evet, Aspose.Slides diğer Java çerçeveleriyle iyi çalışır. Kütüphane belgelerini inceleyerek uyumluluğu sağlayın.
-**S4: Yazı tipi yedek kurallarında sınırlamalar var mı?**
-C4: Yazı tipi yedek kuralları sisteminizde yüklü yazı tipleri ve bunların Unicode desteği ile sınırlıdır.
-**S5: Ticari kullanım için lisanslamayı nasıl yaparım?**
-A5: Ticari uygulamalar için, bir lisans satın alın [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+
+**S1: Sistemimde yedek yazı tipi yoksa ne olur?**  
+Belirtilen yazı tiplerinin yüklendiğinden emin olun. Alternatif olarak, daha yaygın olarak bulunan ikameleri seçin.
+
+**S2: Aspose.Slides'ı daha yeni bir sürüme nasıl güncelleyebilirim?**  
+Maven veya Gradle yapılandırmanızı en son sürüme işaret edecek şekilde değiştirin [Aspose'un resmi sitesi](https://releases.aspose.com/slides/java/).
+
+**S3: Bunu diğer Java kütüphaneleriyle birlikte kullanabilir miyim?**  
+Evet, Aspose.Slides diğer Java çerçeveleriyle iyi çalışır. Kütüphane belgelerini inceleyerek uyumluluğu sağlayın.
+
+**S4: Yazı tipi yedek kurallarında sınırlamalar var mı?**  
+Yazı tipi yedek kuralları sisteminizde yüklü yazı tipleri ve bunların Unicode desteği ile sınırlıdır.
+
+**S5: Ticari kullanım için lisanslamayı nasıl yaparım?**  
+Ticari uygulamalar için, bir lisans satın alın [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Slides Belgeleri](https://reference.aspose.com/slides/java/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose.Slides Sürümleri](https://releases.aspose.com/slides/java/).

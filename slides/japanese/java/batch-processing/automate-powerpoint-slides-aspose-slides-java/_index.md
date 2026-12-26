@@ -278,12 +278,16 @@ Aspose.Slides for Java は以下のような実務シナリオで威力を発揮
 
 **Q: Can I use this library in a commercial product?**  
 A: Yes, a valid Aspose license permits commercial deployment; a free trial is available for evaluation.  
+
 **Q: Which PowerPoint formats are supported for import and export?**  
 A: Over 50 formats, including PPT, PPTX, ODP, PDF, and HTML, are fully supported.  
+
 **Q: How does Aspose.Slides handle very large presentations?**  
 A: It processes slides on demand and can work with presentations containing thousands of slides without loading the entire file into memory.  
+
 **Q: Do I need Microsoft Office installed on the server?**  
 A: No. Aspose.Slides is a pure Java library and does not rely on Office installations.  
+
 **Q: Is there a way to convert slides to images?**  
 A: Yes, use the `Slide.getThumbnail()` method to render each slide as a PNG, JPEG, or BMP.
 

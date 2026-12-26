@@ -95,16 +95,22 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengubah catatan Power
 - Jelajahi fitur Aspose.Slides lainnya untuk manipulasi dokumen tingkat lanjut.
 Siap untuk mencobanya? Mulailah mengonversi presentasi Anda hari ini!
 ## Bagian FAQ
-**Q1: Dapatkah saya mengonversi slide tanpa catatan menggunakan metode ini?**
+
+**Q1: Dapatkah saya mengonversi slide tanpa catatan menggunakan metode ini?**  
 Ya, cukup sesuaikan `NotesPosition` atau menghilangkan konfigurasi catatan di `HtmlOptions`.
-**Q2: Bagaimana cara menangani presentasi besar secara efisien?**
+
+**Q2: Bagaimana cara menangani presentasi besar secara efisien?**  
 Pertimbangkan untuk membagi presentasi menjadi bagian-bagian yang lebih kecil dan memprosesnya secara berurutan.
-**Q3: Apa saja kesalahan umum selama konversi?**
+
+**Q3: Apa saja kesalahan umum selama konversi?**  
 Masalah umum meliputi jalur file yang salah dan izin yang tidak memadai. Pastikan pengaturan Anda sudah benar untuk menghindari hal ini.
-**Q4: Apakah mungkin untuk menyesuaikan keluaran HTML lebih lanjut?**
+
+**Q4: Apakah mungkin untuk menyesuaikan keluaran HTML lebih lanjut?**  
 Ya, Aspose.Slides menawarkan opsi penyesuaian yang luas untuk HTML yang dihasilkan.
-**Q5: Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Slides?**
+
+**Q5: Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Slides?**  
 Kunjungi mereka [dokumentasi](https://reference.aspose.com/slides/net/) untuk panduan lengkap dan referensi API.
+
 ## Sumber daya
 - **Dokumentasi**: [Aspose.Slides Dokumen .NET](https://reference.aspose.com/slides/net/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/net/)

@@ -122,16 +122,22 @@ Khám phá các tính năng bổ sung của Aspose.Slides, chẳng hạn như th
 ### Kêu gọi hành động
 Hãy thử áp dụng những kỹ thuật này vào dự án tiếp theo của bạn và trải nghiệm sự khác biệt!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Aspose.Slides for Java là gì?**
-A1: Đây là thư viện toàn diện cho phép các nhà phát triển Java tạo, thao tác và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
-**Câu hỏi 2: Làm thế nào để xử lý các hình dạng khung văn bản khác nhau trong bài thuyết trình của tôi?**
-A2: Kiểm tra loại hình dạng trước khi truy cập vào nó `TextFrame` để tránh lỗi. Sử dụng `if (shape instanceof AutoShape)` để xác thực.
-**Câu hỏi 3: Tôi có thể điều chỉnh khoảng cách dòng cho nhiều đoạn văn cùng một lúc không?**
-A3: Có, lặp qua tất cả các đoạn văn trong khung văn bản và áp dụng các điều chỉnh định dạng tương tự nếu cần.
-**Câu hỏi 4: Một số vấn đề thường gặp khi điều chỉnh khoảng cách dòng là gì?**
-A4: Các vấn đề thường gặp bao gồm các loại hình dạng không đúng hoặc đường dẫn tệp được cấu hình sai. Đảm bảo nhập và cấu hình đường dẫn chính xác để tránh những lỗi này.
-**Câu hỏi 5: Làm thế nào để khắc phục sự cố về hiệu suất khi sử dụng Aspose.Slides cho Java?**
-A5: Theo dõi mức sử dụng bộ nhớ, tối ưu hóa số lượng slide được tải cùng lúc và đảm bảo bạn đang chạy trên phiên bản JDK tương thích.
+
+**Câu hỏi 1: Aspose.Slides for Java là gì?**  
+A: Đây là thư viện toàn diện cho phép các nhà phát triển Java tạo, thao tác và chuyển đổi các bài thuyết trình PowerPoint theo chương trình.
+
+**Câu hỏi 2: Làm thế nào để xử lý các hình dạng khung văn bản khác nhau trong bài thuyết trình của tôi?**  
+A: Kiểm tra loại hình dạng trước khi truy cập vào nó `TextFrame` để tránh lỗi. Sử dụng `if (shape instanceof AutoShape)` để xác thực.
+
+**Câu hỏi 3: Tôi có thể điều chỉnh khoảng cách dòng cho nhiều đoạn văn cùng một lúc không?**  
+A: Có, lặp qua tất cả các đoạn văn trong khung văn bản và áp dụng các điều chỉnh định dạng tương tự nếu cần.
+
+**Câu hỏi 4: Một số vấn đề thường gặp khi điều chỉnh khoảng cách dòng là gì?**  
+A: Các vấn đề thường gặp bao gồm các loại hình dạng không đúng hoặc đường dẫn tệp được cấu hình sai. Đảm bảo nhập và cấu hình đường dẫn chính xác để tránh những lỗi này.
+
+**Câu hỏi 5: Làm thế nào để khắc phục sự cố về hiệu suất khi sử dụng Aspose.Slides cho Java?**  
+A: Theo dõi mức sử dụng bộ nhớ, tối ưu hóa số lượng slide được tải cùng lúc và đảm bảo bạn đang chạy trên phiên bản JDK tương thích.
+
 ## Tài nguyên
 - **Tài liệu**Khám phá hướng dẫn chi tiết và tài liệu tham khảo API tại [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Tải về**: Nhận phiên bản thư viện mới nhất từ [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/java/).

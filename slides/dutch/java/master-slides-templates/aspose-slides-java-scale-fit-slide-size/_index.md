@@ -107,16 +107,22 @@ Door deze handleiding te volgen, hebt u geleerd hoe u diagroottes instelt met de
 ### Volgende stappen
 Ontdek andere functies van Aspose.Slides, zoals het toevoegen van animaties of het converteren van presentaties naar verschillende formaten. Implementeer deze oplossingen in uw volgende project!
 ## FAQ-sectie
-**V1: Wat als de diagrootte nog steeds vervormd lijkt nadat u Scale Fit hebt toegepast?**
+
+**V1: Wat als de diagrootte nog steeds vervormd lijkt nadat u Scale Fit hebt toegepast?**  
 A1: Zorg ervoor dat je het juiste schaaltype en de juiste afmetingen gebruikt. Controleer je code nogmaals op typefouten.
-**V2: Kan ik voor elke dia afzonderlijk een andere grootte instellen?**
+
+**V2: Kan ik voor elke dia afzonderlijk een andere grootte instellen?**  
 A2: Ja, door over elke dia te itereren en de grootte ervan onafhankelijk in te stellen binnen een lus.
-**V3: Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**
+
+**V3: Hoe kan ik grote presentaties efficiënt verwerken met Aspose.Slides?**  
 A3: Verwerk dia's in batches en verwijder objecten die u niet meer nodig hebt om het geheugengebruik te optimaliseren.
-**V4: Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik de presentatie opsla?**
+
+**V4: Is er een manier om een voorbeeld van de wijzigingen te bekijken voordat ik de presentatie opsla?**  
 A4: Gebruik de renderingmogelijkheden van Aspose om afbeeldingen of miniaturen te genereren voor previews.
-**V5: Kan ik deze functionaliteit naadloos integreren in bestaande Java-applicaties?**
+
+**V5: Kan ik deze functionaliteit naadloos integreren in bestaande Java-applicaties?**  
 A5: Ja, zolang u uw project correct hebt geconfigureerd met Aspose.Slides en de bijbehorende afhankelijkheden.
+
 ## Bronnen
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/slides/java/).
 - **Download**: Ontvang de nieuwste release van [Aspose-releases](https://releases.aspose.com/slides/java/).

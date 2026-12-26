@@ -90,12 +90,16 @@ Saat mengerjakan presentasi besar, pertimbangkan kiat-kiat berikut:
 Dalam tutorial ini, Anda mempelajari cara mengatur ukuran halaman PDF yang diekspor dari presentasi menggunakan Aspose.Slides untuk Java. Fungsionalitas ini sangat berharga untuk memastikan presentasi Anda mematuhi persyaratan format tertentu di berbagai konteks. Untuk lebih jauh mengeksplorasi apa yang dapat ditawarkan Aspose.Slides, pertimbangkan untuk mempelajari lebih lanjut [dokumentasi](https://reference.aspose.com/slides/java/).
 Siap untuk mencobanya? Kunjungi situs web Aspose dan mulai uji coba gratis hari ini!
 ## Bagian FAQ
-**Q1: Dapatkah saya mengekspor presentasi ke format selain PDF menggunakan Aspose.Slides untuk Java?**
+
+**Q1: Dapatkah saya mengekspor presentasi ke format selain PDF menggunakan Aspose.Slides untuk Java?**  
 A1: Ya, Aspose.Slides mendukung ekspor ke berbagai format seperti gambar, file PowerPoint, dan banyak lagi.
-**Q2: Bagaimana cara menangani presentasi besar tanpa mengalami masalah memori?**
+
+**Q2: Bagaimana cara menangani presentasi besar tanpa mengalami masalah memori?**  
 A2: Optimalkan lingkungan Anda dengan menyesuaikan pengaturan JVM dan mengelola resolusi di `PdfOptions`.
-**Q3: Apa saja praktik terbaik untuk menggunakan Aspose.Slides untuk Java di lingkungan produksi?**
+
+**Q3: Apa saja praktik terbaik untuk menggunakan Aspose.Slides untuk Java di lingkungan produksi?**  
 A3: Perbarui secara berkala ke versi terbaru, kelola lisensi dengan benar, dan pantau metrik kinerja.
+
 ## Sumber daya
 - [Dokumentasi Aspose.Slides](https://reference.aspose.com/slides/java/)
 - [Unduh Aspose.Slides](https://releases.aspose.com/slides/java/)

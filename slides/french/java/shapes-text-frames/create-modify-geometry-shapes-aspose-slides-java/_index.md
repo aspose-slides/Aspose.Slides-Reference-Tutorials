@@ -114,14 +114,19 @@ Suivre ces bonnes pratiques contribuera à maintenir un fonctionnement fluide et
 Dans ce tutoriel, vous avez appris à créer une présentation et à ajouter ou modifier des formes géométriques avec Aspose.Slides pour Java. En appliquant les étapes décrites ci-dessus, vous pouvez enrichir vos présentations par programmation avec des designs sophistiqués.
 Pour explorer davantage les fonctionnalités d'Aspose.Slides, essayez différents types de formes et configurations. Si vous avez des questions ou besoin d'aide, consultez les ressources ci-dessous.
 ## Section FAQ
-**1. Comment ajouter d’autres formes en plus des rectangles ?**
+
+**1. Comment ajouter d’autres formes en plus des rectangles ?**  
 Vous pouvez utiliser divers `ShapeType` des constantes comme `Ellipse`, `Triangle`, etc., pour créer différentes géométries.
-**2. Que faire si mon fichier de présentation ne s'enregistre pas correctement ?**
+
+**2. Que faire si mon fichier de présentation ne s'enregistre pas correctement ?**  
 Assurez-vous que vous disposez des autorisations d’écriture pour le répertoire de sortie et vérifiez les éventuelles exceptions lors des opérations de sauvegarde.
-**3. Puis-je modifier des diapositives ou des formes existantes dans une présentation chargée ?**
+
+**3. Puis-je modifier des diapositives ou des formes existantes dans une présentation chargée ?**  
 Oui, accédez aux diapositives via leur index et manipulez leurs propriétés de la même manière que de nouvelles diapositives sont créées.
-**4. Comment gérer efficacement les grandes présentations ?**
+
+**4. Comment gérer efficacement les grandes présentations ?**  
 Envisagez de traiter les diapositives par lots et d’utiliser des pratiques économes en mémoire comme décrit dans la section sur les performances.
-**5. Où puis-je trouver d'autres exemples d'utilisation d'Aspose.Slides pour Java ?**
+
+**5. Où puis-je trouver d'autres exemples d'utilisation d'Aspose.Slides pour Java ?**  
 Visite [Documentation Aspose](https://reference.aspose.com/slides/java/) pour des guides complets et des exemples de code.
 Nous espérons que ce tutoriel vous a été utile. Bon codage !

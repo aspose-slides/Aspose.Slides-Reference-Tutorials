@@ -114,14 +114,19 @@ Bu en iyi uygulamaları takip etmek, uygulamalarınızda sorunsuz operasyonlar v
 Bu eğitimde, Aspose.Slides for Java kullanarak yeni bir sunum oluşturmayı ve geometrik şekiller eklemeyi veya değiştirmeyi öğrendiniz. Yukarıda özetlenen adımları uygulayarak, sunumlarınızı karmaşık tasarımlarla programatik olarak geliştirebilirsiniz.
 Aspose.Slides'ın yeteneklerini daha fazla keşfetmek için farklı şekil türleri ve yapılandırmaları deneyin. Sorularınız varsa veya ek desteğe ihtiyacınız varsa, aşağıda sağlanan kaynaklara göz atın.
 ## SSS Bölümü
-**1. Dikdörtgen dışında başka şekiller nasıl eklerim?**
+
+**1. Dikdörtgen dışında başka şekiller nasıl eklerim?**  
 Çeşitli kullanabilirsiniz `ShapeType` sabitler gibi `Ellipse`, `Triangle`vb. farklı geometriler oluşturmak için kullanılır.
-**2. Sunum dosyam düzgün kaydedilmezse ne yapmalıyım?**
+
+**2. Sunum dosyam düzgün kaydedilmezse ne yapmalıyım?**  
 Çıktı dizini için yazma izinlerinizin olduğundan emin olun ve kaydetme işlemleri sırasında herhangi bir istisna olup olmadığını kontrol edin.
-**3. Yüklenen bir sunumdaki mevcut slaytları veya şekilleri değiştirebilir miyim?**
+
+**3. Yüklenen bir sunumdaki mevcut slaytları veya şekilleri değiştirebilir miyim?**  
 Evet, slaytlara dizinleri üzerinden erişin ve özelliklerini yeni slaytlar oluştururken yaptığınız gibi değiştirin.
-**4. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**
+
+**4. Büyük sunumları nasıl verimli bir şekilde yönetebilirim?**  
 Slaytları gruplar halinde işlemeyi düşünün ve performans bölümünde açıklandığı gibi hafızayı verimli kullanan uygulamaları kullanın.
-**5. Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**
+
+**5. Java için Aspose.Slides kullanımına ilişkin daha fazla örneği nerede bulabilirim?**  
 Ziyaret etmek [Aspose Belgeleri](https://reference.aspose.com/slides/java/) kapsamlı kılavuzlar ve örnek kodlar için.
 Bu eğitimi yararlı bulmanızı umuyoruz. İyi kodlamalar!

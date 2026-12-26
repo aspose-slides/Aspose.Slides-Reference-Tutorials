@@ -149,7 +149,9 @@ You've now mastered creating and configuring text frames in PowerPoint using Asp
 To continue exploring what Aspose.Slides can offer, consider experimenting with additional shapes, animations, or integrating multimedia elements into your slideshows.
 
 ## FAQ Section
-**Q1: What is the latest version of Aspose.Slides for Java?**
+
+**Q1: What is the latest version of Aspose.Slides for Java?**  
 A1: The latest version at the time of writing is 25.4. You can find updates on the [Aspose releases page](https://releases.aspose.com/slides/java/).
-**Q2: How do I obtain a license for Aspose.Slides?**
+
+**Q2: How do I obtain a license for Aspose.Slides?**  
 A2: Visit the [purchase page](https://purchase.aspose.com/buy) to buy a full license or request a temporary license through the [temp

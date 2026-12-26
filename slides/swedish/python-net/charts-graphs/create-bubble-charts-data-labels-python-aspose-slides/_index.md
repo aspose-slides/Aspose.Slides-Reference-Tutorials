@@ -118,13 +118,18 @@ Nu vet du hur man skapar bubbeldiagram med dataetiketter med Aspose.Slides för 
 - Utforska ytterligare anpassningsalternativ i [Aspose-dokumentation](https://reference.aspose.com/slides/python-net/).
 Redo att testa det? Implementera den här lösningen i dina projekt och förbättra dina datavisualiseringsmöjligheter!
 ## FAQ-sektion
-**F1: Vad är Aspose.Slides för Python?**
-A: Det är ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
-**F2: Kan jag använda Aspose.Slides med andra programmeringsspråk?**
-A: Ja, den stöder .NET, Java och mer. Kontrollera [här](https://reference.aspose.com/slides/).
-**F3: Hur får jag en tillfällig licens för åtkomst till alla funktioner?**
-A: Ansök via [köpsida](https://purchase.aspose.com/temporary-license/).
-**F4: Vilka typer av diagram kan skapas med Aspose.Slides?**
-A: Den stöder olika diagram, inklusive bubbeldiagram, stapeldiagram, linjediagram med mera.
-**F5: Hur uppdaterar jag befintliga dataetiketter i ett diagram?**
-A: Ändra `value_from_cell` egenskapen för att peka på nya cellvärden som visas ovan.
+
+**F1: Vad är Aspose.Slides för Python?**  
+A1: Det är ett bibliotek som låter utvecklare manipulera PowerPoint-presentationer programmatiskt.
+
+**F2: Kan jag använda Aspose.Slides med andra programmeringsspråk?**  
+A2: Ja, den stöder .NET, Java och mer. Kontrollera [här](https://reference.aspose.com/slides/).
+
+**F3: Hur får jag en tillfällig licens för åtkomst till alla funktioner?**  
+A3: Ansök via [köpsida](https://purchase.aspose.com/temporary-license/).
+
+**F4: Vilka typer av diagram kan skapas med Aspose.Slides?**  
+A4: Den stöder olika diagram, inklusive bubbeldiagram, stapeldiagram, linjediagram med mera.
+
+**F5: Hur uppdaterar jag befintliga dataetiketter i ett diagram?**  
+A5: Ändra `value_from_cell` egenskapen för att peka på nya cellvärden som visas ovan.

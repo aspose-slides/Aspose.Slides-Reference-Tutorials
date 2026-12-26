@@ -89,16 +89,22 @@ Menguasai penghapusan potongan gambar dapat bermanfaat dalam berbagai skenario:
 ## Kesimpulan
 Anda kini telah menguasai cara menghapus area yang terpotong dari PictureFrames di PowerPoint menggunakan Aspose.Slides untuk Python. Jelajahi fitur tambahan dari pustaka dan integrasikan fungsionalitas ini ke dalam proyek yang lebih besar. Cobalah menerapkan solusi ini hari ini!
 ## Bagian FAQ
-**Q1: Bagaimana jika bentuk saya bukan PictureFrame?**
+
+**Q1: Bagaimana jika bentuk saya bukan PictureFrame?**  
 A1: Pastikan Anda mengidentifikasi bentuk dengan benar sebagai PictureFrames sebelum memanggil `delete_picture_cropped_areas`.
-**Q2: Bagaimana cara menangani format gambar yang berbeda di PowerPoint?**
+
+**Q2: Bagaimana cara menangani format gambar yang berbeda di PowerPoint?**  
 A2: Aspose.Slides mendukung berbagai format gambar; lihat dokumentasi untuk jenis yang didukung dan metode konversi.
-**Q3: Dapatkah saya mengotomatiskan proses ini untuk beberapa slide?**
+
+**Q3: Dapatkah saya mengotomatiskan proses ini untuk beberapa slide?**  
 A3: Ya, ulangi semua bentuk pada setiap slide untuk menerapkan penghapusan pemotongan sesuai kebutuhan.
-**Q4: Apa keuntungan menggunakan Aspose.Slides dibandingkan fitur PowerPoint asli?**
+
+**Q4: Apa keuntungan menggunakan Aspose.Slides dibandingkan fitur PowerPoint asli?**  
 A4: Aspose.Slides menawarkan kemampuan pemrograman yang luas untuk otomatisasi dan penyesuaian di luar opsi asli PowerPoint.
-**Q5: Bagaimana cara memecahkan masalah kesalahan dalam skrip saya?**
+
+**Q5: Bagaimana cara memecahkan masalah kesalahan dalam skrip saya?**  
 A5: Gunakan alat debugging Python dan lihat dokumentasi Aspose untuk menyelesaikan pesan kesalahan secara efektif.
+
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/slides/python-net/)
 - [Unduh Perpustakaan](https://releases.aspose.com/slides/python-net/)

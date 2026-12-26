@@ -139,16 +139,21 @@ Sie haben gelernt, wie Sie OLE-Objekte aus PPTX-Präsentationen mit Aspose.Slide
 Die nächsten Schritte könnten die Integration dieser Funktionalität in eine größere Anwendung oder die Erkundung anderer von Aspose.Slides unterstützter Exportformate sein.
 
 ## FAQ-Bereich
-**1. Kann ich Aspose.Slides für Java ohne Lizenz verwenden?**
-   - Ja, die Ausgabe enthält jedoch Evaluierungswasserzeichen. Um diese zu entfernen, benötigen Sie eine temporäre oder kostenpflichtige Lizenz.
-**2. Unterstützt diese Methode alle OLE-Objekttypen?**
-   - Es unterstützt die gängigsten Typen wie Excel-Tabellen und Word-Dokumente, die in PowerPoint-Dateien eingebettet sind.
-**3. Wie kann ich große Präsentationen effizient bewältigen?**
-   - Erwägen Sie, die Präsentation zur Verarbeitung in kleinere Teile aufzuteilen oder die Speichernutzung wie oben beschrieben zu optimieren.
-**4. Gibt es eine Begrenzung für die Anzahl der OLE-Objekte, die exportiert werden können?**
-   - Aspose.Slides legt keine bestimmte Begrenzung fest, bei einer sehr großen Anzahl komplexer Objekte kann es jedoch zu Leistungseinbußen kommen.
-**5. Kann diese Funktion verschlüsselte PPTX-Dateien verarbeiten?**
-   - Ja, solange Sie Zugriff auf den Entschlüsselungsschlüssel oder das Kennwort zum erstmaligen Öffnen der Datei haben.
+
+**1. Kann ich Aspose.Slides für Java ohne Lizenz verwenden?**  
+Ja, die Ausgabe enthält jedoch Evaluierungswasserzeichen. Um diese zu entfernen, benötigen Sie eine temporäre oder kostenpflichtige Lizenz.
+
+**2. Unterstützt diese Methode alle OLE-Objekttypen?**  
+Es unterstützt die gängigsten Typen wie Excel-Tabellen und Word-Dokumente, die in PowerPoint-Dateien eingebettet sind.
+
+**3. Wie kann ich große Präsentationen effizient bewältigen?**  
+Erwägen Sie, die Präsentation zur Verarbeitung in kleinere Teile aufzuteilen oder die Speichernutzung wie oben beschrieben zu optimieren.
+
+**4. Gibt es eine Begrenzung für die Anzahl der OLE-Objekte, die exportiert werden können?**  
+Aspose.Slides legt keine bestimmte Begrenzung fest, bei einer sehr großen Anzahl komplexer Objekte kann es jedoch zu Leistungseinbußen kommen.
+
+**5. Kann diese Funktion verschlüsselte PPTX-Dateien verarbeiten?**  
+Ja, solange Sie Zugriff auf den Entschlüsselungsschlüssel oder das Kennwort zum erstmaligen Öffnen der Datei haben.
 
 ## Ressourcen
 - **Dokumentation**: Umfassende Anleitungen finden Sie unter [Aspose.Slides Dokumentation](https://reference.aspose.com/slides/java/).

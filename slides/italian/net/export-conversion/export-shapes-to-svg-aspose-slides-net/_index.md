@@ -139,16 +139,21 @@ Ora sai come esportare forme dalle diapositive di PowerPoint in formato SVG util
 Implementa questa soluzione nei tuoi progetti oggi stesso per migliorare il modo in cui gestisci i contenuti grafici!
 
 ## Sezione FAQ
-**1. Posso esportare più forme contemporaneamente?**
-   - Sì, iterare su `slide.Shapes` raccolta per esportare ogni forma singolarmente.
-**2. Cosa succede se il mio file SVG non viene visualizzato correttamente?**
-   - Verifica che il codice SVG esportato sia valido e compatibile con l'applicazione di visualizzazione.
-**3. Aspose.Slides è adatto all'uso commerciale?**
-   - Assolutamente sì! Acquistando una licenza è possibile una distribuzione commerciale completa.
-**4. Come posso ottimizzare le prestazioni quando gestisco presentazioni di grandi dimensioni?**
-   - La gestione efficiente della memoria e lo smaltimento delle risorse sono fondamentali; utilizzare `using` dichiarazione in modo efficace.
-**5. Posso esportare in altri formati oltre a SVG?**
-   - Sì, Aspose.Slides supporta vari formati di immagini e documenti per l'esportazione di contenuti.
+
+**1. Posso esportare più forme contemporaneamente?**  
+Sì, iterare su `slide.Shapes` raccolta per esportare ogni forma singolarmente.
+
+**2. Cosa succede se il mio file SVG non viene visualizzato correttamente?**  
+Verifica che il codice SVG esportato sia valido e compatibile con l'applicazione di visualizzazione.
+
+**3. Aspose.Slides è adatto all'uso commerciale?**  
+Assolutamente sì! Acquistando una licenza è possibile una distribuzione commerciale completa.
+
+**4. Come posso ottimizzare le prestazioni quando gestisco presentazioni di grandi dimensioni?**  
+La gestione efficiente della memoria e lo smaltimento delle risorse sono fondamentali; utilizzare `using` dichiarazione in modo efficace.
+
+**5. Posso esportare in altri formati oltre a SVG?**  
+Sì, Aspose.Slides supporta vari formati di immagini e documenti per l'esportazione di contenuti.
 
 ## Risorse
 - **Documentazione**: Esplora guide complete su [Documentazione di Aspose](https://reference.aspose.com/slides/net/).

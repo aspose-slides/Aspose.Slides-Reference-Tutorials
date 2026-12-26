@@ -119,16 +119,22 @@ Bu eğitim, Aspose.Slides for .NET kullanarak PowerPoint slaytlarındaki satır 
 ### Sonraki Adımlar
 Sunumlarınızı daha da geliştirmek için metin biçimlendirme, slayt geçişleri ve multimedya yerleştirme gibi Aspose.Slides'ın ek özelliklerini keşfedin. Çözümü projelerinizde deneyin ve Aspose.Slides .NET'in tüm yeteneklerini keşfedin!
 ## SSS Bölümü
-**S1: Tüm slaytların satır aralığını aynı anda ayarlayabilir miyim?**
+
+**S1: Tüm slaytların satır aralığını aynı anda ayarlayabilir miyim?**  
 Evet, her slayt üzerinde yineleme yapın ve yukarıda gösterildiği gibi benzer biçimlendirmeyi uygulayın.
-**S2: Metnim kaydettikten sonra görünmüyorsa ne yapmalıyım?**
+
+**S2: Metnim kaydettikten sonra görünmüyorsa ne yapmalıyım?**  
 Şekillerin doğru şekilde referanslandığından ve metin içerdiğinden emin olun. Kodunuzdaki yol değişkenlerini de kontrol edin.
-**S3: Farklı aralık gereksinimleri olan birden fazla paragrafı nasıl idare edebilirim?**
+
+**S3: Farklı aralık gereksinimleri olan birden fazla paragrafı nasıl idare edebilirim?**  
 Her paragrafı bir kez daha gözden geçirin `TextFrame` Belirli biçimlendirme kurallarını tek tek uygulamak.
-**S4: Aspose.Slides for .NET, PowerPoint'in tüm sürümleriyle uyumlu mudur?**
+
+**S4: Aspose.Slides for .NET, PowerPoint'in tüm sürümleriyle uyumlu mudur?**  
 Aspose.Slides, PPT ve PPTX dahil olmak üzere çeşitli PowerPoint formatlarını destekler. [belgeleme](https://reference.aspose.com/slides/net/) uyumluluk ayrıntıları için.
-**S5: Aspose.Slides .NET hakkında daha fazla kaynağı nerede bulabilirim?**
+
+**S5: Aspose.Slides .NET hakkında daha fazla kaynağı nerede bulabilirim?**  
 Resmi ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/slides/net/) Ve [Destek Forumu](https://forum.aspose.com/c/slides/11) Ek kılavuzlar, örnekler ve topluluk desteği için.
+
 ## Kaynaklar
 - **Belgeleme**: Ayrıntılı API belgelerini şu adreste inceleyin: [Aspose.Slides .NET Referansı](https://reference.aspose.com/slides/net/).
 - **İndirmek**: NuGet'ten Aspose.Slides for .NET'in en son sürümüne erişin veya [Aspose Sürümleri](https://releases.aspose.com/slides/net/).

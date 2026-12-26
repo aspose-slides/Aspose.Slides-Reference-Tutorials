@@ -105,16 +105,21 @@ Agora você aprendeu a extrair áudio da linha do tempo de um slide do PowerPoin
 Para explorar ainda mais os recursos do Aspose.Slides ou se aprofundar no desenvolvimento .NET, considere experimentar outros recursos da biblioteca. Comece integrando esta solução aos seus projetos hoje mesmo!
 
 ## Seção de perguntas frequentes
-**P: Como posso garantir a compatibilidade com versões mais antigas do PowerPoint?**
-R: Teste os arquivos de áudio extraídos em diferentes versões do PowerPoint para confirmar a compatibilidade.
-**P: Quais são as limitações do Aspose.Slides para .NET?**
-R: Embora poderosos, alguns recursos avançados do PowerPoint podem não ser totalmente suportados. Verifique a [documentação](https://reference.aspose.com/slides/net/) para mais detalhes.
-**P: Posso extrair áudio de todos os slides de uma apresentação?**
-R: Sim, itere em cada slide e aplique o processo de extração de forma semelhante ao que foi demonstrado acima.
-**P: Como posso lidar com arquivos grandes do PowerPoint de forma eficiente?**
-R: Processe arquivos em segmentos menores ou otimize seu código para gerenciar o uso de memória de forma eficaz.
-**P: Onde posso encontrar suporte se tiver problemas?**
-A: O [Fórum Aspose](https://forum.aspose.com/c/slides/11) é um ótimo recurso para solução de problemas e aconselhamento da comunidade.
+
+**P: Como posso garantir a compatibilidade com versões mais antigas do PowerPoint?**  
+Teste os arquivos de áudio extraídos em diferentes versões do PowerPoint para confirmar a compatibilidade.
+
+**P: Quais são as limitações do Aspose.Slides para .NET?**  
+Embora poderosos, alguns recursos avançados do PowerPoint podem não ser totalmente suportados. Verifique a [documentação](https://reference.aspose.com/slides/net/) para mais detalhes.
+
+**P: Posso extrair áudio de todos os slides de uma apresentação?**  
+Sim, itere em cada slide e aplique o processo de extração de forma semelhante ao que foi demonstrado acima.
+
+**P: Como posso lidar com arquivos grandes do PowerPoint de forma eficiente?**  
+Processe arquivos em segmentos menores ou otimize seu código para gerenciar o uso de memória de forma eficaz.
+
+**P: Onde posso encontrar suporte se tiver problemas?**  
+O [Fórum Aspose](https://forum.aspose.com/c/slides/11) é um ótimo recurso para solução de problemas e aconselhamento da comunidade.
 
 ## Recursos
 - **Documentação**: Guia completo em [Documentação Aspose](https://reference.aspose.com/slides/net/)

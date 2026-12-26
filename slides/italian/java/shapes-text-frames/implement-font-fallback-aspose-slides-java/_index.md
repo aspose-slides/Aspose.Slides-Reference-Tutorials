@@ -97,16 +97,22 @@ Quando si lavora con Aspose.Slides, per ottenere prestazioni ottimali, tenere pr
 ## Conclusione
 Hai imparato a impostare regole di fallback personalizzate per i font utilizzando Aspose.Slides per Java, migliorando la coerenza e la qualità delle tue presentazioni, soprattutto in contesti multilingue. Per esplorare ulteriormente Aspose.Slides, valuta la possibilità di approfondire funzionalità aggiuntive come la manipolazione delle diapositive o l'integrazione dei grafici. Sperimenta diverse impostazioni per vederne gli effetti sull'aspetto della tua presentazione.
 ## Sezione FAQ
-**D1: Cosa succede se un font di riserva non è disponibile sul mio sistema?**
-A1: Assicurarsi che i font specificati siano installati. In alternativa, scegliere sostituti più comuni.
-**D2: Come posso aggiornare Aspose.Slides a una versione più recente?**
-A2: Modifica la configurazione di Maven o Gradle per puntare alla versione più recente da [Sito ufficiale di Aspose](https://releases.aspose.com/slides/java/).
-**D3: Posso utilizzarlo con altre librerie Java?**
-R3: Sì, Aspose.Slides funziona bene con altri framework Java. Verifica la compatibilità consultando la documentazione della libreria.
-**D4: Esistono limitazioni alle regole di fallback dei font?**
-A4: Le regole di fallback dei font sono limitate dai font installati sul sistema e dal loro supporto Unicode.
-**D5: Come posso gestire le licenze per uso commerciale?**
-A5: Per applicazioni commerciali, acquistare una licenza da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+
+**D1: Cosa succede se un font di riserva non è disponibile sul mio sistema?**  
+Assicurarsi che i font specificati siano installati. In alternativa, scegliere sostituti più comuni.
+
+**D2: Come posso aggiornare Aspose.Slides a una versione più recente?**  
+Modifica la configurazione di Maven o Gradle per puntare alla versione più recente da [Sito ufficiale di Aspose](https://releases.aspose.com/slides/java/).
+
+**D3: Posso utilizzarlo con altre librerie Java?**  
+Sì, Aspose.Slides funziona bene con altri framework Java. Verifica la compatibilità consultando la documentazione della libreria.
+
+**D4: Esistono limitazioni alle regole di fallback dei font?**  
+Le regole di fallback dei font sono limitate dai font installati sul sistema e dal loro supporto Unicode.
+
+**D5: Come posso gestire le licenze per uso commerciale?**  
+Per applicazioni commerciali, acquistare una licenza da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
+
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose.Slides](https://reference.aspose.com/slides/java/).
 - **Scaricamento**: Ottieni l'ultima versione da [Rilasci di Aspose.Slides](https://releases.aspose.com/slides/java/).

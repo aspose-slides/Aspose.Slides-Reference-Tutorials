@@ -90,12 +90,16 @@ När du arbetar med stora presentationer, tänk på dessa tips:
 I den här handledningen lärde du dig hur du ställer in sidstorleken för en PDF som exporterats från en presentation med Aspose.Slides för Java. Den här funktionen är ovärderlig för att säkerställa att dina presentationer följer specifika formateringskrav i olika sammanhang. För att utforska mer om vad Aspose.Slides kan erbjuda, överväg att dyka ner i dess omfattande ... [dokumentation](https://reference.aspose.com/slides/java/).
 Redo att prova det? Gå till Asposes webbplats och starta en gratis provperiod idag!
 ## FAQ-sektion
-**F1: Kan jag exportera presentationer till andra format än PDF med hjälp av Aspose.Slides för Java?**
+
+**F1: Kan jag exportera presentationer till andra format än PDF med hjälp av Aspose.Slides för Java?**  
 A1: Ja, Aspose.Slides stöder export till flera format som bilder, PowerPoint-filer med mera.
-**F2: Hur hanterar jag stora presentationer utan att stöta på minnesproblem?**
+
+**F2: Hur hanterar jag stora presentationer utan att stöta på minnesproblem?**  
 A2: Optimera din miljö genom att justera JVM-inställningar och hantera upplösningen i `PdfOptions`.
-**F3: Vilka är några bästa metoder för att använda Aspose.Slides för Java i produktionsmiljöer?**
+
+**F3: Vilka är några bästa metoder för att använda Aspose.Slides för Java i produktionsmiljöer?**  
 A3: Uppdatera regelbundet till den senaste versionen, hantera licenser korrekt och övervaka prestandamått.
+
 ## Resurser
 - [Aspose.Slides-dokumentation](https://reference.aspose.com/slides/java/)
 - [Ladda ner Aspose.Slides](https://releases.aspose.com/slides/java/)

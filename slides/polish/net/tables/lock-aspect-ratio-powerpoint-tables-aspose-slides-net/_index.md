@@ -85,16 +85,22 @@ Podczas pracy z Aspose.Slides należy pamiętać o następujących wskazówkach:
 Opanowując sposób blokowania i odblokowywania proporcji tabel za pomocą Aspose.Slides, możesz zapewnić, że Twoje prezentacje PowerPoint zachowają zamierzoną integralność projektu. Ten przewodnik przedstawia krok po kroku podejście do implementacji tej funkcji w C#.
 Aby lepiej poznać możliwości Aspose.Slides, zapoznaj się z jego obszerną dokumentacją lub poeksperymentuj z dodatkowymi funkcjami, takimi jak przejścia slajdów i animacje.
 ## Sekcja FAQ
-**P1: Jak zainstalować Aspose.Slides dla platformy .NET?**
+
+**P1: Jak zainstalować Aspose.Slides dla platformy .NET?**  
 A1: Zintegruj aplikację ze swoim projektem za pomocą udostępnionych metod instalacji za pośrednictwem interfejsu wiersza poleceń .NET, Menedżera pakietów lub interfejsu użytkownika NuGet.
-**P2: Czy mogę zablokować proporcje kształtów innych niż tabele?**
+
+**P2: Czy mogę zablokować proporcje kształtów innych niż tabele?**  
 A2: Tak, funkcja ta dotyczy wszystkich typów kształtów obsługiwanych w programie PowerPoint.
-**P3: Co mam zrobić, jeśli tabela nie zmienia rozmiaru zgodnie z oczekiwaniami?**
+
+**P3: Co mam zrobić, jeśli tabela nie zmienia rozmiaru zgodnie z oczekiwaniami?**  
 A3: Sprawdź, czy tabela jest poprawnie zidentyfikowana i czy nie ma na nią wpływu żaden kolidujący element slajdu.
-**P4: W jaki sposób mogę zarządzać licencjami na Aspose.Slides?**
+
+**P4: W jaki sposób mogę zarządzać licencjami na Aspose.Slides?**  
 A4: Zacznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję od Aspose. Do długoterminowego użytkowania rozważ zakup licencji.
-**P5: Czy istnieją najlepsze praktyki dotyczące wydajności przy korzystaniu z Aspose.Slides w aplikacjach .NET?**
+
+**P5: Czy istnieją najlepsze praktyki dotyczące wydajności przy korzystaniu z Aspose.Slides w aplikacjach .NET?**  
 A5: Optymalizacja poprzez przetwarzanie tylko niezbędnych elementów i zapewnienie efektywnego zarządzania pamięcią dzięki właściwym wzorcom usuwania danych.
+
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Pobierać**: [Wydania Aspose.Slides](https://releases.aspose.com/slides/net/)

@@ -104,16 +104,22 @@ En suivant ce guide, vous disposez désormais des outils nécessaires pour gére
 - Expérimentez des fonctionnalités supplémentaires telles que des transitions de diapositives ou des animations tout en contrôlant l'utilisation des ressources.
 - Envisagez d’intégrer cette solution dans des applications plus volumineuses qui nécessitent un traitement efficace des documents.
 ## Section FAQ
-**Q1. En quoi Aspose.Slides pour .NET gère-t-il les fichiers volumineux différemment des autres bibliothèques ?**
+
+**Q1. En quoi Aspose.Slides pour .NET gère-t-il les fichiers volumineux différemment des autres bibliothèques ?**  
 A1. Utilisations d'Aspose.Slides `BlobManagementOptions` et `LoadOptions` pour contrôler l'utilisation de la mémoire en gardant les présentations verrouillées sans les charger entièrement en mémoire.
-**Q2. Puis-je utiliser cette solution avec des systèmes de stockage cloud ?**
+
+**Q2. Puis-je utiliser cette solution avec des systèmes de stockage cloud ?**  
 A2. Oui, vous pouvez intégrer Aspose.Slides dans des applications qui interagissent avec des solutions de stockage cloud comme Azure Blob Storage ou AWS S3.
-**Q3. Quels sont les problèmes courants lors de l'ouverture de grandes présentations ?**
+
+**Q3. Quels sont les problèmes courants lors de l'ouverture de grandes présentations ?**  
 A3. Les problèmes courants incluent une utilisation excessive de la mémoire et des performances lentes, qui peuvent être atténués par la configuration. `BlobManagementOptions`.
-**Q4. Comment obtenir une licence temporaire pour Aspose.Slides ?**
+
+**Q4. Comment obtenir une licence temporaire pour Aspose.Slides ?**  
 A4. Vous pouvez demander une licence temporaire sur le site officiel d'Aspose pour accéder à toutes les fonctionnalités sans restriction.
-**Q5. Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Slides ?**
+
+**Q5. Existe-t-il une assistance disponible si je rencontre des problèmes avec Aspose.Slides ?**  
 A5. Oui, vous pouvez trouver de l'aide via les forums communautaires d'Aspose ou contacter leur service client pour obtenir de l'aide.
+
 ## Ressources
 - **Documentation**: [Référence Aspose Slides .NET](https://reference.aspose.com/slides/net/)
 - **Télécharger**: [Diapositives d'Aspose publiées](https://releases.aspose.com/slides/net/)

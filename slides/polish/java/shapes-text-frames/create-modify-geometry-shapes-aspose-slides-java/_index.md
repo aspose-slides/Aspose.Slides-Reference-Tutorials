@@ -114,14 +114,19 @@ Stosowanie się do tych najlepszych praktyk pomoże utrzymać płynne działanie
 W tym samouczku nauczyłeś się, jak utworzyć nową prezentację i dodać lub zmodyfikować kształty geometryczne za pomocą Aspose.Slides dla Java. Wdrażając opisane powyżej kroki, możesz ulepszyć swoje prezentacje programowo za pomocą wyrafinowanych projektów.
 Aby lepiej poznać możliwości Aspose.Slides, spróbuj poeksperymentować z różnymi typami kształtów i konfiguracjami. Jeśli masz pytania lub potrzebujesz dodatkowego wsparcia, sprawdź zasoby podane poniżej.
 ## Sekcja FAQ
-**1. Jak dodać inne kształty oprócz prostokątów?**
+
+**1. Jak dodać inne kształty oprócz prostokątów?**  
 Możesz użyć różnych `ShapeType` stałe takie jak `Ellipse`, `Triangle`itp., aby tworzyć różne geometrie.
-**2. Co zrobić, jeśli plik mojej prezentacji nie zapisuje się prawidłowo?**
+
+**2. Co zrobić, jeśli plik mojej prezentacji nie zapisuje się prawidłowo?**  
 Upewnij się, że masz uprawnienia do zapisu w katalogu wyjściowym i sprawdź, czy podczas operacji zapisywania nie wystąpiły żadne wyjątki.
-**3. Czy mogę modyfikować istniejące slajdy lub kształty w załadowanej prezentacji?**
+
+**3. Czy mogę modyfikować istniejące slajdy lub kształty w załadowanej prezentacji?**  
 Tak, dostęp do slajdów jest możliwy poprzez indeks i można modyfikować ich właściwości w podobny sposób, w jaki tworzy się nowe slajdy.
-**4. Jak skutecznie prowadzić długie prezentacje?**
+
+**4. Jak skutecznie prowadzić długie prezentacje?**  
 Rozważ przetwarzanie slajdów w partiach i wykorzystaj praktyki oszczędzania pamięci opisane w części poświęconej wydajności.
-**5. Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides dla Java?**
+
+**5. Gdzie mogę znaleźć więcej przykładów wykorzystania Aspose.Slides dla Java?**  
 Odwiedzać [Dokumentacja Aspose](https://reference.aspose.com/slides/java/) aby uzyskać kompleksowe przewodniki i przykładowy kod.
 Mamy nadzieję, że ten samouczek był dla Ciebie pomocny. Miłego kodowania!

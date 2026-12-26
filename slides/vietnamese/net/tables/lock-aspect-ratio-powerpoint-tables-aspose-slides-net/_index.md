@@ -85,16 +85,22 @@ Khi làm việc với Aspose.Slides, hãy ghi nhớ những mẹo sau:
 Bằng cách nắm vững cách khóa và mở khóa tỷ lệ khung hình của bảng bằng Aspose.Slides, bạn có thể đảm bảo bản trình bày PowerPoint của mình duy trì được tính toàn vẹn thiết kế dự định. Hướng dẫn này cung cấp phương pháp từng bước để triển khai tính năng này trong C#.
 Để khám phá thêm các khả năng của Aspose.Slides, hãy cân nhắc tìm hiểu tài liệu mở rộng của nó hoặc thử nghiệm các tính năng bổ sung như chuyển tiếp slide và hoạt ảnh.
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho .NET?**
-A1: Sử dụng phương pháp cài đặt được cung cấp thông qua .NET CLI, Package Manager hoặc NuGet UI để tích hợp vào dự án của bạn.
-**Câu hỏi 2: Tôi có thể khóa tỷ lệ khung hình của các hình dạng khác ngoài bảng không?**
-A2: Có, tính năng này áp dụng cho tất cả các loại hình dạng được hỗ trợ trong PowerPoint.
-**Câu hỏi 3: Tôi phải làm gì nếu bảng của tôi không thay đổi kích thước như mong đợi?**
-A3: Kiểm tra xem bảng đã được xác định chính xác chưa và không có thành phần trang chiếu nào xung đột ảnh hưởng đến bảng.
-**Câu hỏi 4: Làm thế nào tôi có thể quản lý giấy phép cho Aspose.Slides?**
-A4: Bắt đầu bằng bản dùng thử miễn phí hoặc lấy giấy phép tạm thời từ Aspose. Để sử dụng lâu dài, hãy cân nhắc mua giấy phép.
-**Câu hỏi 5: Có biện pháp thực hành tốt nhất nào về hiệu suất khi sử dụng Aspose.Slides trong các ứng dụng .NET không?**
-A5: Tối ưu hóa bằng cách chỉ xử lý các thành phần cần thiết và đảm bảo quản lý bộ nhớ hiệu quả thông qua các mô hình xử lý phù hợp.
+
+**Câu hỏi 1: Làm thế nào để cài đặt Aspose.Slides cho .NET?**  
+A: Sử dụng phương pháp cài đặt được cung cấp thông qua .NET CLI, Package Manager hoặc NuGet UI để tích hợp vào dự án của bạn.
+
+**Câu hỏi 2: Tôi có thể khóa tỷ lệ khung hình của các hình dạng khác ngoài bảng không?**  
+A: Có, tính năng này áp dụng cho tất cả các loại hình dạng được hỗ trợ trong PowerPoint.
+
+**Câu hỏi 3: Tôi phải làm gì nếu bảng của tôi không thay đổi kích thước như mong đợi?**  
+A: Kiểm tra xem bảng đã được xác định chính xác chưa và không có thành phần trang chiếu nào xung đột ảnh hưởng đến bảng.
+
+**Câu hỏi 4: Làm thế nào tôi có thể quản lý giấy phép cho Aspose.Slides?**  
+A: Bắt đầu bằng bản dùng thử miễn phí hoặc lấy giấy phép tạm thời từ Aspose. Để sử dụng lâu dài, hãy cân nhắc mua giấy phép.
+
+**Câu hỏi 5: Có biện pháp thực hành tốt nhất nào về hiệu suất khi sử dụng Aspose.Slides trong các ứng dụng .NET không?**  
+A: Tối ưu hóa bằng cách chỉ xử lý các thành phần cần thiết và đảm bảo quản lý bộ nhớ hiệu quả thông qua các mô hình xử lý phù hợp.
+
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Slides](https://reference.aspose.com/slides/net/)
 - **Tải về**: [Bản phát hành Aspose.Slides](https://releases.aspose.com/slides/net/)

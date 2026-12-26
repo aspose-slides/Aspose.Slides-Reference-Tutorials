@@ -115,16 +115,22 @@ Anda kini telah menguasai cara mengonversi presentasi PowerPoint ke HTML5 dengan
 - Bereksperimenlah dengan konfigurasi tata letak yang berbeda untuk berbagai gaya presentasi.
 Mengapa tidak mencoba menerapkan solusi ini di proyek Anda berikutnya? Bagikan pengalaman Anda dan bergabunglah dalam diskusi di [forum dukungan](https://forum.aspose.com/c/slides/11).
 ## Bagian FAQ
-**1. Dapatkah saya mengonversi presentasi tanpa catatan menggunakan Aspose.Slides?**
+
+**1. Dapatkah saya mengonversi presentasi tanpa catatan menggunakan Aspose.Slides?**  
 Ya, abaikan saja `notes_comments_layouting` konfigurasi.
-**2. Apakah mungkin untuk menyesuaikan posisi not di luar "BOTTOM_TRUNCATED"?**
+
+**2. Apakah mungkin untuk menyesuaikan posisi not di luar "BOTTOM_TRUNCATED"?**  
 Saat ini, pilihannya terbatas; pertimbangkan penyesuaian manual dalam HTML pasca-konversi untuk kontrol lebih.
-**3. Bagaimana cara menangani presentasi besar secara efisien?**
+
+**3. Bagaimana cara menangani presentasi besar secara efisien?**  
 Memanfaatkan fitur manajemen memori Aspose.Slides dan menjaga file input tetap optimal.
-**4. Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi Python yang ada?**
+
+**4. Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi Python yang ada?**  
 Tentu saja! Pustaka ini dirancang untuk bekerja dalam kerangka aplikasi Python apa pun.
-**5. Apa persyaratan sistem untuk menjalankan Aspose.Slides?**
+
+**5. Apa persyaratan sistem untuk menjalankan Aspose.Slides?**  
 Python 3.6+ dengan pustaka standar; pastikan Anda memiliki memori yang cukup untuk file besar.
+
 ## Sumber daya
 - **Dokumentasi**: [Referensi Slide Aspose](https://reference.aspose.com/slides/python-net/)
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/slides/python-net/)

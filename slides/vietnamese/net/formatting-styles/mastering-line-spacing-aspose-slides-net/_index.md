@@ -119,16 +119,22 @@ Hướng dẫn này đề cập đến cách điều chỉnh khoảng cách dòn
 ### Các bước tiếp theo
 Khám phá các tính năng bổ sung của Aspose.Slides như định dạng văn bản, chuyển tiếp slide và nhúng đa phương tiện để nâng cao hơn nữa bài thuyết trình của bạn. Hãy thử giải pháp trong các dự án của bạn và khám phá đầy đủ các khả năng của Aspose.Slides .NET!
 ## Phần Câu hỏi thường gặp
-**Câu hỏi 1: Tôi có thể điều chỉnh khoảng cách dòng cho tất cả các slide cùng một lúc không?**
+
+**Câu hỏi 1: Tôi có thể điều chỉnh khoảng cách dòng cho tất cả các slide cùng một lúc không?**  
 Có, hãy lặp lại từng slide và áp dụng định dạng tương tự như hướng dẫn ở trên.
-**Câu hỏi 2: Tôi phải làm sao nếu văn bản của tôi không hiển thị sau khi lưu?**
+
+**Câu hỏi 2: Tôi phải làm sao nếu văn bản của tôi không hiển thị sau khi lưu?**  
 Đảm bảo hình dạng được tham chiếu chính xác và chứa văn bản. Kiểm tra các biến đường dẫn trong mã của bạn nữa.
-**Câu hỏi 3: Làm thế nào để xử lý nhiều đoạn văn có yêu cầu về khoảng cách khác nhau?**
+
+**Câu hỏi 3: Làm thế nào để xử lý nhiều đoạn văn có yêu cầu về khoảng cách khác nhau?**  
 Lặp lại qua từng đoạn văn trong một `TextFrame` để áp dụng các quy tắc định dạng cụ thể riêng lẻ.
-**Câu hỏi 4: Aspose.Slides for .NET có tương thích với tất cả các phiên bản PowerPoint không?**
+
+**Câu hỏi 4: Aspose.Slides for .NET có tương thích với tất cả các phiên bản PowerPoint không?**  
 Aspose.Slides hỗ trợ nhiều định dạng PowerPoint, bao gồm PPT và PPTX. Kiểm tra [tài liệu](https://reference.aspose.com/slides/net/) để biết thông tin chi tiết về khả năng tương thích.
-**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về Aspose.Slides .NET ở đâu?**
+
+**Câu hỏi 5: Tôi có thể tìm thêm tài nguyên về Aspose.Slides .NET ở đâu?**  
 Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/slides/net/) Và [Diễn đàn hỗ trợ](https://forum.aspose.com/c/slides/11) để có thêm hướng dẫn, ví dụ và hỗ trợ cộng đồng.
+
 ## Tài nguyên
 - **Tài liệu**: Khám phá tài liệu API chi tiết tại [Tài liệu tham khảo Aspose.Slides .NET](https://reference.aspose.com/slides/net/).
 - **Tải về**: Truy cập phiên bản mới nhất của Aspose.Slides cho .NET từ NuGet hoặc [Aspose phát hành](https://releases.aspose.com/slides/net/).

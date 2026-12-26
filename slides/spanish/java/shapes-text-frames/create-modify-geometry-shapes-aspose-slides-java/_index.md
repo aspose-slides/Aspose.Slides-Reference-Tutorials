@@ -114,14 +114,19 @@ Seguir estas prácticas recomendadas le ayudará a mantener un funcionamiento fl
 En este tutorial, aprendiste a crear una nueva presentación y a añadir o modificar formas geométricas con Aspose.Slides para Java. Al implementar los pasos descritos anteriormente, puedes mejorar tus presentaciones mediante programación con diseños sofisticados.
 Para explorar más a fondo las capacidades de Aspose.Slides, pruebe con diferentes tipos de formas y configuraciones. Si tiene alguna pregunta o necesita ayuda adicional, consulte los recursos que se ofrecen a continuación.
 ## Sección de preguntas frecuentes
-**1. ¿Cómo puedo agregar otras formas además de rectángulos?**
+
+**1. ¿Cómo puedo agregar otras formas además de rectángulos?**  
 Puedes utilizar varios `ShapeType` constantes como `Ellipse`, `Triangle`, etc., para crear diferentes geometrías.
-**2. ¿Qué pasa si mi archivo de presentación no se guarda correctamente?**
+
+**2. ¿Qué pasa si mi archivo de presentación no se guarda correctamente?**  
 Asegúrese de tener permisos de escritura para el directorio de salida y verifique si hay excepciones durante las operaciones de guardado.
-**3. ¿Puedo modificar diapositivas o formas existentes en una presentación cargada?**
+
+**3. ¿Puedo modificar diapositivas o formas existentes en una presentación cargada?**  
 Sí, acceda a las diapositivas a través de su índice y manipule sus propiedades de manera similar a como se crean las nuevas.
-**4. ¿Cómo puedo manejar presentaciones grandes de manera eficiente?**
+
+**4. ¿Cómo puedo manejar presentaciones grandes de manera eficiente?**  
 Considere procesar diapositivas en lotes y utilice prácticas que aprovechen mejor la memoria como se describe en la sección de rendimiento.
-**5. ¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides para Java?**
+
+**5. ¿Dónde puedo encontrar más ejemplos del uso de Aspose.Slides para Java?**  
 Visita [Documentación de Aspose](https://reference.aspose.com/slides/java/) para guías completas y códigos de muestra.
 Esperamos que este tutorial te haya sido útil. ¡Que disfrutes programando!

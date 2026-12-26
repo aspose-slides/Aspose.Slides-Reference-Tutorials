@@ -115,16 +115,22 @@ def convert_to_html(presentation, output_path, html5_options):
 - 다양한 프레젠테이션 스타일에 맞게 다양한 레이아웃 구성을 실험해 보세요.
 다음 프로젝트에 이 솔루션을 구현해 보시는 건 어떠세요? 경험을 공유하고 저희 커뮤니티에 참여해 주세요. [지원 포럼](https://forum.aspose.com/c/slides/11).
 ## FAQ 섹션
-**1. Aspose.Slides를 사용하여 노트가 없는 프레젠테이션을 변환할 수 있나요?**
+
+**1. Aspose.Slides를 사용하여 노트가 없는 프레젠테이션을 변환할 수 있나요?**  
 네, 간단히 생략하세요 `notes_comments_layouting` 구성.
-**2. "BOTTOM_TRUNCATED"를 넘어 노트 위치를 사용자 정의할 수 있나요?**
+
+**2. "BOTTOM_TRUNCATED"를 넘어 노트 위치를 사용자 정의할 수 있나요?**  
 현재 옵션은 제한적입니다. 더욱 세밀하게 제어하려면 HTML 변환 후 수동 조정을 고려하세요.
-**3. 대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**
+
+**3. 대규모 프레젠테이션을 효율적으로 처리하려면 어떻게 해야 하나요?**  
 Aspose.Slides의 메모리 관리 기능을 활용하고 입력 파일을 최적화된 상태로 유지합니다.
-**4. 이 기능을 기존 Python 애플리케이션에 통합할 수 있나요?**
+
+**4. 이 기능을 기존 Python 애플리케이션에 통합할 수 있나요?**  
 물론입니다! 이 라이브러리는 모든 Python 애플리케이션 프레임워크에서 작동하도록 설계되었습니다.
-**5. Aspose.Slides를 실행하기 위한 시스템 요구 사항은 무엇입니까?**
+
+**5. Aspose.Slides를 실행하기 위한 시스템 요구 사항은 무엇입니까?**  
 표준 라이브러리가 포함된 Python 3.6 이상; 대용량 파일을 위한 충분한 메모리가 있는지 확인하세요.
+
 ## 자원
 - **선적 서류 비치**: [Aspose 슬라이드 참조](https://reference.aspose.com/slides/python-net/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/slides/python-net/)

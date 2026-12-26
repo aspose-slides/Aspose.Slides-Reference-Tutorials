@@ -118,13 +118,18 @@ Ahora sabe cómo crear gráficos de burbujas con etiquetas de datos usando Aspos
 - Explora más opciones de personalización en el [Documentación de Aspose](https://reference.aspose.com/slides/python-net/).
 ¿Listo para probarlo? ¡Implementa esta solución en tus proyectos y mejora tus capacidades de visualización de datos!
 ## Sección de preguntas frecuentes
-**P1: ¿Qué es Aspose.Slides para Python?**
-R: Es una biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación.
-**P2: ¿Puedo usar Aspose.Slides con otros lenguajes de programación?**
-R: Sí, es compatible con .NET, Java y más. Verificar [aquí](https://reference.aspose.com/slides/).
-**P3: ¿Cómo obtengo una licencia temporal para acceder a todas las funciones?**
-A: Aplicar a través de [página de compra](https://purchase.aspose.com/temporary-license/).
-**P4: ¿Qué tipos de gráficos se pueden crear con Aspose.Slides?**
-R: Admite varios gráficos, incluidos de burbujas, de barras, de líneas y más.
-**Q5: ¿Cómo actualizo las etiquetas de datos existentes en un gráfico?**
-A: Modificar el `value_from_cell` propiedad para señalar nuevos valores de celda como se muestra arriba.
+
+**¿Qué es Aspose.Slides para Python?**  
+Es una biblioteca que permite a los desarrolladores manipular presentaciones de PowerPoint mediante programación.
+
+**¿Puedo usar Aspose.Slides con otros lenguajes de programación?**  
+Sí, es compatible con .NET, Java y más. Verificar [aquí](https://reference.aspose.com/slides/).
+
+**¿Cómo obtengo una licencia temporal para acceder a todas las funciones?**  
+Aplicar a través de [página de compra](https://purchase.aspose.com/temporary-license/).
+
+**¿Qué tipos de gráficos se pueden crear con Aspose.Slides?**  
+Admite varios gráficos, incluidos de burbujas, de barras, de líneas y más.
+
+**¿Cómo actualizo las etiquetas de datos existentes en un gráfico?**  
+Modificar el `value_from_cell` propiedad para señalar nuevos valores de celda como se muestra arriba.
